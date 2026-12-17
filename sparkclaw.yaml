@@ -1,0 +1,7 @@
+name: wordtide
+slug: wordtide
+siteId: 736
+port: 8080
+build:
+  language: node
+  dockerfile: Dockerfile

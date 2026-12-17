@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.env
+.env.*
+*.log
+docs
+tests
+test-results
+playwright-report
+.superpowers
+.vercel

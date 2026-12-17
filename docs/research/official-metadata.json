@@ -1,0 +1,136 @@
+{
+  "checkedAt": "2026-10-22",
+  "note": "官方公开元数据摘录；年度标签不是版权版次。未完成整书词表核验。",
+  "books": [
+    {
+      "resourceId": "edb32f67-1cf7-94d6-0626-e14dc08b377a",
+      "title": "（根据2022年版课程标准修订）义务教育教科书 英语 三年级上册",
+      "tags": [
+        "电子教材",
+        "2026年度",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "三年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/edb32f67-1cf7-94d6-0626-e14dc08b377a.json",
+      "createdAt": "2026-08-11T14:03:11.852+0800",
+      "updatedAt": "2026-08-11T14:15:11.123+0800",
+      "rawSha256": "b714acd5da7e7ebce09bf681e5b8e3c55323a0a758088227f4638494d313d8be",
+      "publicPreviewPages": 49
+    },
+    {
+      "resourceId": "9b2c031b-fa86-26a5-65e0-247b5c44bc98",
+      "title": "（根据2022年版课程标准修订）义务教育教科书 英语 三年级下册",
+      "tags": [
+        "电子教材",
+        "2024年度",
+        "外研社版（主编：孙有中）",
+        "下册",
+        "三年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/9b2c031b-fa86-26a5-65e0-247b5c44bc98.json",
+      "createdAt": "2025-01-25T10:12:49.111+0800",
+      "updatedAt": "2026-01-22T02:05:52.389+0800",
+      "rawSha256": "fa342e8acdd9ee7c4abbe34682b6a5f38281ecedc68dbcc7e3b127ea45eedd37",
+      "publicPreviewPages": 49
+    },
+    {
+      "resourceId": "6cead28f-ad08-dcec-eda1-6cbc71f157b9",
+      "title": "（根据2022年版课程标准修订）义务教育教科书 英语 四年级上册",
+      "tags": [
+        "电子教材",
+        "2026年度",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "四年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/6cead28f-ad08-dcec-eda1-6cbc71f157b9.json",
+      "createdAt": "2026-08-11T14:05:26.959+0800",
+      "updatedAt": "2026-08-11T14:19:10.621+0800",
+      "rawSha256": "f0558c32dc00b42df63df0526b6a1f1970a1d0ec8c6f7acb7c9ac946f582080d",
+      "publicPreviewPages": 49
+    },
+    {
+      "resourceId": "e7cf1b69-fa7b-19c5-6201-623f10c364b8",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·英语 四年级下册",
+      "tags": [
+        "电子教材",
+        "外研社版（主编：孙有中）",
+        "下册",
+        "四年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/e7cf1b69-fa7b-19c5-6201-623f10c364b8.json",
+      "createdAt": "2026-02-26T21:40:09.126+0800",
+      "updatedAt": "2026-03-02T17:09:31.189+0800",
+      "rawSha256": "b35a3631f85ef109189e263ab688df63f2da0d474fb5b37cacb896037dfe9882",
+      "publicPreviewPages": 49
+    },
+    {
+      "resourceId": "77c1748b-51a5-ba5d-8868-a2c7055678b5",
+      "title": "（根据2022年版课程标准修订）义务教育教科书 英语 五年级上册",
+      "tags": [
+        "电子教材",
+        "2026年度",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "五年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/77c1748b-51a5-ba5d-8868-a2c7055678b5.json",
+      "createdAt": "2026-08-11T14:05:45.390+0800",
+      "updatedAt": "2026-08-21T14:46:12.120+0800",
+      "rawSha256": "8c0c13d3e967ef286399c39ace86f6c846cf76b2f3a391c96a43263ee5cbb3f7",
+      "publicPreviewPages": 49
+    },
+    {
+      "resourceId": "2e4a649a-af6f-0905-9693-5c5c93548622",
+      "title": "（根据2022年版课程标准修订）义务教育教科书·英语 五年级下册",
+      "tags": [
+        "电子教材",
+        "外研社版（主编：孙有中）",
+        "下册",
+        "五年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/2e4a649a-af6f-0905-9693-5c5c93548622.json",
+      "createdAt": "2026-02-26T21:40:12.456+0800",
+      "updatedAt": "2026-03-02T17:09:53.614+0800",
+      "rawSha256": "3893f98020567b4f591c85af1c605373f3fde49589286bd68345158e3b894f6e",
+      "publicPreviewPages": 48
+    },
+    {
+      "resourceId": "a415cb61-eb1d-170b-b7d0-e810717bf6f8",
+      "title": "（根据2022年版课程标准修订）义务教育教科书 英语 六年级上册",
+      "tags": [
+        "电子教材",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "六年级",
+        "小学",
+        "英语"
+      ],
+      "status": "ONLINE",
+      "sourceUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a415cb61-eb1d-170b-b7d0-e810717bf6f8.json",
+      "createdAt": "2026-08-11T14:01:10.858+0800",
+      "updatedAt": "2026-09-24T11:18:24.373+0800",
+      "rawSha256": "005e8c1e49004f9e8caf43710d3c3651287987872dbd45286fe256ed62d54706",
+      "publicPreviewPages": 49
+    }
+  ]
+}

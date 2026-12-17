@@ -1,0 +1,136 @@
+{
+  "checkedAt": "2026-10-22",
+  "note": "七册官方公开元数据已验证，词表原文尚未审核；六下尚无可核实资源线索。originalVerified 仍为 false 表示完整教材原文未核验。",
+  "candidates": [
+    {
+      "grade": "三年级",
+      "volume": "上册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书 英语 三年级上册，id edb32f67-1cf7-94d6-0626-e14dc08b377a）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/edb32f67-1cf7-94d6-0626-e14dc08b377a.json",
+      "resourceId": "edb32f67-1cf7-94d6-0626-e14dc08b377a",
+      "platformTags": [
+        "电子教材",
+        "2026年度",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "三年级",
+        "小学",
+        "英语"
+      ]
+    },
+    {
+      "grade": "三年级",
+      "volume": "下册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书 英语 三年级下册，id 9b2c031b-fa86-26a5-65e0-247b5c44bc98）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/9b2c031b-fa86-26a5-65e0-247b5c44bc98.json",
+      "resourceId": "9b2c031b-fa86-26a5-65e0-247b5c44bc98",
+      "platformTags": [
+        "电子教材",
+        "2024年度",
+        "外研社版（主编：孙有中）",
+        "下册",
+        "三年级",
+        "小学",
+        "英语"
+      ]
+    },
+    {
+      "grade": "四年级",
+      "volume": "上册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书 英语 四年级上册，id 6cead28f-ad08-dcec-eda1-6cbc71f157b9）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/6cead28f-ad08-dcec-eda1-6cbc71f157b9.json",
+      "resourceId": "6cead28f-ad08-dcec-eda1-6cbc71f157b9",
+      "platformTags": [
+        "电子教材",
+        "2026年度",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "四年级",
+        "小学",
+        "英语"
+      ]
+    },
+    {
+      "grade": "四年级",
+      "volume": "下册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书·英语 四年级下册，id e7cf1b69-fa7b-19c5-6201-623f10c364b8）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/e7cf1b69-fa7b-19c5-6201-623f10c364b8.json",
+      "resourceId": "e7cf1b69-fa7b-19c5-6201-623f10c364b8",
+      "platformTags": [
+        "电子教材",
+        "外研社版（主编：孙有中）",
+        "下册",
+        "四年级",
+        "小学",
+        "英语"
+      ]
+    },
+    {
+      "grade": "五年级",
+      "volume": "上册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书 英语 五年级上册，id 77c1748b-51a5-ba5d-8868-a2c7055678b5）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/77c1748b-51a5-ba5d-8868-a2c7055678b5.json",
+      "resourceId": "77c1748b-51a5-ba5d-8868-a2c7055678b5",
+      "platformTags": [
+        "电子教材",
+        "2026年度",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "五年级",
+        "小学",
+        "英语"
+      ]
+    },
+    {
+      "grade": "五年级",
+      "volume": "下册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书·英语 五年级下册，id 2e4a649a-af6f-0905-9693-5c5c93548622）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/2e4a649a-af6f-0905-9693-5c5c93548622.json",
+      "resourceId": "2e4a649a-af6f-0905-9693-5c5c93548622",
+      "platformTags": [
+        "电子教材",
+        "外研社版（主编：孙有中）",
+        "下册",
+        "五年级",
+        "小学",
+        "英语"
+      ]
+    },
+    {
+      "grade": "六年级",
+      "volume": "上册",
+      "referenceSource": "国家中小学智慧教育平台电子教材 （（根据2022年版课程标准修订）义务教育教科书 英语 六年级上册，id a415cb61-eb1d-170b-b7d0-e810717bf6f8）",
+      "status": "official_metadata_verified_wordlist_pending",
+      "originalVerified": false,
+      "metadataVerified": true,
+      "metadataUrl": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/a415cb61-eb1d-170b-b7d0-e810717bf6f8.json",
+      "resourceId": "a415cb61-eb1d-170b-b7d0-e810717bf6f8",
+      "platformTags": [
+        "电子教材",
+        "外研社版（主编：孙有中）",
+        "上册",
+        "六年级",
+        "小学",
+        "英语"
+      ]
+    }
+  ]
+}

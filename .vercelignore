@@ -1,0 +1,8 @@
+node_modules
+tests
+playwright-report
+test-results
+docs
+.superpowers
+*.log
+.DS_Store

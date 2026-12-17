@@ -1,0 +1,2777 @@
+{
+  "schemaVersion": 1,
+  "id": "provided:polly-level-1",
+  "origin": "provided",
+  "contentVersion": "2026-11-28.1",
+  "title": "Polly 小班课 · Level 1",
+  "book": {
+    "id": "polly-level-1",
+    "seriesId": "polly",
+    "level": 1,
+    "title": "Level 1",
+    "edition": "用户提供教材照片",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-28.1",
+    "lexiconUrl": "/lexicons/polly-level-1.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "Polly 小班课 Level 1 词表照片（按单元范围和页码排序的照片哈希汇总）",
+      "sha256": "ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153"
+    }
+  },
+  "units": [
+    {
+      "id": "unit-1-4",
+      "title": "Unit 1–4",
+      "order": 1
+    },
+    {
+      "id": "unit-5-8",
+      "title": "Unit 5–8",
+      "order": 5
+    }
+  ],
+  "entries": [
+    {
+      "id": "provided:polly-level-1:unit-1-4:001",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 1,
+      "english": "school",
+      "chinese": "学校",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 1 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:002",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 2,
+      "english": "brother",
+      "chinese": "兄弟",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 2 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:003",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 3,
+      "english": "sister",
+      "chinese": "姐妹",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 3 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:004",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 4,
+      "english": "friend",
+      "chinese": "朋友",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 4 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:005",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 5,
+      "english": "name",
+      "chinese": "名字",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 5 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:006",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 6,
+      "english": "video game",
+      "chinese": "电子游戏",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 6 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:007",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 7,
+      "english": "doll",
+      "chinese": "娃娃",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 7 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:008",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 8,
+      "english": "animals",
+      "chinese": "动物",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 8 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:009",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 9,
+      "english": "burger",
+      "chinese": "汉堡",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 9 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:010",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 10,
+      "english": "pizza",
+      "chinese": "披萨饼",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 10 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:011",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 11,
+      "english": "favorite",
+      "chinese": "最喜欢的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 11 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:012",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 12,
+      "english": "together",
+      "chinese": "一起",
+      "partOfSpeech": "adv.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 102 页，第 12 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:013",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 13,
+      "english": "blond",
+      "chinese": "金色头发的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 13 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:014",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 14,
+      "english": "color",
+      "chinese": "颜色",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 14 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:015",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 15,
+      "english": "world",
+      "chinese": "世界",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 15 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:016",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 16,
+      "english": "same",
+      "chinese": "相同的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 16 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:017",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 17,
+      "english": "different",
+      "chinese": "不同的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 17 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:018",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 18,
+      "english": "fingerprint",
+      "chinese": "指纹",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 18 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:019",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 19,
+      "english": "skin",
+      "chinese": "皮肤",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 19 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:020",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 20,
+      "english": "everyone",
+      "chinese": "每个人",
+      "partOfSpeech": "pron.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 20 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:021",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 21,
+      "english": "unique",
+      "chinese": "独一无二的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 21 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:022",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 22,
+      "english": "grandpa",
+      "chinese": "（外）祖父",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 22 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:023",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 23,
+      "english": "grandma",
+      "chinese": "（外）祖母",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 23 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:024",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 24,
+      "english": "mom",
+      "chinese": "妈妈",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 103 页，第 24 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:025",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 25,
+      "english": "dad",
+      "chinese": "爸爸",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 25 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:026",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 26,
+      "english": "wife",
+      "chinese": "妻子",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 26 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:027",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 27,
+      "english": "husband",
+      "chinese": "丈夫",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 27 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:028",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 28,
+      "english": "daughter",
+      "chinese": "女儿",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 28 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:029",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 29,
+      "english": "son",
+      "chinese": "儿子",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 29 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:030",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 30,
+      "english": "dentist",
+      "chinese": "牙医",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 30 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:031",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 31,
+      "english": "pilot",
+      "chinese": "飞行员",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 31 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:032",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 32,
+      "english": "photo",
+      "chinese": "照片",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 32 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:033",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 33,
+      "english": "take care of",
+      "chinese": "照顾",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 33 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:034",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 34,
+      "english": "teeth",
+      "chinese": "牙，牙齿",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 34 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:035",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 35,
+      "english": "amazing",
+      "chinese": "令人惊诧的，惊人的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 35 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:036",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 36,
+      "english": "bedroom",
+      "chinese": "卧室",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 36 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:037",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 37,
+      "english": "student",
+      "chinese": "学生",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 37 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:038",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 38,
+      "english": "T-shirt",
+      "chinese": "T恤",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 38 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:039",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 39,
+      "english": "baseball",
+      "chinese": "棒球",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 39 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:040",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 40,
+      "english": "violin",
+      "chinese": "小提琴",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 40 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:041",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 41,
+      "english": "bike",
+      "chinese": "自行车",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 41 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:042",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 42,
+      "english": "present",
+      "chinese": "礼物",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 42 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:043",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 43,
+      "english": "bookbag",
+      "chinese": "书包",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 43 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:044",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 44,
+      "english": "be careful",
+      "chinese": "小心；当心",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 44 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:045",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 45,
+      "english": "aunt",
+      "chinese": "姑母；姨母；婶婶；伯母；舅母",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 45 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:046",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 46,
+      "english": "uncle",
+      "chinese": "姑父；姨父；叔父；伯父；舅父",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 46 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:047",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 47,
+      "english": "cousin",
+      "chinese": "堂（或表）兄弟；堂（或表）姐妹",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 47 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:048",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 48,
+      "english": "beach",
+      "chinese": "沙滩",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 48 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:049",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 49,
+      "english": "swim",
+      "chinese": "游泳",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 49 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:050",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 50,
+      "english": "eat",
+      "chinese": "吃",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 50 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:051",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 51,
+      "english": "holiday",
+      "chinese": "假日",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 51 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:052",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 52,
+      "english": "make sandcastles",
+      "chinese": "堆沙堡",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 52 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:053",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 53,
+      "english": "watch TV",
+      "chinese": "看电视",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 53 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:054",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 54,
+      "english": "laugh",
+      "chinese": "笑",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 54 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:055",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 55,
+      "english": "picnic",
+      "chinese": "野餐",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 55 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:056",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 56,
+      "english": "cookie",
+      "chinese": "曲奇饼",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 56 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:057",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 57,
+      "english": "team",
+      "chinese": "队伍",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 57 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:058",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 58,
+      "english": "soccer",
+      "chinese": "足球",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 58 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:059",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 59,
+      "english": "uniform",
+      "chinese": "队服",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 59 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:060",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 60,
+      "english": "coach",
+      "chinese": "教练",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 60 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:061",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 61,
+      "english": "cheer",
+      "chinese": "欢呼",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 61 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:062",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 62,
+      "english": "group",
+      "chinese": "小组",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 62 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:063",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 63,
+      "english": "win",
+      "chinese": "获胜",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 63 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:064",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 64,
+      "english": "goal",
+      "chinese": "射门",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 64 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:065",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 65,
+      "english": "love",
+      "chinese": "爱",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 65 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:066",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 66,
+      "english": "children",
+      "chinese": "孩子们",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 66 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:067",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 67,
+      "english": "read",
+      "chinese": "阅读",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 67 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:068",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 68,
+      "english": "fly",
+      "chinese": "飞",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 68 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:069",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 69,
+      "english": "do gymnastics",
+      "chinese": "练体操",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 69 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:070",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 70,
+      "english": "draw",
+      "chinese": "画画",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 70 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:071",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 71,
+      "english": "art",
+      "chinese": "美术",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 71 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:072",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 72,
+      "english": "ballet",
+      "chinese": "芭蕾舞",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 72 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:073",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 73,
+      "english": "learn",
+      "chinese": "学习",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 73 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:074",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 74,
+      "english": "chess",
+      "chinese": "国际象棋",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 74 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:075",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 75,
+      "english": "make friends",
+      "chinese": "交朋友",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 75 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:076",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 76,
+      "english": "club",
+      "chinese": "俱乐部；社团",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 76 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:077",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 77,
+      "english": "dragon",
+      "chinese": "龙",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 77 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:078",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 78,
+      "english": "paint",
+      "chinese": "（用颜料）画",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 78 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-1-4:079",
+      "bookId": "polly-level-1",
+      "unitId": "unit-1-4",
+      "order": 79,
+      "english": "dance",
+      "chinese": "跳舞",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 79 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:001",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 1,
+      "english": "classmates",
+      "chinese": "同班同学",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 1 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:002",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 2,
+      "english": "classroom",
+      "chinese": "教室",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 2 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:003",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 3,
+      "english": "country",
+      "chinese": "国家",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 3 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:004",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 4,
+      "english": "town",
+      "chinese": "城镇",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 4 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:005",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 5,
+      "english": "recess",
+      "chinese": "课间休息",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 5 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:006",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 6,
+      "english": "playground",
+      "chinese": "（尤指学校里的）操场，游乐场",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 6 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:007",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 7,
+      "english": "family",
+      "chinese": "家庭",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 7 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:008",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 8,
+      "english": "teacher",
+      "chinese": "教师",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 8 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:009",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 9,
+      "english": "song",
+      "chinese": "歌曲",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 9 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:010",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 10,
+      "english": "parade",
+      "chinese": "（庆祝）游行",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 10 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:011",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 11,
+      "english": "community",
+      "chinese": "社区；群体",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 11 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:012",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 12,
+      "english": "festival",
+      "chinese": "节日",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 104 页，第 12 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:013",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 13,
+      "english": "forest",
+      "chinese": "森林",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 13 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:014",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 14,
+      "english": "plant",
+      "chinese": "植物",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 14 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:015",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 15,
+      "english": "deer",
+      "chinese": "鹿",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 15 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:016",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 16,
+      "english": "squirrel",
+      "chinese": "松鼠",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 16 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:017",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 17,
+      "english": "rabbit",
+      "chinese": "兔",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 17 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:018",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 18,
+      "english": "bear",
+      "chinese": "熊",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 18 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:019",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 19,
+      "english": "home",
+      "chinese": "家",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 19 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:020",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 20,
+      "english": "near",
+      "chinese": "（离……）不远",
+      "partOfSpeech": "prep.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 20 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:021",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 21,
+      "english": "spider",
+      "chinese": "蜘蛛",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 21 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:022",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 22,
+      "english": "a lot of",
+      "chinese": "很多",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 22 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:023",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 23,
+      "english": "herd",
+      "chinese": "兽群；牧群",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 23 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:024",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 24,
+      "english": "find",
+      "chinese": "找到",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 105 页，第 24 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:025",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 25,
+      "english": "mother",
+      "chinese": "母亲",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 25 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:026",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 26,
+      "english": "baby",
+      "chinese": "动物幼崽",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 26 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:027",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 27,
+      "english": "leader",
+      "chinese": "首领；领导",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 27 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:028",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 28,
+      "english": "drink",
+      "chinese": "喝",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 28 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:029",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 29,
+      "english": "water",
+      "chinese": "水",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 29 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:030",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 30,
+      "english": "safe",
+      "chinese": "安全的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 30 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:031",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 31,
+      "english": "help",
+      "chinese": "帮助",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 31 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:032",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 32,
+      "english": "lion",
+      "chinese": "狮子",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 32 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:033",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 33,
+      "english": "trunk",
+      "chinese": "象鼻",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 33 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:034",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 34,
+      "english": "leaves",
+      "chinese": "树叶",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 34 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:035",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 35,
+      "english": "river",
+      "chinese": "河；江；川",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 35 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:036",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 36,
+      "english": "coral reef",
+      "chinese": "珊瑚礁",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 106 页，第 36 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:037",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 37,
+      "english": "ocean",
+      "chinese": "海洋",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 37 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:038",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 38,
+      "english": "crab",
+      "chinese": "螃蟹",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 38 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:039",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 39,
+      "english": "seagrass",
+      "chinese": "海草",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 39 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:040",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 40,
+      "english": "shark",
+      "chinese": "鲨鱼",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 40 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:041",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 41,
+      "english": "turtle",
+      "chinese": "海龟",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 41 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:042",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 42,
+      "english": "type",
+      "chinese": "类型；种类",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 42 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:043",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 43,
+      "english": "hide",
+      "chinese": "躲藏",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 43 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:044",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 44,
+      "english": "keep",
+      "chinese": "（使）保持（某状态）",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 44 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:045",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 45,
+      "english": "neighborhood",
+      "chinese": "邻近地区；街区",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 45 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:046",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 46,
+      "english": "weather",
+      "chinese": "天气",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 46 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:047",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 47,
+      "english": "cold",
+      "chinese": "冷的，寒冷的，温度低的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 47 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:048",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 48,
+      "english": "make a snowman",
+      "chinese": "堆雪人",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 107 页，第 48 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:049",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 49,
+      "english": "gloves",
+      "chinese": "（分手指的）手套",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 49 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:050",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 50,
+      "english": "outside",
+      "chinese": "在外面，在室外",
+      "partOfSpeech": "adv.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 50 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:051",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 51,
+      "english": "nervous",
+      "chinese": "紧张不安的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 51 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:052",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 52,
+      "english": "share",
+      "chinese": "分享",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 52 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:053",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 53,
+      "english": "online",
+      "chinese": "在网上",
+      "partOfSpeech": "adv.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 53 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:054",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 54,
+      "english": "lonely",
+      "chinese": "孤独的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 54 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:055",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 55,
+      "english": "friendly",
+      "chinese": "友好的，友善的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 55 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:056",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 56,
+      "english": "kind",
+      "chinese": "宽容的；体贴的",
+      "partOfSpeech": "adj.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 56 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:057",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 57,
+      "english": "scissors",
+      "chinese": "剪刀",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 57 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:058",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 58,
+      "english": "good at",
+      "chinese": "善于；擅长",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 58 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:059",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 59,
+      "english": "comic book",
+      "chinese": "漫画书",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 59 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:060",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 60,
+      "english": "take photos",
+      "chinese": "拍照片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 108 页，第 60 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:061",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 61,
+      "english": "upload",
+      "chinese": "上传",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 61 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:062",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 62,
+      "english": "website",
+      "chinese": "网站",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 62 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:063",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 63,
+      "english": "story",
+      "chinese": "故事",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 63 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:064",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 64,
+      "english": "fun",
+      "chinese": "乐趣；快乐；享受",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 64 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:065",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 65,
+      "english": "belong to",
+      "chinese": "属于；是……的成员",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 65 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:066",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 66,
+      "english": "meet",
+      "chinese": "（与……）会面，会合",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 66 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:067",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 67,
+      "english": "talk about",
+      "chinese": "谈论；讨论",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 67 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:068",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 68,
+      "english": "each other",
+      "chinese": "互相",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 68 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:069",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 69,
+      "english": "city",
+      "chinese": "城市",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 69 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:070",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 70,
+      "english": "library",
+      "chinese": "图书馆",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 70 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:071",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 71,
+      "english": "museum",
+      "chinese": "博物馆",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 71 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:072",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 72,
+      "english": "subway",
+      "chinese": "地铁",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 109 页，第 72 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:073",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 73,
+      "english": "village",
+      "chinese": "村庄",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 73 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:074",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 74,
+      "english": "weekend",
+      "chinese": "周末",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 74 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:075",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 75,
+      "english": "supermarket",
+      "chinese": "超市",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 75 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:076",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 76,
+      "english": "mail carrier",
+      "chinese": "邮递员",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 76 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:077",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 77,
+      "english": "hospital",
+      "chinese": "医院",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 77 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:078",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 78,
+      "english": "police officer",
+      "chinese": "警察",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 78 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:079",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 79,
+      "english": "work",
+      "chinese": "工作",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 79 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:080",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 80,
+      "english": "doctor",
+      "chinese": "医生",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 80 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:081",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 81,
+      "english": "live",
+      "chinese": "住，居住",
+      "partOfSpeech": "v.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 81 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:082",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 82,
+      "english": "by bus",
+      "chinese": "坐公交车，乘公共汽车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 82 词"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-level-1:unit-5-8:083",
+      "bookId": "polly-level-1",
+      "unitId": "unit-5-8",
+      "order": 83,
+      "english": "nurse",
+      "chinese": "护士",
+      "partOfSpeech": "n.",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153",
+        "page": "第 110 页，第 83 词"
+      },
+      "audit": "verified"
+    }
+  ]
+}

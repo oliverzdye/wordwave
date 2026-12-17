@@ -1,0 +1,790 @@
+{
+  "a": {
+    "syllables": ["a"],
+    "stress": 0,
+    "tip": "a 单独强调时可读 /eɪ/，放在句子中常轻读 /ə/。"
+  },
+  "all": {
+    "syllables": ["all"],
+    "stress": 0
+  },
+  "amazing": {
+    "syllables": ["a", "maz", "ing"],
+    "stress": 1
+  },
+  "and": {
+    "syllables": ["and"],
+    "stress": 0
+  },
+  "apple": {
+    "syllables": ["ap", "ple"],
+    "stress": 0,
+    "tip": "最后的 le 和前面的辅音一起形成一个音节。"
+  },
+  "around": {
+    "syllables": ["a", "round"],
+    "stress": 1
+  },
+  "baby": {
+    "syllables": ["ba", "by"],
+    "stress": 0
+  },
+  "back": {
+    "syllables": ["back"],
+    "stress": 0
+  },
+  "bag": {
+    "syllables": ["bag"],
+    "stress": 0
+  },
+  "ball": {
+    "syllables": ["ball"],
+    "stress": 0
+  },
+  "balloon": {
+    "syllables": ["bal", "loon"],
+    "stress": 1
+  },
+  "bathroom": {
+    "syllables": ["bath", "room"],
+    "stress": 0
+  },
+  "be": {
+    "syllables": ["be"],
+    "stress": 0
+  },
+  "beautiful": {
+    "syllables": ["beau", "ti", "ful"],
+    "stress": 0
+  },
+  "bed": {
+    "syllables": ["bed"],
+    "stress": 0
+  },
+  "bedroom": {
+    "syllables": ["bed", "room"],
+    "stress": 0
+  },
+  "big": {
+    "syllables": ["big"],
+    "stress": 0
+  },
+  "bird": {
+    "syllables": ["bird"],
+    "stress": 0
+  },
+  "black": {
+    "syllables": ["black"],
+    "stress": 0
+  },
+  "blue": {
+    "syllables": ["blue"],
+    "stress": 0
+  },
+  "book": {
+    "syllables": ["book"],
+    "stress": 0
+  },
+  "box": {
+    "syllables": ["box"],
+    "stress": 0
+  },
+  "brother": {
+    "syllables": ["broth", "er"],
+    "stress": 0
+  },
+  "but": {
+    "syllables": ["but"],
+    "stress": 0
+  },
+  "bye": {
+    "syllables": ["bye"],
+    "stress": 0
+  },
+  "can": {
+    "syllables": ["can"],
+    "stress": 0
+  },
+  "cap": {
+    "syllables": ["cap"],
+    "stress": 0
+  },
+  "cat": {
+    "syllables": ["cat"],
+    "stress": 0
+  },
+  "chair": {
+    "syllables": ["chair"],
+    "stress": 0,
+    "tip": "ch 合起来发 /tʃ/。"
+  },
+  "cheep": {
+    "syllables": ["cheep"],
+    "stress": 0,
+    "tip": "ch 合起来发 /tʃ/；ee 合起来读 /iː/。"
+  },
+  "close": {
+    "syllables": ["close"],
+    "stress": 0
+  },
+  "clothes": {
+    "syllables": ["clothes"],
+    "stress": 0
+  },
+  "colour": {
+    "syllables": ["col", "our"],
+    "stress": 0
+  },
+  "colourful": {
+    "syllables": ["col", "our", "ful"],
+    "stress": 0
+  },
+  "come": {
+    "syllables": ["come"],
+    "stress": 0
+  },
+  "cooking": {
+    "syllables": ["cook", "ing"],
+    "stress": 0
+  },
+  "count": {
+    "syllables": ["count"],
+    "stress": 0
+  },
+  "dad": {
+    "syllables": ["dad"],
+    "stress": 0
+  },
+  "daddy": {
+    "syllables": ["dad", "dy"],
+    "stress": 0
+  },
+  "day": {
+    "syllables": ["day"],
+    "stress": 0
+  },
+  "dear": {
+    "syllables": ["dear"],
+    "stress": 0
+  },
+  "do": {
+    "syllables": ["do"],
+    "stress": 0
+  },
+  "dog": {
+    "syllables": ["dog"],
+    "stress": 0
+  },
+  "door": {
+    "syllables": ["door"],
+    "stress": 0
+  },
+  "egg": {
+    "syllables": ["egg"],
+    "stress": 0
+  },
+  "eight": {
+    "syllables": ["eight"],
+    "stress": 0,
+    "tip": "eigh 合起来读 /eɪ/。"
+  },
+  "eleven": {
+    "syllables": ["e", "lev", "en"],
+    "stress": 1
+  },
+  "eraser": {
+    "syllables": ["e", "ras", "er"],
+    "stress": 1
+  },
+  "everybody": {
+    "syllables": ["ev", "ery", "bod", "y"],
+    "stress": 0
+  },
+  "everyone": {
+    "syllables": ["ev", "ery", "one"],
+    "stress": 0
+  },
+  "everywhere": {
+    "syllables": ["ev", "ery", "where"],
+    "stress": 0
+  },
+  "family": {
+    "syllables": ["fam", "i", "ly"],
+    "stress": 0
+  },
+  "find": {
+    "syllables": ["find"],
+    "stress": 0
+  },
+  "first": {
+    "syllables": ["first"],
+    "stress": 0
+  },
+  "five": {
+    "syllables": ["five"],
+    "stress": 0
+  },
+  "for": {
+    "syllables": ["for"],
+    "stress": 0
+  },
+  "four": {
+    "syllables": ["four"],
+    "stress": 0
+  },
+  "friend": {
+    "syllables": ["friend"],
+    "stress": 0,
+    "tip": "这里 ie 合起来读 /e/，留意中间的 i。"
+  },
+  "from": {
+    "syllables": ["from"],
+    "stress": 0
+  },
+  "fun": {
+    "syllables": ["fun"],
+    "stress": 0
+  },
+  "game": {
+    "syllables": ["game"],
+    "stress": 0
+  },
+  "good": {
+    "syllables": ["good"],
+    "stress": 0
+  },
+  "goodbye": {
+    "syllables": ["good", "bye"],
+    "stress": 1
+  },
+  "grandma": {
+    "syllables": ["grand", "ma"],
+    "stress": 0
+  },
+  "grandpa": {
+    "syllables": ["grand", "pa"],
+    "stress": 0
+  },
+  "great": {
+    "syllables": ["great"],
+    "stress": 0
+  },
+  "green": {
+    "syllables": ["green"],
+    "stress": 0,
+    "tip": "ee 合起来读 /iː/。"
+  },
+  "guess": {
+    "syllables": ["guess"],
+    "stress": 0
+  },
+  "happy": {
+    "syllables": ["hap", "py"],
+    "stress": 0
+  },
+  "have": {
+    "syllables": ["have"],
+    "stress": 0
+  },
+  "he": {
+    "syllables": ["he"],
+    "stress": 0
+  },
+  "hello": {
+    "syllables": ["hel", "lo"],
+    "stress": 1
+  },
+  "help": {
+    "syllables": ["help"],
+    "stress": 0
+  },
+  "here": {
+    "syllables": ["here"],
+    "stress": 0
+  },
+  "hi": {
+    "syllables": ["hi"],
+    "stress": 0
+  },
+  "home": {
+    "syllables": ["home"],
+    "stress": 0
+  },
+  "hooray": {
+    "syllables": ["hoo", "ray"],
+    "stress": 1
+  },
+  "how": {
+    "syllables": ["how"],
+    "stress": 0
+  },
+  "hungry": {
+    "syllables": ["hun", "gry"],
+    "stress": 0
+  },
+  "i": {
+    "syllables": ["i"],
+    "stress": 0
+  },
+  "in": {
+    "syllables": ["in"],
+    "stress": 0
+  },
+  "it": {
+    "syllables": ["it"],
+    "stress": 0
+  },
+  "kid": {
+    "syllables": ["kid"],
+    "stress": 0
+  },
+  "kitchen": {
+    "syllables": ["kitch", "en"],
+    "stress": 0
+  },
+  "know": {
+    "syllables": ["know"],
+    "stress": 0,
+    "tip": "开头的 k 不发音，kn 合起来读 /n/。"
+  },
+  "let's": {
+    "syllables": ["let's"],
+    "stress": 0,
+    "tip": "let’s 是 let us 的缩写，注意中间的撇号。"
+  },
+  "like": {
+    "syllables": ["like"],
+    "stress": 0
+  },
+  "listen": {
+    "syllables": ["lis", "ten"],
+    "stress": 0
+  },
+  "little": {
+    "syllables": ["lit", "tle"],
+    "stress": 0
+  },
+  "look": {
+    "syllables": ["look"],
+    "stress": 0
+  },
+  "love": {
+    "syllables": ["love"],
+    "stress": 0
+  },
+  "lucky": {
+    "syllables": ["luck", "y"],
+    "stress": 0
+  },
+  "magical": {
+    "syllables": ["mag", "i", "cal"],
+    "stress": 0,
+    "tip": "先听三个音节的节奏，第一拍读得更重。"
+  },
+  "make": {
+    "syllables": ["make"],
+    "stress": 0
+  },
+  "many": {
+    "syllables": ["man", "y"],
+    "stress": 0
+  },
+  "me": {
+    "syllables": ["me"],
+    "stress": 0
+  },
+  "meet": {
+    "syllables": ["meet"],
+    "stress": 0
+  },
+  "miaow": {
+    "syllables": ["mi", "aow"],
+    "stress": 1,
+    "tip": "跟着整词模仿猫叫声，后面一拍更重。"
+  },
+  "morning": {
+    "syllables": ["morn", "ing"],
+    "stress": 0
+  },
+  "mum": {
+    "syllables": ["mum"],
+    "stress": 0
+  },
+  "mummy": {
+    "syllables": ["mum", "my"],
+    "stress": 0
+  },
+  "my": {
+    "syllables": ["my"],
+    "stress": 0
+  },
+  "name": {
+    "syllables": ["name"],
+    "stress": 0
+  },
+  "new": {
+    "syllables": ["new"],
+    "stress": 0
+  },
+  "nice": {
+    "syllables": ["nice"],
+    "stress": 0
+  },
+  "nine": {
+    "syllables": ["nine"],
+    "stress": 0
+  },
+  "no": {
+    "syllables": ["no"],
+    "stress": 0
+  },
+  "not": {
+    "syllables": ["not"],
+    "stress": 0
+  },
+  "now": {
+    "syllables": ["now"],
+    "stress": 0
+  },
+  "number": {
+    "syllables": ["num", "ber"],
+    "stress": 0
+  },
+  "oh": {
+    "syllables": ["oh"],
+    "stress": 0
+  },
+  "on": {
+    "syllables": ["on"],
+    "stress": 0
+  },
+  "one": {
+    "syllables": ["one"],
+    "stress": 0
+  },
+  "only": {
+    "syllables": ["on", "ly"],
+    "stress": 0
+  },
+  "open": {
+    "syllables": ["o", "pen"],
+    "stress": 0
+  },
+  "orange": {
+    "syllables": ["or", "ange"],
+    "stress": 0
+  },
+  "our": {
+    "syllables": ["our"],
+    "stress": 0
+  },
+  "pack": {
+    "syllables": ["pack"],
+    "stress": 0
+  },
+  "paint": {
+    "syllables": ["paint"],
+    "stress": 0
+  },
+  "pen": {
+    "syllables": ["pen"],
+    "stress": 0
+  },
+  "pencil": {
+    "syllables": ["pen", "cil"],
+    "stress": 0
+  },
+  "people": {
+    "syllables": ["peo", "ple"],
+    "stress": 0
+  },
+  "photo": {
+    "syllables": ["pho", "to"],
+    "stress": 0
+  },
+  "picture": {
+    "syllables": ["pic", "ture"],
+    "stress": 0
+  },
+  "pink": {
+    "syllables": ["pink"],
+    "stress": 0
+  },
+  "play": {
+    "syllables": ["play"],
+    "stress": 0
+  },
+  "please": {
+    "syllables": ["please"],
+    "stress": 0
+  },
+  "point": {
+    "syllables": ["point"],
+    "stress": 0
+  },
+  "purple": {
+    "syllables": ["pur", "ple"],
+    "stress": 0
+  },
+  "put": {
+    "syllables": ["put"],
+    "stress": 0
+  },
+  "rainbow": {
+    "syllables": ["rain", "bow"],
+    "stress": 0
+  },
+  "read": {
+    "syllables": ["read"],
+    "stress": 0,
+    "tip": "表示“阅读”的原形在这里读 /riːd/。"
+  },
+  "red": {
+    "syllables": ["red"],
+    "stress": 0
+  },
+  "right": {
+    "syllables": ["right"],
+    "stress": 0,
+    "tip": "igh 合起来读 /aɪ/。"
+  },
+  "room": {
+    "syllables": ["room"],
+    "stress": 0
+  },
+  "rope": {
+    "syllables": ["rope"],
+    "stress": 0
+  },
+  "ruler": {
+    "syllables": ["rul", "er"],
+    "stress": 0
+  },
+  "run": {
+    "syllables": ["run"],
+    "stress": 0
+  },
+  "say": {
+    "syllables": ["say"],
+    "stress": 0
+  },
+  "school": {
+    "syllables": ["school"],
+    "stress": 0,
+    "tip": "sch 中的 ch 在这个词里读 /k/，oo 合起来读 /uː/。"
+  },
+  "schoolbag": {
+    "syllables": ["school", "bag"],
+    "stress": 0
+  },
+  "see": {
+    "syllables": ["see"],
+    "stress": 0,
+    "tip": "ee 合起来读 /iː/。"
+  },
+  "seven": {
+    "syllables": ["sev", "en"],
+    "stress": 0
+  },
+  "share": {
+    "syllables": ["share"],
+    "stress": 0
+  },
+  "she": {
+    "syllables": ["she"],
+    "stress": 0,
+    "tip": "sh 合起来发 /ʃ/，不要拆开读。"
+  },
+  "show": {
+    "syllables": ["show"],
+    "stress": 0
+  },
+  "sing": {
+    "syllables": ["sing"],
+    "stress": 0
+  },
+  "sister": {
+    "syllables": ["sis", "ter"],
+    "stress": 0
+  },
+  "sit": {
+    "syllables": ["sit"],
+    "stress": 0
+  },
+  "six": {
+    "syllables": ["six"],
+    "stress": 0
+  },
+  "so": {
+    "syllables": ["so"],
+    "stress": 0
+  },
+  "song": {
+    "syllables": ["song"],
+    "stress": 0
+  },
+  "stand": {
+    "syllables": ["stand"],
+    "stress": 0
+  },
+  "story": {
+    "syllables": ["sto", "ry"],
+    "stress": 0
+  },
+  "sun": {
+    "syllables": ["sun"],
+    "stress": 0
+  },
+  "sweet": {
+    "syllables": ["sweet"],
+    "stress": 0
+  },
+  "table": {
+    "syllables": ["ta", "ble"],
+    "stress": 0
+  },
+  "ten": {
+    "syllables": ["ten"],
+    "stress": 0
+  },
+  "thank": {
+    "syllables": ["thank"],
+    "stress": 0,
+    "tip": "th 合起来发一个音，舌尖轻放在上下牙之间。"
+  },
+  "that": {
+    "syllables": ["that"],
+    "stress": 0
+  },
+  "the": {
+    "syllables": ["the"],
+    "stress": 0
+  },
+  "their": {
+    "syllables": ["their"],
+    "stress": 0
+  },
+  "there": {
+    "syllables": ["there"],
+    "stress": 0
+  },
+  "they": {
+    "syllables": ["they"],
+    "stress": 0
+  },
+  "thing": {
+    "syllables": ["thing"],
+    "stress": 0
+  },
+  "think": {
+    "syllables": ["think"],
+    "stress": 0,
+    "tip": "th 合起来发一个音，舌尖轻放在上下牙之间。"
+  },
+  "this": {
+    "syllables": ["this"],
+    "stress": 0
+  },
+  "three": {
+    "syllables": ["three"],
+    "stress": 0,
+    "tip": "th 合起来发一个音；ee 合起来读 /iː/。"
+  },
+  "to": {
+    "syllables": ["to"],
+    "stress": 0
+  },
+  "today": {
+    "syllables": ["to", "day"],
+    "stress": 1
+  },
+  "together": {
+    "syllables": ["to", "geth", "er"],
+    "stress": 1
+  },
+  "too": {
+    "syllables": ["too"],
+    "stress": 0
+  },
+  "toy": {
+    "syllables": ["toy"],
+    "stress": 0
+  },
+  "twelve": {
+    "syllables": ["twelve"],
+    "stress": 0
+  },
+  "twin": {
+    "syllables": ["twin"],
+    "stress": 0
+  },
+  "two": {
+    "syllables": ["two"],
+    "stress": 0
+  },
+  "umbrella": {
+    "syllables": ["um", "brel", "la"],
+    "stress": 1
+  },
+  "under": {
+    "syllables": ["un", "der"],
+    "stress": 0
+  },
+  "want": {
+    "syllables": ["want"],
+    "stress": 0
+  },
+  "we": {
+    "syllables": ["we"],
+    "stress": 0
+  },
+  "welcome": {
+    "syllables": ["wel", "come"],
+    "stress": 0
+  },
+  "what": {
+    "syllables": ["what"],
+    "stress": 0
+  },
+  "where": {
+    "syllables": ["where"],
+    "stress": 0
+  },
+  "who": {
+    "syllables": ["who"],
+    "stress": 0
+  },
+  "with": {
+    "syllables": ["with"],
+    "stress": 0
+  },
+  "world": {
+    "syllables": ["world"],
+    "stress": 0
+  },
+  "worry": {
+    "syllables": ["wor", "ry"],
+    "stress": 0
+  },
+  "write": {
+    "syllables": ["write"],
+    "stress": 0,
+    "tip": "开头的 w 不发音，听整词再记拼写。"
+  },
+  "yellow": {
+    "syllables": ["yel", "low"],
+    "stress": 0
+  },
+  "yes": {
+    "syllables": ["yes"],
+    "stress": 0
+  },
+  "you": {
+    "syllables": ["you"],
+    "stress": 0
+  },
+  "your": {
+    "syllables": ["your"],
+    "stress": 0
+  }
+}

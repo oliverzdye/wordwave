@@ -1,0 +1,218 @@
+[
+  {
+    "id": "fltrp-provided-2024-3a",
+    "seriesId": "fltrp-provided-2024",
+    "grade": 3,
+    "volume": "upper",
+    "title": "三年级上册",
+    "edition": "2024新版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-2024-3a.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级上册英语单词表.pdf",
+      "sha256": "c3cf0a26bdfe2f8366d68393591ec1ec0e112dc44a5e03e2288efb39bc4907b3"
+    }
+  },
+  {
+    "id": "fltrp-provided-2024-3b",
+    "seriesId": "fltrp-provided-2024",
+    "grade": 3,
+    "volume": "lower",
+    "title": "三年级下册",
+    "edition": "2024新版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-2024-3b.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级下册英语单词表.pdf",
+      "sha256": "d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1"
+    }
+  },
+  {
+    "id": "fltrp-provided-2024-4a",
+    "seriesId": "fltrp-provided-2024",
+    "grade": 4,
+    "volume": "upper",
+    "title": "四年级上册",
+    "edition": "2024新版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-2024-4a.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级上册英语单词表.pdf",
+      "sha256": "c3cf0a26bdfe2f8366d68393591ec1ec0e112dc44a5e03e2288efb39bc4907b3"
+    }
+  },
+  {
+    "id": "fltrp-provided-2024-4b",
+    "seriesId": "fltrp-provided-2024",
+    "grade": 4,
+    "volume": "lower",
+    "title": "四年级下册",
+    "edition": "2024新版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-2024-4b.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级下册英语单词表.pdf",
+      "sha256": "d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1"
+    }
+  },
+  {
+    "id": "fltrp-provided-2024-5a",
+    "seriesId": "fltrp-provided-2024",
+    "grade": 5,
+    "volume": "upper",
+    "title": "五年级上册",
+    "edition": "2024新版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-2024-5a.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级上册英语单词表.pdf",
+      "sha256": "c3cf0a26bdfe2f8366d68393591ec1ec0e112dc44a5e03e2288efb39bc4907b3"
+    }
+  },
+  {
+    "id": "fltrp-provided-2024-5b",
+    "seriesId": "fltrp-provided-2024",
+    "grade": 5,
+    "volume": "lower",
+    "title": "五年级下册",
+    "edition": "2024新版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-2024-5b.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级下册英语单词表.pdf",
+      "sha256": "d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1"
+    }
+  },
+  {
+    "id": "fltrp-provided-legacy-6a",
+    "seriesId": "fltrp-provided-legacy",
+    "grade": 6,
+    "volume": "upper",
+    "title": "六年级上册",
+    "edition": "用户提供教材",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-legacy-6a.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级上册英语单词表.pdf",
+      "sha256": "c3cf0a26bdfe2f8366d68393591ec1ec0e112dc44a5e03e2288efb39bc4907b3"
+    }
+  },
+  {
+    "id": "fltrp-provided-legacy-6b",
+    "seriesId": "fltrp-provided-legacy",
+    "grade": 6,
+    "volume": "lower",
+    "title": "六年级下册",
+    "edition": "旧版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-legacy-6b.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级下册英语单词表.pdf",
+      "sha256": "d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1"
+    }
+  },
+  {
+    "id": "polly-level-1",
+    "seriesId": "polly",
+    "level": 1,
+    "title": "Level 1",
+    "edition": "用户提供教材照片",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-28.1",
+    "lexiconUrl": "/lexicons/polly-level-1.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "Polly 小班课 Level 1 词表照片（按单元范围和页码排序的照片哈希汇总）",
+      "sha256": "ae4adcbd57db64f4cfca620e8dc423266cef3b8697d08701236a564a4a75f153"
+    }
+  },
+  {
+    "id": "polly-level-3",
+    "seriesId": "polly",
+    "level": 3,
+    "title": "Level 3",
+    "edition": "用户提供教材照片",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-28.1",
+    "lexiconUrl": "/lexicons/polly-level-3.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "Polly 小班课 Level 3 词表照片（按单元范围和页码排序的照片哈希汇总）",
+      "sha256": "01675b620262ae32e398aa6f2ea7871e96258b6890f7580fab1b883f1ca4b7c6"
+    }
+  },
+  {
+    "id": "polly-foreign-s1",
+    "seriesId": "polly-foreign",
+    "level": 1,
+    "title": "S1",
+    "edition": "用户提供教材 PDF（PE 词句表）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-12-02.1",
+    "lexiconUrl": "/lexicons/polly-foreign-s1.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "PE S1 词句表（U1-U4、U5-U8、U9-U12 PDF 汇总）",
+      "sha256": "aa76ca235c539398f96256401ce19596a35f084b774e896705e4e2508aa3ab1b"
+    }
+  },
+  {
+    "id": "polly-foreign-s2",
+    "seriesId": "polly-foreign",
+    "level": 2,
+    "title": "S2",
+    "edition": "用户提供教材 PDF（PE 词句表）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-12-02.1",
+    "lexiconUrl": "/lexicons/polly-foreign-s2.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "PE S2 词句表（U1-U4、U5-U8、U9-U12 PDF 汇总）",
+      "sha256": "61fd5e6816bf2a9b3e44d8319325d754f4a615743665969154ed32ced98a7bf5"
+    }
+  },
+  {
+    "id": "polly-foreign-s3",
+    "seriesId": "polly-foreign",
+    "level": 3,
+    "title": "S3",
+    "edition": "用户提供教材 PDF（PE 词句表）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-12-02.1",
+    "lexiconUrl": "/lexicons/polly-foreign-s3.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "PE S3 词句表（U1-U4、U5-U8、U9-U12 PDF 汇总）",
+      "sha256": "7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f"
+    }
+  }
+]

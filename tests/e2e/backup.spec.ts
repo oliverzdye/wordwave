@@ -1,0 +1,25 @@
+import { test, expect } from "@playwright/test";
+import { createWords, openBooks } from "./helpers";
+test("下载、清空、恢复备份并继续练习", async ({ page }) => {
+  await createWords(page);
+  await page.getByLabel("输入英文").fill("apple");
+  await page.getByRole("button", { name: "检查拼写" }).click();
+  await expect(page.getByText("拼对了！")).toBeVisible();
+  await page.getByRole("button", { name: "稍后继续" }).click();
+  await page.getByRole("link", { name: "我的", exact: true }).click();
+  await page.getByRole("link", { name: "词表与备份" }).click();
+  const downloadPromise = page.waitForEvent("download");
+  await page.getByRole("button", { name: "下载学习备份" }).click();
+  const download = await downloadPromise;
+  const path = await download.path();
+  expect(path).toBeTruthy();
+  await page.getByRole("button", { name: "清空本机数据" }).click();
+  await page.getByRole("button", { name: "确认清空", exact: true }).click();
+  await expect(page.getByText("本机数据已清空。")).toBeVisible();
+  await page.getByLabel("恢复学习备份", { exact: true }).setInputFiles(path!);
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.getByRole("button", { name: "确认导入", exact: true }).click();
+  await expect(page.getByText("导入完成，已有记录已保留。")).toBeVisible();
+  await openBooks(page);
+  await expect(page.getByRole("heading", { name: "浏览器验收词表" })).toBeVisible();
+});

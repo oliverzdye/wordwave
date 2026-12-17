@@ -1,0 +1,2074 @@
+{
+  "schemaVersion": 1,
+  "id": "provided:fltrp-legacy-6b",
+  "origin": "provided",
+  "contentVersion": "2026-11-15.1",
+  "title": "六年级下册",
+  "book": {
+    "id": "fltrp-provided-legacy-6b",
+    "seriesId": "fltrp-provided-legacy",
+    "grade": 6,
+    "volume": "lower",
+    "title": "六年级下册",
+    "edition": "旧版（原表标注）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-11-15.1",
+    "lexiconUrl": "/lexicons/fltrp-provided-legacy-6b.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "外研版3-6年级下册英语单词表.pdf",
+      "sha256": "d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1"
+    }
+  },
+  "units": [
+    {
+      "id": "unit-1",
+      "title": "Unit 1",
+      "order": 1
+    },
+    {
+      "id": "unit-2",
+      "title": "Unit 2",
+      "order": 2
+    },
+    {
+      "id": "unit-3",
+      "title": "Unit 3",
+      "order": 3
+    },
+    {
+      "id": "unit-4",
+      "title": "Unit 4",
+      "order": 4
+    },
+    {
+      "id": "unit-5",
+      "title": "Unit 5",
+      "order": 5
+    },
+    {
+      "id": "unit-6",
+      "title": "Unit 6",
+      "order": 6
+    }
+  ],
+  "entries": [
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:001",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 1,
+      "english": "sign",
+      "chinese": "指示牌，标牌",
+      "phonetic": "/saɪn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:002",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 2,
+      "english": "quiet",
+      "chinese": "安静的；轻声的",
+      "phonetic": "/ˈkwaɪət/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:003",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 3,
+      "english": "parking",
+      "chinese": "（车辆等的）停放",
+      "phonetic": "/ˈpɑːkɪŋ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:004",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 4,
+      "english": "litter",
+      "chinese": "垃圾；乱扔垃圾",
+      "phonetic": "/ˈlɪtə(r)/",
+      "partOfSpeech": "名词/动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 5,
+      "english": "bin",
+      "chinese": "垃圾箱，垃圾桶",
+      "phonetic": "/bɪn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 6,
+      "english": "notebook",
+      "chinese": "笔记本",
+      "phonetic": "/ˈnəʊtbʊk/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 7,
+      "english": "contact",
+      "chinese": "联系，联络",
+      "phonetic": "/ˈkɒntækt/",
+      "partOfSpeech": "动词/名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:008",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 8,
+      "english": "information",
+      "chinese": "资料；消息",
+      "phonetic": "/ˌɪnfəˈmeɪʃn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:009",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 9,
+      "english": "if",
+      "chinese": "如果",
+      "phonetic": "/ɪf/",
+      "partOfSpeech": "连词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:module-5:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 10,
+      "english": "loudly",
+      "chinese": "大声地",
+      "phonetic": "/ˈlaʊdli/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:011",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 11,
+      "english": "stranger",
+      "chinese": "陌生人",
+      "phonetic": "/ˈstreɪndʒə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:012",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 12,
+      "english": "wild",
+      "chinese": "野生的",
+      "phonetic": "/waɪld/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:013",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 13,
+      "english": "behind",
+      "chinese": "在 ……后面",
+      "phonetic": "/bɪˈhaɪnd/",
+      "partOfSpeech": "介词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:014",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 14,
+      "english": "behaviour",
+      "chinese": "行为，举止",
+      "phonetic": "/bɪˈheɪvjə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:015",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 15,
+      "english": "toilet",
+      "chinese": "厕所，洗手间，卫生间",
+      "phonetic": "/ˈtɔɪlət/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:016",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 16,
+      "english": "ouch",
+      "chinese": "哎呦（突然感到疼痛时的叫声）",
+      "phonetic": "/aʊtʃ/",
+      "partOfSpeech": "感叹词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:017",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 17,
+      "english": "wake",
+      "chinese": "醒来，睡醒",
+      "phonetic": "/weɪk/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:018",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 18,
+      "english": "whew",
+      "chinese": "哟，哎呀",
+      "phonetic": "/hjuː/",
+      "partOfSpeech": "感叹词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:019",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 19,
+      "english": "quietly",
+      "chinese": "安静地；轻声地",
+      "phonetic": "/ˈkwaɪətli/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:020",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 20,
+      "english": "nicely",
+      "chinese": "令人满意地；令人愉快地",
+      "phonetic": "/ˈnaɪsli/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-1:021",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-1",
+      "order": 21,
+      "english": "tool",
+      "chinese": "工具",
+      "phonetic": "/tuːl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:001",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 1,
+      "english": "flood",
+      "chinese": "洪水，水灾",
+      "phonetic": "/flʌd/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:002",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 2,
+      "english": "tsunami",
+      "chinese": "海啸",
+      "phonetic": "/tsuːˈnɑːmi/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:003",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 3,
+      "english": "thunder",
+      "chinese": "雷声",
+      "phonetic": "/ˈθʌndə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:004",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 4,
+      "english": "lightning",
+      "chinese": "闪电",
+      "phonetic": "/ˈlaɪtnɪŋ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 5,
+      "english": "movement",
+      "chinese": "运动",
+      "phonetic": "/ˈmuːvmənt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 6,
+      "english": "onto",
+      "chinese": "到 ……上",
+      "phonetic": "/ˈɒntuː/",
+      "partOfSpeech": "介词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 7,
+      "english": "wave",
+      "chinese": "海浪",
+      "phonetic": "/weɪv/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:008",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 8,
+      "english": "volcanic",
+      "chinese": "火山的",
+      "phonetic": "/vɒlˈkænɪk/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:009",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 9,
+      "english": "eruption",
+      "chinese": "（火山）爆发，喷发",
+      "phonetic": "/ɪˈrʌpʃn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:010",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 10,
+      "english": "safety",
+      "chinese": "安全",
+      "phonetic": "/ˈseɪfti/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:011",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 11,
+      "english": "quiz",
+      "chinese": "小测验，小考",
+      "phonetic": "/kwɪz/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:012",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 12,
+      "english": "inside",
+      "chinese": "往里面",
+      "phonetic": "/ɪnˈsaɪd/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:013",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 13,
+      "english": "area",
+      "chinese": "地区，区域",
+      "phonetic": "/ˈeəriə/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:014",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 14,
+      "english": "cupboard",
+      "chinese": "橱柜；衣柜",
+      "phonetic": "/ˈkʌbəd/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:015",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 15,
+      "english": "fridge",
+      "chinese": "冰箱",
+      "phonetic": "/frɪdʒ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:016",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 16,
+      "english": "January",
+      "chinese": "一月",
+      "phonetic": "/ˈdʒænjuəri/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "properNoun",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:017",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 17,
+      "english": "eastern",
+      "chinese": "东部的；来自东部的",
+      "phonetic": "/ˈiːstən/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:018",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 18,
+      "english": "highway",
+      "chinese": "公路",
+      "phonetic": "/ˈhaɪweɪ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:module-5:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 19,
+      "english": "nothing",
+      "chinese": "没有东西",
+      "phonetic": "/ˈnʌθɪŋ/",
+      "partOfSpeech": "代词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:020",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 20,
+      "english": "bakery",
+      "chinese": "面包烘房；面包店",
+      "phonetic": "/ˈbeɪkəri/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:021",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 21,
+      "english": "package",
+      "chinese": "（包装食物等的）盒，包",
+      "phonetic": "/ˈpækɪdʒ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:022",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 22,
+      "english": "owner",
+      "chinese": "所有人",
+      "phonetic": "/ˈəʊnə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:023",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 23,
+      "english": "decision",
+      "chinese": "决定",
+      "phonetic": "/dɪˈsɪʒn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:024",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 24,
+      "english": "warning",
+      "chinese": "警告，警示；告诫",
+      "phonetic": "/ˈwɔːnɪŋ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:025",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 25,
+      "english": "rat",
+      "chinese": "大老鼠",
+      "phonetic": "/ræt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:026",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 26,
+      "english": "snake",
+      "chinese": "蛇",
+      "phonetic": "/sneɪk/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-2:027",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-2",
+      "order": 27,
+      "english": "parrot",
+      "chinese": "鹦鹉",
+      "phonetic": "/ˈpærət/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:001",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 1,
+      "english": "frog",
+      "chinese": "蛙，青蛙",
+      "phonetic": "/frɒɡ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:002",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 2,
+      "english": "sloth",
+      "chinese": "树懒",
+      "phonetic": "/sləʊθ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:003",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 3,
+      "english": "digest",
+      "chinese": "消化",
+      "phonetic": "/daɪˈdʒest/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:004",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 4,
+      "english": "gecko",
+      "chinese": "壁虎",
+      "phonetic": "/ˈɡekəʊ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 5,
+      "english": "tail",
+      "chinese": "尾巴",
+      "phonetic": "/teɪl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 6,
+      "english": "ever",
+      "chinese": "总是",
+      "phonetic": "/ˈevə(r)/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 7,
+      "english": "dolphin",
+      "chinese": "海豚",
+      "phonetic": "/ˈdɒlfɪn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:008",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 8,
+      "english": "squirrel",
+      "chinese": "松鼠",
+      "phonetic": "/ˈskwɪrəl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:009",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 9,
+      "english": "fox",
+      "chinese": "狐狸",
+      "phonetic": "/fɒks/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:010",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 10,
+      "english": "broken",
+      "chinese": "骨折的",
+      "phonetic": "/ˈbrəʊkən/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:011",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 11,
+      "english": "weekend",
+      "chinese": "周末",
+      "phonetic": "/ˈwiːkend/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:012",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 12,
+      "english": "glad",
+      "chinese": "高兴的，开心的",
+      "phonetic": "/ɡlæd/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:013",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 13,
+      "english": "kangaroo",
+      "chinese": "袋鼠",
+      "phonetic": "/ˌkæŋɡəˈruː/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:014",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 14,
+      "english": "Australian",
+      "chinese": "澳大利亚的",
+      "phonetic": "/ɒˈstreɪliən/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "properNoun",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:015",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 15,
+      "english": "seal",
+      "chinese": "海豹",
+      "phonetic": "/siːl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-3:016",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-3",
+      "order": 16,
+      "english": "village",
+      "chinese": "乡村，村庄",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:001",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 1,
+      "english": "create",
+      "chinese": "创造；创作",
+      "phonetic": "/kriːˈeɪt/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:002",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 2,
+      "english": "building",
+      "chinese": "建筑",
+      "phonetic": "/ˈbɪldɪŋ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:003",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 3,
+      "english": "sculpture",
+      "chinese": "雕塑，雕塑作品",
+      "phonetic": "/ˈskʌlptʃə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:004",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 4,
+      "english": "artist",
+      "chinese": "画家，美术家；艺术家",
+      "phonetic": "/ˈɑːtɪst/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 5,
+      "english": "whose",
+      "chinese": "谁的",
+      "phonetic": "/huːz/",
+      "partOfSpeech": "代词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 6,
+      "english": "matchstick",
+      "chinese": "火柴杆，火柴棍",
+      "phonetic": "/ˈmætʃstɪk/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 7,
+      "english": "believe",
+      "chinese": "相信",
+      "phonetic": "/bɪˈliːv/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:008",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 8,
+      "english": "artwork",
+      "chinese": "艺术作品",
+      "phonetic": "/ˈɑːtwɜːk/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:009",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 9,
+      "english": "bookshop",
+      "chinese": "书店",
+      "phonetic": "/ˈbʊkʃɒp/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:010",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 10,
+      "english": "pearl",
+      "chinese": "珍珠",
+      "phonetic": "/pɜːl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:011",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 11,
+      "english": "earring",
+      "chinese": "耳环",
+      "phonetic": "/ˈɪərɪŋ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:012",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 12,
+      "english": "paper-cutting",
+      "chinese": "剪纸",
+      "phonetic": "/ˈpeɪpə(r)ˈkʌtɪŋ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:013",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 13,
+      "english": "sight",
+      "chinese": "景物，景象",
+      "phonetic": "/saɪt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:014",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 14,
+      "english": "character",
+      "chinese": "字",
+      "phonetic": "/ˈkærəktə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:015",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 15,
+      "english": "puppet",
+      "chinese": "（牵线）木偶；手偶",
+      "phonetic": "/ˈpʌpɪt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-4:016",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-4",
+      "order": 16,
+      "english": "mask",
+      "chinese": "面具",
+      "phonetic": "/mɑːsk/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:001",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 1,
+      "english": "reach",
+      "chinese": "伸手（以触碰某物）",
+      "phonetic": "/riːtʃ/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:module-6:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 2,
+      "english": "spaceship",
+      "chinese": "宇宙飞船",
+      "phonetic": "/ˈspeɪsʃɪp/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:003",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 3,
+      "english": "rocket",
+      "chinese": "火箭",
+      "phonetic": "/ˈrɒkɪt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:004",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 4,
+      "english": "taikonaut",
+      "chinese": "（中国的）航天员，宇航员",
+      "phonetic": "/ˈtaɪkənɔːt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 5,
+      "english": "astronaut",
+      "chinese": "宇航员",
+      "phonetic": "/ˈæstrənɔːt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 16 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 6,
+      "english": "gas",
+      "chinese": "气体",
+      "phonetic": "/ɡæs/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 7,
+      "english": "possible",
+      "chinese": "可能的",
+      "phonetic": "/ˈpɒsəbl/",
+      "partOfSpeech": "形容词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:008",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 8,
+      "english": "ocean",
+      "chinese": "海洋",
+      "phonetic": "/ˈəʊʃn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:009",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 9,
+      "english": "planet",
+      "chinese": "行星",
+      "phonetic": "/ˈplænɪt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:010",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 10,
+      "english": "human",
+      "chinese": "人",
+      "phonetic": "/ˈhjuːmən/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:011",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 11,
+      "english": "spacesuit",
+      "chinese": "航天服，宇航服",
+      "phonetic": "/ˈspeɪssuːt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:012",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 12,
+      "english": "hardly",
+      "chinese": "几乎不",
+      "phonetic": "/ˈhɑːdli/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:013",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 13,
+      "english": "air",
+      "chinese": "空气",
+      "phonetic": "/eə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:014",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 14,
+      "english": "detail",
+      "chinese": "细节",
+      "phonetic": "/ˈdiːteɪl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:015",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 15,
+      "english": "lab",
+      "chinese": "实验室",
+      "phonetic": "/læb/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:016",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 16,
+      "english": "receive",
+      "chinese": "收到",
+      "phonetic": "/rɪˈsiːv/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:017",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 17,
+      "english": "engineer",
+      "chinese": "工程师；设计师",
+      "phonetic": "/ˌendʒɪˈnɪə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:018",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 18,
+      "english": "deeply",
+      "chinese": "非常，很深地",
+      "phonetic": "/ˈdiːpli/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:019",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 19,
+      "english": "mission",
+      "chinese": "任务",
+      "phonetic": "/ˈmɪʃn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:020",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 20,
+      "english": "rover",
+      "chinese": "行星车",
+      "phonetic": "/ˈrəʊvə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-5:021",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-5",
+      "order": 21,
+      "english": "satellite",
+      "chinese": "人造卫星",
+      "phonetic": "/ˈsætəlaɪt/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:001",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 1,
+      "english": "flyer",
+      "chinese": "飞行员",
+      "phonetic": "/ˈflaɪə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:002",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 2,
+      "english": "celebration",
+      "chinese": "庆祝活动",
+      "phonetic": "/ˌselɪˈbreɪʃn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:003",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 3,
+      "english": "graduation",
+      "chinese": "毕业典礼",
+      "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:004",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 4,
+      "english": "gym",
+      "chinese": "体育馆",
+      "phonetic": "/dʒɪm/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:005",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 5,
+      "english": "grade",
+      "chinese": "年级",
+      "phonetic": "/ɡreɪd/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:006",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 6,
+      "english": "memory",
+      "chinese": "回忆",
+      "phonetic": "/ˈmeməri/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 7,
+      "english": "growth",
+      "chinese": "成长",
+      "phonetic": "/ɡrəʊθ/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:008",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 8,
+      "english": "headmaster",
+      "chinese": "男校长",
+      "phonetic": "/ˌhedˈmɑːstə(r)/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:009",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 9,
+      "english": "email",
+      "chinese": "电子邮件",
+      "phonetic": "/ˈiːmeɪl/",
+      "partOfSpeech": "名词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:module-9:007",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 10,
+      "english": "forever",
+      "chinese": "永远",
+      "phonetic": "/fəˈrevə(r)/",
+      "partOfSpeech": "副词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:fltrp-legacy-6b:pdf-20261115:unit-6:011",
+      "bookId": "fltrp-provided-legacy-6b",
+      "unitId": "unit-6",
+      "order": 11,
+      "english": "graduate",
+      "chinese": "毕业",
+      "phonetic": "/ˈɡrædʒueɪt/",
+      "partOfSpeech": "动词",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:d8133e5d439d4c3d4d3d80f1f5e61edd5c9c7fa3a20723d20d3f358bcfe282e1",
+        "page": "第 17 页"
+      },
+      "audit": "verified"
+    }
+  ]
+}

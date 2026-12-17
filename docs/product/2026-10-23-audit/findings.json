@@ -1,0 +1,19 @@
+{
+  "gradeAfterReload": "三年级",
+  "unitAfterReopen": "Welcome",
+  "hintWrong": {
+    "feedback": "借助提示完成，再练一次会更熟。\n已经放进复习本，下次再来试一试。",
+    "outcome": "assisted"
+  },
+  "roundQueue": {
+    "beforeRetry": 1,
+    "homeCanContinue": 0,
+    "afterRetry": 0,
+    "unreferencedLastRoundStillStored": true
+  },
+  "reviewFilter": {
+    "countLabel": "1 个词，慢慢来",
+    "error": "还没选中单词，请先勾选要练习的类别。\n×"
+  },
+  "draftAfterReload": ""
+}

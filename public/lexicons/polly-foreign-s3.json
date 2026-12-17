@@ -1,0 +1,5994 @@
+{
+  "schemaVersion": 1,
+  "id": "provided:polly-foreign-s3",
+  "origin": "provided",
+  "contentVersion": "2026-12-02.1",
+  "title": "Polly 外教 · S3",
+  "book": {
+    "id": "polly-foreign-s3",
+    "seriesId": "polly-foreign",
+    "level": 3,
+    "title": "S3",
+    "edition": "用户提供教材 PDF（PE 词句表）",
+    "isbn": null,
+    "readiness": "verified",
+    "contentVersion": "2026-12-02.1",
+    "lexiconUrl": "/lexicons/polly-foreign-s3.json",
+    "sourceUrls": [],
+    "sourceDocument": {
+      "name": "PE S3 词句表（U1-U4、U5-U8、U9-U12 PDF 汇总）",
+      "sha256": "7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f"
+    }
+  },
+  "units": [
+    {
+      "id": "unit-1-4",
+      "title": "Unit 1–4",
+      "order": 1
+    },
+    {
+      "id": "unit-5-8",
+      "title": "Unit 5–8",
+      "order": 2
+    },
+    {
+      "id": "unit-9-12",
+      "title": "Unit 9–12",
+      "order": 3
+    }
+  ],
+  "entries": [
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:001",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 1,
+      "english": "street dance class",
+      "chinese": "街舞课",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:002",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 2,
+      "english": "tracksuit trousers",
+      "chinese": "运动裤",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:003",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 3,
+      "english": "prizes",
+      "chinese": "参加比赛并获奖",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:004",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 4,
+      "english": "violin",
+      "chinese": "小提琴",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:005",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 5,
+      "english": "cello",
+      "chinese": "大提琴",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:006",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 6,
+      "english": "guitar",
+      "chinese": "吉他",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:007",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 7,
+      "english": "drums",
+      "chinese": "架子鼓",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:008",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 8,
+      "english": "cymbals",
+      "chinese": "镲",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:009",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 9,
+      "english": "keyboard",
+      "chinese": "键盘",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:010",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 10,
+      "english": "recorder",
+      "chinese": "竖笛",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:011",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 11,
+      "english": "flute",
+      "chinese": "长笛",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:012",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 12,
+      "english": "trumpet",
+      "chinese": "小号",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:013",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 13,
+      "english": "saxophone",
+      "chinese": "萨克斯",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:014",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 14,
+      "english": "pop",
+      "chinese": "流行音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:015",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 15,
+      "english": "folk",
+      "chinese": "民谣音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:016",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 16,
+      "english": "classical",
+      "chinese": "古典音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:017",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 17,
+      "english": "hip hop",
+      "chinese": "嘻哈音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:018",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 18,
+      "english": "rock",
+      "chinese": "摇滚音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:019",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 19,
+      "english": "reggae",
+      "chinese": "雷鬼音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:020",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 20,
+      "english": "a watermelon",
+      "chinese": "西瓜",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 3 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:021",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 21,
+      "english": "water",
+      "chinese": "水",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 3 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:022",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 22,
+      "english": "a knife",
+      "chinese": "刀",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 3 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:023",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 23,
+      "english": "a bowl",
+      "chinese": "碗",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 3 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:024",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 24,
+      "english": "a spoon",
+      "chinese": "勺",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 3 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:025",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 25,
+      "english": "carrots",
+      "chinese": "胡萝卜",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 3 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:026",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 26,
+      "english": "steel drum",
+      "chinese": "钢鼓",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:027",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 27,
+      "english": "special costume",
+      "chinese": "特色服装",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:028",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 28,
+      "english": "tropical fruit",
+      "chinese": "热带水果",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:029",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 29,
+      "english": "traditional Caribbean food",
+      "chinese": "传统加勒比美食",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:030",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 30,
+      "english": "Notting Hill Carnival",
+      "chinese": "诺丁山嘉年华",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:031",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 31,
+      "english": "steel drum music",
+      "chinese": "钢鼓音乐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:032",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 32,
+      "english": "steel band competitions",
+      "chinese": "钢鼓乐队比赛",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:033",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 33,
+      "english": "Caribbean food",
+      "chinese": "加勒比美食",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:034",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 34,
+      "english": "playing drums",
+      "chinese": "演奏鼓",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:035",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 35,
+      "english": "band",
+      "chinese": "乐队",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:036",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 36,
+      "english": "band member",
+      "chinese": "乐队成员",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:037",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 37,
+      "english": "bass guitar",
+      "chinese": "低音吉他",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:038",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 38,
+      "english": "concert",
+      "chinese": "音乐会",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:039",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 39,
+      "english": "chopsticks",
+      "chinese": "筷子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:040",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 40,
+      "english": "knives and forks",
+      "chinese": "刀和叉子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:041",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 41,
+      "english": "uniforms",
+      "chinese": "校服；制服",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:042",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 42,
+      "english": "cooking",
+      "chinese": "烹饪",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:043",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 43,
+      "english": "mushrooms",
+      "chinese": "蘑菇",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:044",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 44,
+      "english": "green peppers",
+      "chinese": "青椒",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:045",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 45,
+      "english": "onions",
+      "chinese": "洋葱",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:046",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 46,
+      "english": "olives",
+      "chinese": "橄榄",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:047",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 47,
+      "english": "spinach",
+      "chinese": "菠菜",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:048",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 48,
+      "english": "chicken",
+      "chinese": "鸡肉",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:049",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 49,
+      "english": "tuna",
+      "chinese": "金枪鱼",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:050",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 50,
+      "english": "prawns",
+      "chinese": "虾肉",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:051",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 51,
+      "english": "pineapple",
+      "chinese": "菠萝",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:052",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 52,
+      "english": "sweetcorn",
+      "chinese": "甜玉米",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:053",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 53,
+      "english": "curry",
+      "chinese": "咖喱",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:054",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 54,
+      "english": "burger",
+      "chinese": "汉堡",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:055",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 55,
+      "english": "noodles",
+      "chinese": "面条",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:056",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 56,
+      "english": "pancake",
+      "chinese": "薄煎饼",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:057",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 57,
+      "english": "fish and chips",
+      "chinese": "炸鱼和薯条",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:058",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 58,
+      "english": "yoghurt",
+      "chinese": "酸奶",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:059",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 59,
+      "english": "invisible",
+      "chinese": "看不见的；隐形的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:060",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 60,
+      "english": "bowl",
+      "chinese": "碗",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:061",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 61,
+      "english": "cotton bud",
+      "chinese": "棉签",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:062",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 62,
+      "english": "spoon",
+      "chinese": "匙",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:063",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 63,
+      "english": "lemon juice",
+      "chinese": "柠檬汁",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:064",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 64,
+      "english": "lamp",
+      "chinese": "灯",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:065",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 65,
+      "english": "soup",
+      "chinese": "汤",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:066",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 66,
+      "english": "pumpkin soup",
+      "chinese": "南瓜汤",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:067",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 67,
+      "english": "corn cakes in hot steam",
+      "chinese": "蒸玉米糕",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:068",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 68,
+      "english": "corn cakes with cream",
+      "chinese": "玉米糕搭配奶油",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:069",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 69,
+      "english": "grow corn",
+      "chinese": "种玉米",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:070",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 70,
+      "english": "pick corn",
+      "chinese": "摘玉米",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:071",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 71,
+      "english": "take the corn home",
+      "chinese": "把玉米带回家",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:072",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 72,
+      "english": "a family activity",
+      "chinese": "家庭活动",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:073",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 73,
+      "english": "cereal with milk",
+      "chinese": "牛奶麦片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:074",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 74,
+      "english": "toast and jam",
+      "chinese": "果酱吐司",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:075",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 75,
+      "english": "dish",
+      "chinese": "菜",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:076",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 76,
+      "english": "play volleyball",
+      "chinese": "玩排球",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:077",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 77,
+      "english": "collect shells",
+      "chinese": "收集贝壳",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:078",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 78,
+      "english": "fly a kite",
+      "chinese": "放风筝",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:079",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 79,
+      "english": "go for a walk",
+      "chinese": "去散步",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:080",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 80,
+      "english": "play Frisbee",
+      "chinese": "玩飞盘",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:081",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 81,
+      "english": "have a picnic",
+      "chinese": "野餐",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:082",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 82,
+      "english": "buy an ice cream",
+      "chinese": "买冰淇淋",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:083",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 83,
+      "english": "make a sandcastle",
+      "chinese": "做一个沙堡",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:084",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 84,
+      "english": "explore a rock pool",
+      "chinese": "探索岩石池",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:085",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 85,
+      "english": "take photos",
+      "chinese": "拍照",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:086",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 86,
+      "english": "dark",
+      "chinese": "深色的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:087",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 87,
+      "english": "light",
+      "chinese": "浅色的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:088",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 88,
+      "english": "slow",
+      "chinese": "慢的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:089",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 89,
+      "english": "fast",
+      "chinese": "快的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:090",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 90,
+      "english": "heavy",
+      "chinese": "重的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:091",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 91,
+      "english": "accident",
+      "chinese": "事故",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:092",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 92,
+      "english": "ocean",
+      "chinese": "大洋",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:093",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 93,
+      "english": "connected",
+      "chinese": "连接的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:094",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 94,
+      "english": "current",
+      "chinese": "洋流",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:095",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 95,
+      "english": "orcas",
+      "chinese": "虎鲸",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:096",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 96,
+      "english": "sea otters",
+      "chinese": "海獭",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:097",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 97,
+      "english": "puffins",
+      "chinese": "海鹦",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:098",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 98,
+      "english": "money",
+      "chinese": "钱",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:099",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 99,
+      "english": "market",
+      "chinese": "市场",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:100",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 100,
+      "english": "son",
+      "chinese": "儿子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:101",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 101,
+      "english": "stick",
+      "chinese": "木棍",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:102",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 102,
+      "english": "fire",
+      "chinese": "火",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:103",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 103,
+      "english": "wet",
+      "chinese": "湿的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:104",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 104,
+      "english": "pot seller",
+      "chinese": "卖锅的人",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:105",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 105,
+      "english": "The Chongyang Festival",
+      "chinese": "重阳节",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:106",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 106,
+      "english": "Chongyang cake",
+      "chinese": "重阳糕",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:107",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 107,
+      "english": "respect the elderly",
+      "chinese": "尊敬老人",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:108",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 108,
+      "english": "a family gathering",
+      "chinese": "家庭聚会",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:109",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 109,
+      "english": "climb mountains",
+      "chinese": "爬山",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:110",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 110,
+      "english": "massage",
+      "chinese": "按摩",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:111",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 111,
+      "english": "Grandparents Day",
+      "chinese": "祖父母节",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:112",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 112,
+      "english": "make cards",
+      "chinese": "制作卡片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:113",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 113,
+      "english": "bake cookies",
+      "chinese": "烘焙饼干",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:114",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 114,
+      "english": "do fun things outside",
+      "chinese": "在户外做有趣的事情",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:115",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 115,
+      "english": "play games",
+      "chinese": "玩游戏",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:116",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 116,
+      "english": "title",
+      "chinese": "标题",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:117",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 117,
+      "english": "descriptions",
+      "chinese": "描述",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:118",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 118,
+      "english": "picture",
+      "chinese": "图片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:119",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 119,
+      "english": "waddling",
+      "chinese": "摇摆地行走",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:120",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 120,
+      "english": "fluffy",
+      "chinese": "毛绒绒的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:121",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 121,
+      "english": "classification",
+      "chinese": "分类",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:122",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 122,
+      "english": "habitat",
+      "chinese": "栖息地",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:123",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 123,
+      "english": "diet",
+      "chinese": "食物",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-1-4:124",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-1-4",
+      "order": 124,
+      "english": "fun fact",
+      "chinese": "有趣的事实",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:001",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 1,
+      "english": "hero",
+      "chinese": "英雄",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:002",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 2,
+      "english": "pilot",
+      "chinese": "飞行员",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:003",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 3,
+      "english": "ordinary",
+      "chinese": "普通的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:004",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 4,
+      "english": "aerobatic",
+      "chinese": "飞行特技",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:005",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 5,
+      "english": "eyesight",
+      "chinese": "视力",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:006",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 6,
+      "english": "write stories",
+      "chinese": "写故事",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:007",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 7,
+      "english": "tell jokes",
+      "chinese": "讲笑话",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:008",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 8,
+      "english": "draw pictures",
+      "chinese": "画画",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:009",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 9,
+      "english": "solve problems",
+      "chinese": "解决难题",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:010",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 10,
+      "english": "climb ropes",
+      "chinese": "爬绳子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:011",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 11,
+      "english": "tidy up",
+      "chinese": "清洁整理",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:012",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 12,
+      "english": "work in groups",
+      "chinese": "小组合作",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:013",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 13,
+      "english": "use your imagination",
+      "chinese": "发挥想象力",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:014",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 14,
+      "english": "find information",
+      "chinese": "搜索信息",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:015",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 15,
+      "english": "read maps",
+      "chinese": "看地图",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:016",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 16,
+      "english": "brave",
+      "chinese": "勇敢的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:017",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 17,
+      "english": "strong",
+      "chinese": "强壮的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:018",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 18,
+      "english": "clever",
+      "chinese": "聪明的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:019",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 19,
+      "english": "funny",
+      "chinese": "搞笑的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:020",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 20,
+      "english": "fit",
+      "chinese": "强健的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:021",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 21,
+      "english": "kind",
+      "chinese": "善良的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:022",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 22,
+      "english": "community",
+      "chinese": "社区",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:023",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 23,
+      "english": "dangerous",
+      "chinese": "危险的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:024",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 24,
+      "english": "rescue",
+      "chinese": "救援",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:025",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 25,
+      "english": "volunteers",
+      "chinese": "志愿者",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:026",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 26,
+      "english": "walk in the mountains",
+      "chinese": "山中徒步",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:027",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 27,
+      "english": "a mountain rescue dog",
+      "chinese": "山区搜救犬",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:028",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 28,
+      "english": "rain and fog",
+      "chinese": "雨和雾",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:029",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 29,
+      "english": "right clothes and good shoes",
+      "chinese": "合适的衣服和好鞋子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:030",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 30,
+      "english": "past",
+      "chinese": "过去",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:031",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 31,
+      "english": "film",
+      "chinese": "电影",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:032",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 32,
+      "english": "silent",
+      "chinese": "无声的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:033",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 33,
+      "english": "a silent film",
+      "chinese": "默片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:034",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 34,
+      "english": "wood",
+      "chinese": "树林",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:035",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 35,
+      "english": "street",
+      "chinese": "街道",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:036",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 36,
+      "english": "field",
+      "chinese": "田野",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:037",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 37,
+      "english": "pavement",
+      "chinese": "人行道",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:038",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 38,
+      "english": "flats",
+      "chinese": "公寓",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:039",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 39,
+      "english": "shopping centre",
+      "chinese": "购物中心",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:040",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 40,
+      "english": "gate",
+      "chinese": "大门",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:041",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 41,
+      "english": "motorway",
+      "chinese": "高速路",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:042",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 42,
+      "english": "path",
+      "chinese": "小路",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:043",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 43,
+      "english": "farm",
+      "chinese": "农场",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:044",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 44,
+      "english": "live in a house",
+      "chinese": "住在房子里",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:045",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 45,
+      "english": "study",
+      "chinese": "学习",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:046",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 46,
+      "english": "travel",
+      "chinese": "旅行",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:047",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 47,
+      "english": "work",
+      "chinese": "工作",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:048",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 48,
+      "english": "marry",
+      "chinese": "结婚、嫁、娶",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:049",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 49,
+      "english": "raise a family",
+      "chinese": "抚养家庭",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:050",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 50,
+      "english": "parents",
+      "chinese": "父母",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:051",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 51,
+      "english": "grandparents",
+      "chinese": "祖父母，外祖父母",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:052",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 52,
+      "english": "grandson",
+      "chinese": "孙子，外孙",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:053",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 53,
+      "english": "granddaughter",
+      "chinese": "孙女，外孙女",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:054",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 54,
+      "english": "kilometres",
+      "chinese": "千米",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:055",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 55,
+      "english": "important people",
+      "chinese": "重要人物",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:056",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 56,
+      "english": "a secret path",
+      "chinese": "一条密道",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:057",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 57,
+      "english": "old furniture",
+      "chinese": "老式家具",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:058",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 58,
+      "english": "wool rug",
+      "chinese": "羊毛地毯",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:059",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 59,
+      "english": "model of people",
+      "chinese": "人物模型",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:060",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 60,
+      "english": "knight",
+      "chinese": "骑士",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:061",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 61,
+      "english": "Arizona",
+      "chinese": "亚利桑那州",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:062",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 62,
+      "english": "Grand Canyon",
+      "chinese": "大峡谷",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:063",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 63,
+      "english": "Colorado River",
+      "chinese": "科罗拉多河",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:064",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 64,
+      "english": "Desert Watchtower",
+      "chinese": "沙漠瞭望塔",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:065",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 65,
+      "english": "Tusayan Ruins",
+      "chinese": "图萨扬遗迹",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:066",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 66,
+      "english": "go camping",
+      "chinese": "去露营",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:067",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 67,
+      "english": "catch a fish",
+      "chinese": "捉一条鱼",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:068",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 68,
+      "english": "see wildlife",
+      "chinese": "看野生动物",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:069",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 69,
+      "english": "have fun",
+      "chinese": "玩得开心",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:070",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 70,
+      "english": "find wood",
+      "chinese": "找木头",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:071",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 71,
+      "english": "make a fire",
+      "chinese": "生火",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:072",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 72,
+      "english": "eat marshmallows",
+      "chinese": "吃棉花糖",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:073",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 73,
+      "english": "drink hot chocolate",
+      "chinese": "喝热巧克力",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:074",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 74,
+      "english": "wear boots",
+      "chinese": "穿靴子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:075",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 75,
+      "english": "sleep in a tent",
+      "chinese": "睡在帐篷里",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:076",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 76,
+      "english": "camper van",
+      "chinese": "露营车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:077",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 77,
+      "english": "helicopter",
+      "chinese": "直升机",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:078",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 78,
+      "english": "taxi",
+      "chinese": "出租车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:079",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 79,
+      "english": "tram",
+      "chinese": "电车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:080",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 80,
+      "english": "hot-air balloon",
+      "chinese": "热气球",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:081",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 81,
+      "english": "ferry",
+      "chinese": "渡轮",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:082",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 82,
+      "english": "wildlife centre",
+      "chinese": "野生动物中心",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:083",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 83,
+      "english": "campsite",
+      "chinese": "露营地",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:084",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 84,
+      "english": "picnic site",
+      "chinese": "野餐地",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:085",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 85,
+      "english": "woods",
+      "chinese": "树林",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 14 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:086",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 86,
+      "english": "fields",
+      "chinese": "草地",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:087",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 87,
+      "english": "North",
+      "chinese": "北",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:088",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 88,
+      "english": "West",
+      "chinese": "西",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:089",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 89,
+      "english": "South",
+      "chinese": "南",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:090",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 90,
+      "english": "East",
+      "chinese": "东",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:091",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 91,
+      "english": "volcano",
+      "chinese": "火山",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:092",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 92,
+      "english": "giant",
+      "chinese": "巨人",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:093",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 93,
+      "english": "cockerel",
+      "chinese": "小公鸡",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:094",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 94,
+      "english": "coconut shell",
+      "chinese": "椰子壳",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:095",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 95,
+      "english": "crow",
+      "chinese": "啼叫",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:096",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 96,
+      "english": "threw",
+      "chinese": "扔，投掷（过去时）",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:097",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 97,
+      "english": "Indonesia",
+      "chinese": "印度尼西亚",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:098",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 98,
+      "english": "Java",
+      "chinese": "爪哇岛",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:099",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 99,
+      "english": "National Park",
+      "chinese": "国家公园",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:100",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 100,
+      "english": "Mount Batok",
+      "chinese": "巴托克山",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:101",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 101,
+      "english": "Mount Semeru",
+      "chinese": "塞梅鲁山",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:102",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 102,
+      "english": "volunteer",
+      "chinese": "志愿者",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 18 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:103",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 103,
+      "english": "a rescue dog",
+      "chinese": "一只救援犬",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 18 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:104",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 104,
+      "english": "canyon",
+      "chinese": "峡谷",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:105",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 105,
+      "english": "forest",
+      "chinese": "森林",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:106",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 106,
+      "english": "desert",
+      "chinese": "沙漠",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:107",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 107,
+      "english": "island",
+      "chinese": "岛屿",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:108",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 108,
+      "english": "gems",
+      "chinese": "宝石",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:109",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 109,
+      "english": "coconuts",
+      "chinese": "椰子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:110",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 110,
+      "english": "wool rugs",
+      "chinese": "羊毛地毯",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:111",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 111,
+      "english": "cacti",
+      "chinese": "仙人掌",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:112",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 112,
+      "english": "giants",
+      "chinese": "巨人",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:113",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 113,
+      "english": "sunshine",
+      "chinese": "阳光",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:114",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 114,
+      "english": "peach",
+      "chinese": "桃子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:115",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 115,
+      "english": "frisbee",
+      "chinese": "飞盘",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:116",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 116,
+      "english": "spades",
+      "chinese": "铲子，铁锹",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:117",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 117,
+      "english": "nod",
+      "chinese": "点头",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:118",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 118,
+      "english": "sound",
+      "chinese": "声音",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:119",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 119,
+      "english": "arranged",
+      "chinese": "排列",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:120",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 120,
+      "english": "short lines",
+      "chinese": "短行",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:121",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 121,
+      "english": "rhyme",
+      "chinese": "押韵",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:122",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 122,
+      "english": "air transportation",
+      "chinese": "空中交通工具",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:123",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 123,
+      "english": "plane",
+      "chinese": "飞机",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:124",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 124,
+      "english": "water transportation",
+      "chinese": "水上交通工具",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:125",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 125,
+      "english": "boat",
+      "chinese": "小舟",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:126",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 126,
+      "english": "ship",
+      "chinese": "轮船",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:127",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 127,
+      "english": "land transportation",
+      "chinese": "陆上交通工具",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:128",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 128,
+      "english": "bus",
+      "chinese": "公车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:129",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 129,
+      "english": "car",
+      "chinese": "小轿车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:130",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 130,
+      "english": "motorbike",
+      "chinese": "摩托车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:131",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 131,
+      "english": "lorry",
+      "chinese": "卡车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:132",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 132,
+      "english": "train",
+      "chinese": "火车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:133",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 133,
+      "english": "bike",
+      "chinese": "自行车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:134",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 134,
+      "english": "stream",
+      "chinese": "小溪",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:135",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 135,
+      "english": "river",
+      "chinese": "河流",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:136",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 136,
+      "english": "lake",
+      "chinese": "湖泊",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:137",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 137,
+      "english": "sea",
+      "chinese": "海洋",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:138",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 138,
+      "english": "ocean",
+      "chinese": "海洋（大洋）",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:139",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 139,
+      "english": "ancestors",
+      "chinese": "祖先",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:140",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 140,
+      "english": "grave",
+      "chinese": "坟墓",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:141",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 141,
+      "english": "relaxing",
+      "chinese": "放松",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:142",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 142,
+      "english": "dough and filling",
+      "chinese": "面皮和馅料",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:143",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 143,
+      "english": "altars",
+      "chinese": "祭坛",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:144",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 144,
+      "english": "marigolds",
+      "chinese": "万寿菊",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:145",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 145,
+      "english": "sugar skulls",
+      "chinese": "糖骷髅",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:146",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 146,
+      "english": "Pan de Muerto",
+      "chinese": "亡灵节面包",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:147",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 147,
+      "english": "a sweet bread",
+      "chinese": "甜面包",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:148",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 148,
+      "english": "tamales",
+      "chinese": "墨西哥玉米粽",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:149",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 149,
+      "english": "corn dough",
+      "chinese": "玉米面团",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:150",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 150,
+      "english": "fillings",
+      "chinese": "馅料",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:151",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 151,
+      "english": "joyful",
+      "chinese": "快乐的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-5-8:152",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-5-8",
+      "order": 152,
+      "english": "thoughtful",
+      "chinese": "周到的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 21 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:001",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 1,
+      "english": "script",
+      "chinese": "脚本",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:002",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 2,
+      "english": "laptop",
+      "chinese": "笔记本电脑",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:003",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 3,
+      "english": "microphone",
+      "chinese": "麦克风",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:004",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 4,
+      "english": "cheap",
+      "chinese": "便宜的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:005",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 5,
+      "english": "expensive",
+      "chinese": "贵的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:006",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 6,
+      "english": "realistic",
+      "chinese": "逼真的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:007",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 7,
+      "english": "easy",
+      "chinese": "简单的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:008",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 8,
+      "english": "difficult",
+      "chinese": "困难的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:009",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 9,
+      "english": "exciting",
+      "chinese": "令人兴奋的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:010",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 10,
+      "english": "boring",
+      "chinese": "令人无聊的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:011",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 11,
+      "english": "old-fashioned",
+      "chinese": "老式的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:012",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 12,
+      "english": "modern",
+      "chinese": "现代的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:013",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 13,
+      "english": "educational",
+      "chinese": "有教育意义的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 1 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:014",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 14,
+      "english": "talk on the phone",
+      "chinese": "打电话",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:015",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 15,
+      "english": "send emails",
+      "chinese": "发电子邮件",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:016",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 16,
+      "english": "write letters",
+      "chinese": "写信",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:017",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 17,
+      "english": "send texts",
+      "chinese": "发短信",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:018",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 18,
+      "english": "use the internet",
+      "chinese": "上网",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:019",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 19,
+      "english": "send postcards",
+      "chinese": "寄明信片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 2 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:020",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 20,
+      "english": "web address",
+      "chinese": "网址",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:021",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 21,
+      "english": "banner",
+      "chinese": "横幅",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:022",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 22,
+      "english": "navigation bar",
+      "chinese": "导航栏",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:023",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 23,
+      "english": "image",
+      "chinese": "图片",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:024",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 24,
+      "english": "United Arab Emirates",
+      "chinese": "阿拉伯联合酋长国",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:025",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 25,
+      "english": "helipad",
+      "chinese": "直升机停机坪",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 4 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:026",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 26,
+      "english": "living museum",
+      "chinese": "生活体验博物馆",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:027",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 27,
+      "english": "steam train",
+      "chinese": "蒸汽火车",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:028",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 28,
+      "english": "noisy",
+      "chinese": "吵闹的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:029",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 29,
+      "english": "sweets",
+      "chinese": "甜食",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 6 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:030",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 30,
+      "english": "go on a tour",
+      "chinese": "参加导览",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:031",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 31,
+      "english": "study stones",
+      "chinese": "研究石头",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:032",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 32,
+      "english": "dig up bones",
+      "chinese": "挖掘骨头",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:033",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 33,
+      "english": "make a sculpture",
+      "chinese": "制作雕塑",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:034",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 34,
+      "english": "copy a painting",
+      "chinese": "临摹画作",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:035",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 35,
+      "english": "look at the moon",
+      "chinese": "看月亮",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:036",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 36,
+      "english": "learn about planets",
+      "chinese": "了解行星",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:037",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 37,
+      "english": "visit the gift shop",
+      "chinese": "逛礼品店",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:038",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 38,
+      "english": "watch a video",
+      "chinese": "观看视频",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 7 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:039",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 39,
+      "english": "touch",
+      "chinese": "触摸",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:040",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 40,
+      "english": "run around",
+      "chinese": "到处跑",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:041",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 41,
+      "english": "shout",
+      "chinese": "大声喊叫",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:042",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 42,
+      "english": "whisper",
+      "chinese": "小声说",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:043",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 43,
+      "english": "listen to the guide",
+      "chinese": "听导游讲解",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:044",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 44,
+      "english": "eat a takeaway",
+      "chinese": "吃外卖",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 8 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:045",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 45,
+      "english": "temple",
+      "chinese": "庙宇",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:046",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 46,
+      "english": "pyramid",
+      "chinese": "金字塔",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:047",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 47,
+      "english": "stroke",
+      "chinese": "竖线",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:048",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 48,
+      "english": "heel",
+      "chinese": "鞋跟",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:049",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 49,
+      "english": "rope",
+      "chinese": "绳子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:050",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 50,
+      "english": "lotus plant",
+      "chinese": "荷花",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:051",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 51,
+      "english": "hieroglyphics",
+      "chinese": "象形文字",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:052",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 52,
+      "english": "fossil",
+      "chinese": "化石",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:053",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 53,
+      "english": "skeleton",
+      "chinese": "骨架",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:054",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 54,
+      "english": "diet",
+      "chinese": "日常饮食",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:055",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 55,
+      "english": "weight",
+      "chinese": "重量",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 9 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:056",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 56,
+      "english": "mammals",
+      "chinese": "哺乳动物",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 10 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:057",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 57,
+      "english": "kayak",
+      "chinese": "皮划艇",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 10 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:058",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 58,
+      "english": "jog",
+      "chinese": "慢跑",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:059",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 59,
+      "english": "sprint",
+      "chinese": "冲刺",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 11 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:060",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 60,
+      "english": "make a model",
+      "chinese": "做模型",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:061",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 61,
+      "english": "play cards",
+      "chinese": "玩纸牌游戏",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:062",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 62,
+      "english": "make a film",
+      "chinese": "拍电影",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:063",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 63,
+      "english": "do origami",
+      "chinese": "折纸",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:064",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 64,
+      "english": "plant seeds",
+      "chinese": "播种",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:065",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 65,
+      "english": "do a jigsaw",
+      "chinese": "玩拼图",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:066",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 66,
+      "english": "make cupcakes",
+      "chinese": "做纸杯蛋糕",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:067",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 67,
+      "english": "read a magazine",
+      "chinese": "看杂志",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:068",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 68,
+      "english": "play with friends",
+      "chinese": "跟朋友玩耍",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:069",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 69,
+      "english": "do a quiz",
+      "chinese": "做测验",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 12 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:070",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 70,
+      "english": "go down a slide",
+      "chinese": "滑滑梯",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:071",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 71,
+      "english": "go through a tunnel",
+      "chinese": "钻隧道",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:072",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 72,
+      "english": "swing on a rope",
+      "chinese": "荡绳子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:073",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 73,
+      "english": "swing on a swing",
+      "chinese": "荡秋千",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:074",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 74,
+      "english": "climb a climbing frame",
+      "chinese": "爬攀爬架",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:075",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 75,
+      "english": "climb a climbing wall",
+      "chinese": "爬攀岩墙",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 13 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:076",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 76,
+      "english": "infographic",
+      "chinese": "信息图表",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:077",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 77,
+      "english": "word cloud",
+      "chinese": "词云",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:078",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 78,
+      "english": "icon",
+      "chinese": "图标",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:079",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 79,
+      "english": "collect rubbish",
+      "chinese": "捡垃圾",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:080",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 80,
+      "english": "plastic bottles",
+      "chinese": "塑料瓶",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 15 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:081",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 81,
+      "english": "collect",
+      "chinese": "收集",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:082",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 82,
+      "english": "plastic",
+      "chinese": "塑料",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:083",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 83,
+      "english": "pyramids",
+      "chinese": "金字塔",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:084",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 84,
+      "english": "mammal",
+      "chinese": "哺乳动物",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:085",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 85,
+      "english": "column",
+      "chinese": "柱子",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:086",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 86,
+      "english": "mummy",
+      "chinese": "木乃伊",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:087",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 87,
+      "english": "play script",
+      "chinese": "剧本",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 19 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:088",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 88,
+      "english": "act",
+      "chinese": "幕",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:089",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 89,
+      "english": "characters",
+      "chinese": "角色",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:090",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 90,
+      "english": "dialogue",
+      "chinese": "对话",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:091",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 91,
+      "english": "stage direction",
+      "chinese": "舞台指示",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 20 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:092",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 92,
+      "english": "colony",
+      "chinese": "殖民地",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:093",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 93,
+      "english": "Independence Day",
+      "chinese": "独立日",
+      "acceptedAnswers": [],
+      "casePolicy": "exact",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:094",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 94,
+      "english": "custom",
+      "chinese": "习俗",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:095",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 95,
+      "english": "a firework display",
+      "chinese": "烟花表演",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "phrase",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    },
+    {
+      "id": "provided:polly-foreign-s3:unit-9-12:096",
+      "bookId": "polly-foreign-s3",
+      "unitId": "unit-9-12",
+      "order": 96,
+      "english": "unique",
+      "chinese": "独一无二的",
+      "acceptedAnswers": [],
+      "casePolicy": "insensitive",
+      "kind": "word",
+      "source": {
+        "url": "document:sha256:7bddf8f7d3f0dfb85485f9fd04166c5e6f19087903aa3c17aa3944d29e0ed40f",
+        "page": "第 22 页"
+      },
+      "audit": "verified"
+    }
+  ]
+}
