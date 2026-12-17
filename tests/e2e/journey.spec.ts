@@ -442,7 +442,7 @@ test("我会了会跳过卡片，刷新保留，撤销或重新刷可恢复", as
 });
 
 
-test("练习和探索的操作按钮使用统一尺寸和视觉层级", async ({ page }) => {
+test("练习与探索的主次操作清晰，探索入口纵向排列", async ({ page }) => {
   await createWords(page);
   await page.getByRole("button", { name: "稍后继续" }).click();
   const nav = page.getByRole("navigation", { name: "主导航" });
@@ -469,10 +469,15 @@ test("练习和探索的操作按钮使用统一尺寸和视觉层级", async ({
 
   await nav.getByRole("link", { name: "探索", exact: true }).click();
   const camera = page.getByRole("button", { name: "打开相机", exact: true });
-  const photo = page.getByRole("button", { name: "选照片", exact: true });
+  const photo = page.getByRole("button", { name: "从相册选照片", exact: true });
   await expect(camera).toBeVisible();
-  expect(await actionStyle(camera)).toEqual(primary);
-  expect(await actionStyle(photo)).toEqual(secondary);
+  expect((await actionStyle(camera)).background).not.toBe((await actionStyle(photo)).background);
+  const cameraBounds = (await camera.boundingBox())!;
+  const photoBounds = (await photo.boundingBox())!;
+  expect(cameraBounds.width).toBe(photoBounds.width);
+  expect(cameraBounds.y + cameraBounds.height).toBeLessThan(photoBounds.y);
+  await expect(page.getByText("拍一张照片，认识身边物品的英文。", { exact: true })).toBeVisible();
+  await expect(page.getByRole("region", { name: "示例场景" })).toBeInViewport({ ratio: 1 });
 });
 
 

@@ -445,15 +445,10 @@
   background: var(--control-surface);
   color: var(--control-ink);
 }
-.explore-placeholder {
-  min-height: 230px;
+.explore-capture-actions {
   display: grid;
-  place-items: center;
-  margin-bottom: 12px;
-  border: 1px dashed #696969;
-  border-radius: 18px;
-  color: #bdbdbd;
-  background: radial-gradient(at 35% 25%, #282828, #161616);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
 }
 .explore-photo {
   position: relative;
@@ -1815,37 +1810,56 @@
   gap: 8px;
   margin-bottom: 8px;
 }
-.explore-example-card {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  margin-top: 9px;
-  padding: 8px 12px 8px 8px;
-  border: 1px solid var(--polly-line);
-  border-radius: 14px;
+.explore-capture-actions button {
+  justify-content: center;
+}
+.explore-example {
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
   background: var(--paper);
+}
+.explore-example-link,
+.explore-example-sentence {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  border: 0;
   color: var(--ink);
+  font-weight: 650;
+}
+.explore-example-link {
+  background: transparent;
+  padding: 0;
+}
+.explore-example-image {
+  display: block;
+  width: 100%;
+  height: clamp(130px, 22dvh, 180px);
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 10px;
+}
+.explore-example .explore-word {
+  margin-block: 10px;
+}
+.explore-example .explore-word h3 {
+  margin: 0;
+  font-size: 29px;
+  line-height: 1.05;
+}
+.explore-example-sentence {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: var(--mint);
   text-align: left;
 }
-.explore-example-card img {
-  width: clamp(74px, 24vw, 96px);
-  height: auto;
-  border-radius: 8px;
-}
-.explore-example-card strong,
-.explore-example-card small {
-  display: block;
-}
-.explore-example-card small {
-  margin-top: 3px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 400;
-}
-.explore-example-card svg {
-  color: var(--muted);
+.explore-example-link:hover,
+.explore-example-sentence:hover {
+  text-decoration: underline;
 }
 
 .library-picker {

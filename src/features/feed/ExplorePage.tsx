@@ -170,6 +170,10 @@ export function ExplorePage() {
   const favoriteId = word && exploreEntryId(word.label);
   const favorite = !!favoriteId && favorites.includes(favoriteId);
 
+  async function speak(value: string) {
+    if (!(await playWord(value))) setMessage("暂时无法播放发音，请重试。");
+  }
+
   async function addSelectedWord() {
     if (!word || favoriteId || savingWord) return;
     setSavingWord(normalize(word.label));
@@ -211,64 +215,63 @@ export function ExplorePage() {
         accept="image/*"
         onChange={choose}
       />
-      <div className={image ? "explore-photo" : "explore-placeholder"}>
-        {image ? (
-          <>
-            <img
-              src={image}
-              alt={example ? "早餐桌上的水果和餐具" : "用于识词的照片"}
-              width={example ? 900 : undefined}
-              height={example ? 675 : undefined}
-            />
-            {words.map((item, index) => (
-              <button
-                type="button"
-                className="explore-pin"
-                key={index}
-                aria-label={item.label}
-                aria-pressed={index === selected}
-                style={{
-                  left: `${(item.x + item.width / 2) * 100}%`,
-                  top: `${(item.y + item.height / 2) * 100}%`,
-                }}
-                onClick={() => setSelected(index)}
-              >
-                {index + 1}
-              </button>
-            ))}
-          </>
-        ) : (
-          <Camera size={58} strokeWidth={1.15} aria-hidden="true" />
-        )}
-      </div>
-      <div className="polly-controls">
-        <button
-          className="secondary"
-          type="button"
-          onClick={() => upload.current?.click()}
-        >
-          <ImagePlus size={18} />
-          选照片
-        </button>
-        <button
-          className="primary"
-          type="button"
-          onClick={() => camera.current?.click()}
-        >
-          <Camera size={18} />
+      {image && (
+        <div className="explore-photo">
+          <img
+            src={image}
+            alt={example ? "早餐桌上的水果和餐具" : "用于识词的照片"}
+            width={example ? 900 : undefined}
+            height={example ? 675 : undefined}
+          />
+          {words.map((item, index) => (
+            <button
+              type="button"
+              className="explore-pin"
+              key={index}
+              aria-label={item.label}
+              aria-pressed={index === selected}
+              style={{
+                left: `${(item.x + item.width / 2) * 100}%`,
+                top: `${(item.y + item.height / 2) * 100}%`,
+              }}
+              onClick={() => setSelected(index)}
+            >
+              {index + 1}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className={image ? "polly-controls" : "polly-controls explore-capture-actions"}>
+        <button className="primary" type="button" onClick={() => camera.current?.click()}>
+          <Camera size={19} aria-hidden="true" />
           {photo ? "重新拍照" : "打开相机"}
+        </button>
+        <button className="secondary" type="button" onClick={() => upload.current?.click()}>
+          <ImagePlus size={19} aria-hidden="true" />
+          从相册选照片
         </button>
       </div>
       {!image && !loading && (
         <section className="explore-example" aria-labelledby="explore-example-title">
-          <h2 id="explore-example-title">示例场景</h2>
-          <button ref={exampleCard} className="explore-example-card" type="button" onClick={() => toggleExample(true)}>
-            <img src={breakfastPhoto} alt="" width="96" height="72" />
-            <span>
-              <strong>早餐桌</strong>
-              <small>点一点，认识 {breakfastWords.length} 个单词</small>
-            </span>
-            <ChevronRight size={17} aria-hidden="true" />
+          <header className="explore-example-heading">
+            <h2 id="explore-example-title">示例场景</h2>
+            <button ref={exampleCard} className="explore-example-link" type="button" onClick={() => toggleExample(true)}>
+              试试早餐桌 <ChevronRight size={16} aria-hidden="true" />
+            </button>
+          </header>
+          <img className="explore-example-image" src={breakfastPhoto} alt="早餐桌上的苹果和餐具" width="900" height="675" />
+          <div className="explore-word">
+            <div>
+              <h3 lang="en">{breakfastWords[0].label}</h3>
+              <p className="explore-translation">{breakfastWords[0].zh}</p>
+            </div>
+            <button type="button" className="polly-icon" aria-label="朗读示例单词" onClick={() => void speak(breakfastWords[0].label)}>
+              <Volume2 size={20} aria-hidden="true" />
+            </button>
+          </div>
+          <button type="button" className="explore-example-sentence" onClick={() => void speak(breakfastWords[0].sentence)}>
+            <Volume2 size={17} aria-hidden="true" />
+            <span lang="en">{breakfastWords[0].sentence}</span>
           </button>
         </section>
       )}
@@ -316,11 +319,7 @@ export function ExplorePage() {
               type="button"
               className="polly-icon"
               aria-label="播放识词发音"
-              onClick={() =>
-                void playWord(word.label).then((played) => {
-                  if (!played) setMessage("暂时无法播放发音，请重试。");
-                })
-              }
+              onClick={() => void speak(word.label)}
             >
               <Volume2 size={20} />
             </button>
