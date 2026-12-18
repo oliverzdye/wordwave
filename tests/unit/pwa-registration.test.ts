@@ -88,3 +88,36 @@ it("联网与定时检测更新，卸载后清理监听和计时器", async () =
   expect(update.mock.calls.length).toBe(stopped);
   expect(ready).not.toHaveBeenCalled();
 });
+it("从桌面恢复时核对已接管版本，只响应当前控制器的不同脚本", async () => {
+  const script = document.createElement("script");
+  script.type = "module";
+  script.src = "/ww-old.js";
+  document.head.append(script);
+  try {
+    const { container, ready, dispose } = await setup();
+    const current = container.controller!;
+    current.postMessage.mockClear();
+    dispatchEvent(new Event("pageshow"));
+    expect(current.postMessage).toHaveBeenCalledWith({
+      type: "WORDWAVE_VERSION",
+    });
+    const reply = (source: Worker, src: string) => {
+      container.dispatchEvent(
+        Object.assign(new Event("message"), {
+          source,
+          data: { type: "WORDWAVE_BUNDLE", src },
+        }),
+      );
+    };
+    reply(current, script.src);
+    reply(new Worker(), "/ww-new.js");
+    expect(ready).not.toHaveBeenCalled();
+    reply(current, "/ww-new.js");
+    expect(ready).toHaveBeenCalledOnce();
+    dispose();
+    reply(current, "/ww-new.js");
+    expect(ready).toHaveBeenCalledOnce();
+  } finally {
+    script.remove();
+  }
+});

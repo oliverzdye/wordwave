@@ -346,3 +346,29 @@ it("本地教材历史版本必须匹配当前目录，旧版不能冒充当前�
     ),
   ).toEqual([]);
 });
+
+it("跨词库、跨单元切回，能找到各自未完成的练习", () => {
+  const data = emptySnapshot();
+  const split = {
+    ...lexicon,
+    units: [...lexicon.units, { id: "u2", title: "第二单元", order: 2 }],
+    entries: lexicon.entries.map((entry, index) =>
+      index ? { ...entry, unitId: "u2" } : entry,
+    ),
+  };
+  for (const [book, unit] of [[split, "u1"], [split, "u2"], [lexicon4, "u1"]] as const) {
+    const created = createPlan(
+      [{ lexicon: book, entries: book.entries.filter((entry) => entry.unitId === unit) }],
+      data.preferences,
+      { kind: "course", title: unit },
+    );
+    data.plans.push(created.plan);
+    data.sessions.push(...created.sessions);
+    data.preferences.activePlanId = created.plan.id;
+  }
+  for (const [index, unitId] of ["u1", "u2"].entries()) {
+    data.preferences.selectedUnitId = unitId;
+    expect(resumeTargetForBook(data, [split, lexicon4], split.id)?.session.id)
+      .toBe(data.sessions[index].id);
+  }
+});

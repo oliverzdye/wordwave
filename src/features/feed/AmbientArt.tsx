@@ -12,7 +12,15 @@ export const ambientScenes = [
 ] as const;
 
 export type AmbientScene = (typeof ambientScenes)[number]["id"];
+export type Theme = "day" | "night";
+export function applyTheme(theme: Theme = "night") {
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute(
+    "content", theme === "day" ? "#f7f8f6" : "#101010",
+  );
+}
 export type FeedAppearance = {
+  theme?: Theme;
   mode: "illustration" | "ambient";
   scene: AmbientScene;
 };
@@ -31,11 +39,12 @@ export function readFeedAppearance(): FeedAppearance {
   try {
     const saved = localStorage.getItem(appearanceKey);
     if (saved) {
-      const { mode, scene } = (JSON.parse(saved) ??
+      const { mode, scene, theme } = (JSON.parse(saved) ??
         {}) as Partial<FeedAppearance>;
       if (mode === "illustration" || mode === "ambient") {
         return {
           mode,
+          theme: theme === "day" ? "day" : "night",
           scene:
             ambientScenes.find(({ id }) => id === scene)?.id ?? defaultScene,
         };

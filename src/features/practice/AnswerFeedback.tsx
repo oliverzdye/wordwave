@@ -2,7 +2,7 @@ import { CheckCircle2, Lightbulb, Volume2 } from "lucide-react";
 import type { Entry } from "../../content/types";
 import type { Attempt } from "../../learning/types";
 import { feedbackCopy } from "../../learning/encouragement";
-import { canSpeakEnglish } from "../../learning/speech";
+import { canPlayWord } from "../../learning/word-audio";
 import { AnswerCelebration } from "../rewards/AnswerCelebration";
 import { SyllableCard } from "./SyllableCard";
 export function AnswerFeedback({
@@ -65,7 +65,7 @@ export function AnswerFeedback({
           {correct ? <CheckCircle2 size={20} /> : <Lightbulb size={20} />}
           <strong>{copy.title}</strong>
         </div>
-        {!revealed && canSpeakEnglish() && (
+        {!revealed && canPlayWord(entry.english) && (
           <button
             className="icon-button"
             aria-label="朗读正确答案"

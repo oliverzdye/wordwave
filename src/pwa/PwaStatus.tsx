@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { normalizeRoute, routes } from "../app/routes";
 import { useWords } from "../app/AppProvider";
 import { readDraft } from "../features/practice/draft";
 import { canApplyUpdate, registerPwa, reloadPage } from "./register";
@@ -6,7 +7,7 @@ import { cleanupLegacyAudioCaches } from "./legacy-audio-cache";
 
 /** Background updates have no user-facing prompt or blocking saving state. */
 export function PwaStatus() {
-  const { snapshot, durable, repo, route } = useWords();
+  const { snapshot, durable, repo, route, libraryOpen } = useWords();
   const [pending, setPending] = useState(false);
   const latest = useRef({ snapshot, durable, repo, route });
   latest.current = { snapshot, durable, repo, route };
@@ -33,10 +34,20 @@ export function PwaStatus() {
     };
   }, []);
   useEffect(() => {
-    if (!pending || !canApplyUpdate(route, durable)) return;
+    if (!pending || libraryOpen || !canApplyUpdate(route, durable)) return;
     let cancelled = false;
     let retry: ReturnType<typeof setTimeout> | undefined;
     let timeout: ReturnType<typeof setTimeout> | undefined;
+    const feed = normalizeRoute(route) === routes.feed;
+    // Let a swipe and its cursor write finish before replacing the feed.
+    let idleAfter = Date.now() + 1500;
+    const activity = () => {
+      idleAfter = Date.now() + 1500;
+    };
+    const events = ["pointerdown", "pointerup", "touchend", "keydown", "wheel"];
+    if (feed)
+      for (const name of events)
+        addEventListener(name, activity, { passive: true });
     const safe = () => {
       const current = latest.current;
       const focused = document.activeElement;
@@ -49,6 +60,12 @@ export function PwaStatus() {
         current.repo.durable !== false &&
         navigator.onLine &&
         document.visibilityState !== "hidden" &&
+        !document.querySelector("dialog[open], [aria-modal=true]") &&
+        (!feed ||
+          (Date.now() >= idleAfter &&
+            !document.querySelector(
+              ".feed-swipe-hint, .feed-status-actions, .feed-stage:active",
+            ))) &&
         !editing
       );
     };
@@ -96,14 +113,16 @@ export function PwaStatus() {
         /* Save failures defer refresh; the app stays fully usable. */
       }
       clearTimeout(timeout);
-      if (!cancelled) retry = setTimeout(() => void attempt(), 10000);
+      if (!cancelled)
+        retry = setTimeout(() => void attempt(), feed ? 1500 : 10000);
     }
     void attempt();
     return () => {
       cancelled = true;
+      if (feed) for (const name of events) removeEventListener(name, activity);
       clearTimeout(retry);
       clearTimeout(timeout);
     };
-  }, [pending, route, durable, repo]);
+  }, [pending, route, durable, repo, libraryOpen]);
   return null;
 }

@@ -52,7 +52,7 @@
 .feed-stage {
   position: absolute;
   inset: 0;
-  touch-action: pan-x pinch-zoom;
+  touch-action: pinch-zoom;
   isolation: isolate;
 }
 .feed-stage:focus-visible {
@@ -63,8 +63,11 @@
   inset: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding-top: clamp(72px, 22dvh, 190px);
+  justify-content: flex-start;
+  /* Keep the word card in the upper-middle area on iOS after repeated swipes.
+     Using flex centering together with a large top padding made the card drift
+     toward the bottom when the dynamic viewport height changed. */
+  padding-top: clamp(210px, 31dvh, 300px);
   padding-bottom: calc(
     var(--feed-nav-height, 54px) + var(--feed-nav-bottom, 12px) +
       var(--feed-action-gap, 30px)
@@ -99,8 +102,35 @@
   object-fit: cover;
   object-position: center;
 }
-.feed-illustration-art .feed-illustration-word[data-loaded="false"] {
-  opacity: 0;
+.feed-illustration-art .feed-illustration-fallback {
+  z-index: -1;
+  filter: brightness(0.72) saturate(0.82);
+}
+.feed-illustration-art .feed-illustration-word {
+  transition: opacity 180ms ease-out;
+}
+.feed-swipe-guide {
+  display: none;
+}
+@media (pointer: coarse) {
+  .feed-swipe-guide {
+    position: absolute;
+    bottom: calc(var(--feed-nav-height) + var(--feed-nav-bottom) + 8px);
+    inset-inline: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 44px);
+    justify-content: center;
+    column-gap: 32px;
+    color: #ffffffc4;
+    font-size: 12px;
+    text-shadow: 0 1px 4px #000;
+    pointer-events: none;
+  }
+  .feed-swipe-guide span {
+    width: max-content;
+    justify-self: center;
+    text-align: center;
+  }
 }
 .feed-illustration-art::after {
   position: absolute;
@@ -124,7 +154,7 @@
 .feed-stage-illustrated .feed-illustration-art[data-atlas="true"] .feed-illustration-word {
   inset: clamp(30px, 10dvh, 90px) 0 auto;
   height: auto;
-  max-height: min(61%, 512px);
+  max-height: min(61%, 512px, max(120px, calc(83dvh - 248px)));
   object-fit: contain;
   mask-image: linear-gradient(180deg, transparent, #000 7%, #000 86%, transparent);
 }
@@ -208,7 +238,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 32px;
   flex-wrap: wrap;
 }
 .feed-actions button {
@@ -1763,8 +1793,18 @@
 .wordtide-study-page :is(.syllable-dot, .syllable-tip, .practice-pos, .context) {
   color: var(--muted);
 }
-.wordtide-study-page .spelling-key-row button:hover:not(:disabled) {
-  background: #383838;
+@media (hover: hover) and (pointer: fine) {
+  .wordtide-study-page .spelling-key-row button:hover:not(:disabled) {
+    background: #383838;
+  }
+}
+/* Touch browsers can retain :hover even after focus leaves the key. */
+@media (hover: none), (pointer: coarse) {
+  .wordtide-study-page .spelling-key-row button:not(:active):not([aria-pressed="true"]) {
+    background: var(--paper);
+    border-color: #474747;
+    transition: none;
+  }
 }
 .wordtide-study-page .book-action:focus-visible {
   outline-color: #aaa;
@@ -2547,4 +2587,49 @@
   width: 44px;
   justify-content: center;
   padding: 0;
+}
+
+.library-book {
+  display: grid;
+  min-width: 0;
+}
+.library-resume {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  min-height: 44px;
+  color: #e6d2ac;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.feed-swipe-hint {
+  position: absolute;
+  z-index: 4;
+  top: 32%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  padding: 10px 18px;
+  border-radius: 24px;
+  background: #131817eb;
+  border: 1px solid #ffffff52;
+  color: #fff;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.feed-words .feed-phonetic.needs-tap {
+  color: #ffedba;
+  background: #392f22;
+  border-color: #ffda8caa;
+}
+.feed-audio-prompt {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
 }

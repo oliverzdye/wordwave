@@ -1,3 +1,4 @@
+import { cursorStorageKey, readCursors } from "../../storage/book-progress";
 import { Bookmark, BookOpen, Check, NotebookText, Palette, Volume2, X } from "lucide-react";
 import {
   useEffect,
@@ -6,38 +7,23 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { flushSync } from "react-dom";
 import { useWords } from "../../app/AppProvider";
 import { usePartOfSpeechIndex } from "../../app/usePartOfSpeech";
 import { partOfSpeechFor } from "../../content/part-of-speech";
 import type { Entry } from "../../content/types";
+import { enableAudio } from "../../learning/success-sound";
+import { preloadWord } from "../../learning/recordings";
 import { playWord, stopWordAudio } from "../../learning/word-audio";
 import { routes } from "../../app/routes";
 import atlasImages from "./atlas-images.json";
 import { AmbientArt, readFeedAppearance } from "./AmbientArt";
-import { feedIllustration, IllustrationArt } from "./IllustrationArt";
+import { feedIllustration, IllustrationArt, usePreloadArt } from "./IllustrationArt";
 import { useKnownWords } from "./useKnownWords";
 import phonetics from "./phonetics.json";
 
 const atlas = atlasImages as Record<string, string>;
 const phoneticIndex = phonetics as Record<string, string>;
-
-/** 游标按账号隔离：同一台设备上孩子和家长的进度不会互相覆盖。 */
-function cursorStorageKey(userId: string | null) {
-  return userId ? `wordtide:feed-cursors:${userId}` : "wordtide:feed-cursors";
-}
-
-function readCursors(key: string): Record<string, string> {
-  try {
-    const saved: unknown = JSON.parse(localStorage.getItem(key) ?? "{}");
-    return saved && typeof saved === "object" && !Array.isArray(saved)
-      ? Object.fromEntries(
-          Object.entries(saved).filter(([, id]) => typeof id === "string"),
-        )
-      : {};
-  } catch {
-    return {};
-  }
-}
 
 function wordPhonetic(entry: Entry) {
   const key = entry.english.trim().toLowerCase();
@@ -227,6 +213,7 @@ export function WordFeed({
   notices?: ReactNode;
 }) {
   const {
+    libraryOpen,
     currentLexicon,
     currentUnitId,
     favorites,
@@ -249,11 +236,16 @@ export function WordFeed({
   const [appearance] = useState(readFeedAppearance);
   const [message, setMessage] = useState("");
   const savingFavorite = useRef(false);
-  const [lastMarked, setUndo] = useState<{ id: string; cursorKey: string } | null>(null);
+  const [lastMarked, setUndo] = useState<{
+    id: string;
+    cursorKey: string;
+    kind: "known" | "favorite";
+  } | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const frame = useRef<HTMLElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const start = useRef<{ x: number; y: number } | null>(null);
+  const [swipeHint, setSwipeHint] = useState("");
   const lastWheel = useRef(0);
   const speechRequest = useRef(0);
   // 旧版游标按 book.id 存，新版按 lexicon.id；两边都查，避免升级后回到第一个词。
@@ -276,6 +268,14 @@ export function WordFeed({
   );
   const entry = entries[position];
   const illustrated = appearance.mode === "illustration";
+  function nearbyArt(offset: number) {
+    const adjacent = entries[position + offset];
+    if (!illustrated || !adjacent) return;
+    const art = feedIllustration(adjacent, unitEntries, unitCursorKey);
+    return art.image ?? art.fallback;
+  }
+  usePreloadArt(nearbyArt(1));
+  usePreloadArt(nearbyArt(-1));
   const ipa = entry && wordPhonetic(entry);
   const partOfSpeech = partOfSpeechFor(entry, posIndex);
   const unitTitle = currentLexicon?.units.find(
@@ -308,13 +308,61 @@ export function WordFeed({
     };
   }, [detailOpen]);
 
-  useEffect(
-    () => () => {
+  const [tapToHear, setTapToHear] = useState(false);
+  const lastCard = useRef<string | undefined>(undefined);
+  const nextWord = entries[position + 1]?.english;
+  const previousWord = entries[position - 1]?.english;
+  useEffect(() => {
+    if (!entry || libraryOpen || detailOpen) return;
+    const warm = () => {
+      preloadWord(entry.english);
+      preloadWord(nextWord);
+      preloadWord(previousWord);
+    };
+    warm();
+    navigator.serviceWorker?.addEventListener("controllerchange", warm);
+    return () => navigator.serviceWorker?.removeEventListener("controllerchange", warm);
+  }, [entry?.english, nextWord, previousWord, libraryOpen, detailOpen]);
+
+  useLayoutEffect(() => {
+    return () => {
       speechRequest.current++;
       stopWordAudio();
-    },
-    [entry?.id],
-  );
+    };
+  }, [libraryOpen, detailOpen]);
+  useLayoutEffect(() => {
+    if (libraryOpen || detailOpen) return;
+    if (entry?.id === lastCard.current) return;
+    lastCard.current = entry?.id;
+    if (entry && !document.hidden) void speak(true);
+    else {
+      speechRequest.current++;
+      stopWordAudio();
+    }
+  }, [entry?.id, libraryOpen, detailOpen]);
+
+  // A home-screen app can resume with the same card still mounted.
+  useEffect(() => {
+    if (!entry || libraryOpen || detailOpen) return;
+    let hidden = document.hidden;
+    const visibility = () => {
+      if (document.hidden) {
+        hidden = true;
+        speechRequest.current++;
+        stopWordAudio();
+      } else if (hidden) {
+        hidden = false;
+        void speak(true);
+      }
+    };
+    document.addEventListener("visibilitychange", visibility);
+    return () => document.removeEventListener("visibilitychange", visibility);
+  }, [entry?.id, libraryOpen, detailOpen]);
+
+  useEffect(() => {
+    setMessage("");
+    setUndo(null);
+  }, [unitCursorKey]);
 
   useEffect(() => {
     try {
@@ -325,7 +373,7 @@ export function WordFeed({
   }, [cursors, storageKey]);
 
   function change(delta: number) {
-    if (!currentLexicon || !entries.length) return;
+    if (!currentLexicon || !entries.length || savingFavorite.current) return;
     setMessage("");
     setUndo(null);
     setCursors((previous) => {
@@ -343,6 +391,7 @@ export function WordFeed({
 
   async function saveFavorite() {
     if (!entry || savingFavorite.current) return;
+    setUndo(null);
     savingFavorite.current = true;
     try {
       await toggleFavorite(entry.id);
@@ -355,7 +404,7 @@ export function WordFeed({
   }
 
   function markKnown() {
-    if (!entry) return;
+    if (!entry || savingFavorite.current) return;
     if (!setKnown(entry.id, true)) {
       setMessage("没有保存成功，请重试。");
       return;
@@ -363,13 +412,42 @@ export function WordFeed({
     const next = entries[position + 1] ?? entries[position - 1];
     if (next) setCursors((previous) => ({ ...previous, [unitCursorKey]: next.id }));
     setMessage("");
-    setUndo({ id: entry.id, cursorKey: unitCursorKey });
+    setUndo({ id: entry.id, cursorKey: unitCursorKey, kind: "known" });
     frame.current?.querySelector<HTMLElement>(".feed-stage")?.focus();
   }
 
-  function undoKnown() {
-    if (!undo) return;
-    if (!setKnown(undo.id, false)) {
+  async function markNew() {
+    if (!entry || savingFavorite.current) return;
+    if (!favorite) {
+      savingFavorite.current = true;
+      try {
+        await toggleFavorite(entry.id);
+      } catch {
+        setMessage("生词未保存，请重试。");
+        return;
+      } finally {
+        savingFavorite.current = false;
+      }
+    }
+    change(position + 1 === entries.length ? -position : 1);
+    setMessage(favorite ? "这个生词已在收藏中" : "生词已加入收藏");
+    if (!favorite)
+      setUndo({ id: entry.id, cursorKey: unitCursorKey, kind: "favorite" });
+  }
+
+  async function undoMark() {
+    if (!undo || savingFavorite.current) return;
+    if (undo.kind === "favorite") {
+      savingFavorite.current = true;
+      try {
+        if (favorites.includes(undo.id)) await toggleFavorite(undo.id);
+      } catch {
+        setMessage("没有撤销成功，请重试。");
+        return;
+      } finally {
+        savingFavorite.current = false;
+      }
+    } else if (!setKnown(undo.id, false)) {
       setMessage("没有撤销成功，请重试。");
       return;
     }
@@ -379,12 +457,16 @@ export function WordFeed({
     frame.current?.querySelector<HTMLElement>(".feed-stage")?.focus();
   }
 
-  async function speak() {
+  async function speak(automatic = false) {
     if (!entry) return;
     const request = ++speechRequest.current;
-    setMessage("");
-    if (!(await playWord(entry.english)) && request === speechRequest.current)
-      setMessage("暂时无法播放发音，请重试。");
+    if (!automatic) enableAudio();
+    if (!automatic && !undo) setMessage("");
+    setTapToHear(false);
+    const played = await playWord(entry.english);
+    if (request !== speechRequest.current) return;
+    setTapToHear(!played);
+    if (!automatic && !played) setMessage("暂时无法播放发音，请重试。");
   }
 
   const retry = () => {
@@ -419,27 +501,57 @@ export function WordFeed({
           className={illustrated ? "feed-stage feed-stage-illustrated" : "feed-stage"}
           tabIndex={0}
           aria-label="刷词内容，按方向键切换"
+          onClick={(event) => {
+            if (tapToHear && !(event.target as Element).closest("button,a"))
+              void speak();
+          }}
           onTouchStart={(event) => {
             const touch = event.touches[0];
+            setSwipeHint("");
             start.current =
               event.touches.length === 1
                 ? { x: touch.clientX, y: touch.clientY }
                 : null;
           }}
+          onTouchMove={(event) => {
+            const origin = start.current;
+            if (!origin || !entry || event.touches.length !== 1) return;
+            const touch = event.touches[0];
+            const dx = touch.clientX - origin.x;
+            const dy = touch.clientY - origin.y;
+            setSwipeHint(Math.abs(dx) >= 64 && Math.abs(dx) > Math.abs(dy) * 1.5
+              ? (dx < 0 ? "松手标记为会了" : favorite ? "已收藏，松手换词" : "松手收藏生词")
+              : "");
+          }}
           onTouchCancel={() => {
+            setSwipeHint("");
             start.current = null;
           }}
           onTouchEnd={(event) => {
+            enableAudio();
+            setSwipeHint("");
             const origin = start.current;
             start.current = null;
             if (!origin) return;
             const touch = event.changedTouches[0];
+            const dx = touch.clientX - origin.x;
             const delta = origin.y - touch.clientY;
+            if (Math.abs(dx) >= 64 && Math.abs(dx) > Math.abs(delta) * 1.5) {
+              if (dx < 0) markKnown();
+              else void markNew();
+              return;
+            }
             if (
               Math.abs(delta) > 40 &&
-              Math.abs(delta) > Math.abs(origin.x - touch.clientX)
-            )
-              change(delta > 0 ? 1 : -1);
+              Math.abs(delta) > Math.abs(dx) * 1.25
+            ) {
+              // Commit the new card and its single layout-effect utterance
+              // inside touchend, while the browser still accepts the gesture.
+              flushSync(() => change(delta > 0 ? 1 : -1));
+              // Prevent the swipe surface from keeping a visible focus state
+              // after a rapid sequence of touch gestures.
+              (event.currentTarget as HTMLElement).blur();
+            }
           }}
           onWheel={(event) => {
             if (
@@ -499,7 +611,7 @@ export function WordFeed({
                 <h1 lang="en">{entry.english}</h1>
                 <button
                   type="button"
-                  className="feed-phonetic"
+                  className={tapToHear ? "feed-phonetic needs-tap" : "feed-phonetic"}
                   aria-label="播放发音"
                   aria-describedby={ipa ? "feed-card-ipa" : undefined}
                   onClick={() => void speak()}
@@ -510,6 +622,7 @@ export function WordFeed({
                     </span>
                   )}
                   <Volume2 size={17} strokeWidth={1.65} />
+                  {tapToHear && <span className="feed-audio-prompt">点一下听发音</span>}
                 </button>
                 <p>
                   {partOfSpeech && (
@@ -518,6 +631,10 @@ export function WordFeed({
                   {entry.chinese}
                 </p>
                 <div className="feed-actions" aria-label="词卡操作">
+                  <button aria-label="我会了" onClick={markKnown}>
+                    <Check size={17} strokeWidth={1.75} aria-hidden="true" />
+                    <span className="feed-action-tip" aria-hidden="true">我会了</span>
+                  </button>
                   <button
                     aria-label="词卡详情"
                     aria-haspopup="dialog"
@@ -540,10 +657,6 @@ export function WordFeed({
                     <span className="feed-action-tip" aria-hidden="true">
                       {favorite ? "取消收藏" : "收藏"}
                     </span>
-                  </button>
-                  <button aria-label="我会了" onClick={markKnown}>
-                    <Check size={17} strokeWidth={1.75} aria-hidden="true" />
-                    <span className="feed-action-tip" aria-hidden="true">我会了</span>
                   </button>
                 </div>
               </div>
@@ -572,10 +685,22 @@ export function WordFeed({
               )}
             </div>
           )}
+          {swipeHint && (
+            <div className="feed-swipe-hint" aria-hidden="true">
+              {swipeHint}
+            </div>
+          )}
+          {entry && !message && !undo && (
+            <div className="feed-swipe-guide">
+              <span>← 我会了</span><span>上下换词</span><span>收藏生词 →</span>
+            </div>
+          )}
           {(message || undo) && (
             <div className="feed-status feed-status-actions">
-              <span role="status">{message || "已标为会了"}</span>
-              {undo && <button onClick={undoKnown}>撤销</button>}
+              <span role="status">
+                {message || (undo?.kind === "favorite" ? "生词已加入收藏" : "已标为会了")}
+              </span>
+              {undo && <button onClick={() => void undoMark()}>撤销</button>}
             </div>
           )}
         </div>

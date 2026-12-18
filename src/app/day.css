@@ -1,0 +1,334 @@
+.appearance-heading {
+  font-size: 15px;
+  margin: 22px 0 10px;
+}
+.theme-switch {
+  display: flex;
+  padding: 4px;
+  background: var(--mint);
+  border-radius: 16px;
+}
+.theme-switch button {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  border-radius: 12px;
+  font-size: 15px;
+}
+.theme-switch button[aria-pressed="true"] {
+  background: #484848;
+  color: white;
+  box-shadow: 0 1px 5px #0002;
+}
+.theme-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 9px 0;
+}
+.scene-picker .appearance-options {
+  margin-top: 0;
+}
+.scene-picker .scene-picker-actions {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+:root[data-theme="day"] {
+  color-scheme: light;
+  --ink: #1e3033;
+  --green: #09695f;
+  --muted: #56696a;
+  --paper: #fff;
+  --mint: #e9efec;
+  --line: #d6e1dc;
+  --control-ink: var(--ink);
+  --control-muted: var(--muted);
+  --control-surface: var(--paper);
+  --control-hover: #e6f0ea;
+  --control-border: #c8d5d1;
+  --control-selected: #dcefe8;
+  --control-selected-border: #488978;
+  --control-focus: var(--green);
+  --control-error: #a43124;
+  background: #edf1ee;
+  color: var(--ink);
+}
+[data-theme="day"] .feed-viewport {
+  background: #edf1ee;
+}
+[data-theme="day"] .feed-frame {
+  color-scheme: light;
+  --ink: #1e3033;
+  --green: #09695f;
+  --muted: #56696a;
+  --paper: #fff;
+  --mint: #e9efec;
+  --line: #d6e1dc;
+  --orange: #9a540d;
+  --polly-paper: #f7f8f6;
+  --polly-ink: var(--ink);
+  --polly-line: var(--line);
+  --polly-light: var(--ink);
+  --polly-accent: var(--green);
+  background: var(--polly-paper);
+}
+[data-theme="day"] .feed-frame :focus-visible,
+[data-theme="day"] .library-picker :focus-visible {
+  outline-color: var(--green);
+}
+[data-theme="day"] .wordtide-study-page {
+  --surface: #fff;
+  --surface-soft: #edf3ef;
+  --accent: var(--green);
+  accent-color: var(--green);
+}
+[data-theme="day"] .theme-switch button[aria-pressed="true"] {
+  color: var(--green);
+  background: white;
+}
+[data-theme="day"] .theme-switch button:first-child svg {
+  color: #b76a12;
+}
+[data-theme="day"] .feed-frame .primary {
+  color: white;
+  background: var(--green);
+}
+[data-theme="day"] .feed-frame .primary:active {
+  background: #084e45;
+}
+[data-theme="day"] .appearance-option[aria-pressed="true"],
+[data-theme="day"] .scene-option[aria-pressed="true"] {
+  color: var(--green);
+  border-color: var(--green);
+  box-shadow: 0 0 0 1px var(--green);
+}
+[data-theme="day"] .scene-options .scene-option {
+  color: white;
+}
+[data-theme="day"] .scene-picker-actions {
+  border-color: var(--line);
+}
+
+/* Fade into a pale reading area without recolouring the artwork. */
+[data-theme="day"] .feed-illustration-art,
+[data-theme="day"]
+  .feed-stage-illustrated
+  .feed-illustration-art[data-atlas="true"],
+[data-theme="day"] .feed-ambient {
+  background: #fcfbf6;
+}
+[data-theme="day"] .feed-illustration-art::after,
+[data-theme="day"]
+  .feed-stage-illustrated
+  .feed-illustration-art[data-atlas="true"]::after,
+[data-theme="day"] .feed-ambient::after {
+  background: linear-gradient(
+    180deg,
+    #fff3,
+    transparent 19%,
+    transparent 39%,
+    #fcfbf64d 54%,
+    #fcfbf6ef 69%,
+    #fcfbf6 90%
+  );
+}
+[data-theme="day"] .feed-stage .feed-ambient::after {
+  background: linear-gradient(
+    180deg,
+    #fffc,
+    #fcfbf6de 32%,
+    #fcfbf6c9 60%,
+    #fcfbf6a6 75%,
+    #fcfbf6 96%
+  );
+}
+[data-theme="day"] .feed-illustration-art .feed-illustration-fallback {
+  filter: none;
+}
+[data-theme="day"] .feed-stage .feed-words,
+[data-theme="day"] .feed-swipe-guide,
+[data-theme="day"] .appearance-example {
+  text-shadow: none;
+  color: var(--ink);
+}
+[data-theme="day"] .feed-words p {
+  color: var(--ink);
+}
+[data-theme="day"]
+  :is(
+    .feed-swipe-guide,
+    .feed-pos,
+    .polly-subtitle,
+    .polly-credit,
+    .feed-detail-top > span,
+    .feed-detail-section h3
+  ) {
+  color: var(--muted);
+}
+[data-theme="day"]
+  .feed-frame
+  :is(.feed-exit, .feed-progress, .feed-phonetic, .feed-status, .feed-nav),
+[data-theme="day"] .feed-actions button::before {
+  background: #fffffff0;
+  color: var(--ink);
+  border: 1px solid #193b3326;
+  box-shadow: 0 2px 8px #2440350a;
+}
+[data-theme="day"] .feed-progress progress {
+  background: #dbe6e0;
+}
+[data-theme="day"] .feed-progress progress::-webkit-progress-bar {
+  background: #dbe6e0;
+}
+[data-theme="day"] .feed-nav a {
+  color: var(--muted);
+}
+[data-theme="day"] .feed-nav a[aria-current="page"] {
+  background: #def0e9;
+  color: #095b50;
+}
+[data-theme="day"] .feed-actions button[aria-pressed="true"] {
+  color: #905004;
+}
+[data-theme="day"] .feed-actions button[aria-pressed="true"]::before,
+[data-theme="day"] .feed-words .feed-phonetic.needs-tap {
+  background: #fff4da;
+  border-color: #ebc487;
+  color: #804603;
+}
+[data-theme="day"] .feed-actions button:hover:not(:disabled) {
+  background: transparent;
+}
+[data-theme="day"]
+  .feed-actions
+  button:not([aria-pressed="true"]):hover::before {
+  background: white;
+}
+[data-theme="day"] .profile-links a:hover {
+  background: var(--mint);
+}
+
+/* Dialogs, library and study controls use the same palette. */
+[data-theme="day"] .library-picker {
+  color-scheme: light;
+  color: var(--ink);
+  background: #f7f8f6;
+  border-color: var(--line);
+}
+[data-theme="day"]
+  :is(
+    .library-picker-icon,
+    .library-picker-back,
+    .library-picker-row,
+    .library-picker-filters button,
+    .library-picker-search,
+    .explore-result,
+    .explore-list button,
+    .polly-books button,
+    .review-unit-options,
+    .unit-study-units button
+  ),
+[data-theme="day"]
+  .wordtide-study-page
+  :is(
+    input:not([type="checkbox"], [type="radio"], [type="file"]),
+    textarea,
+    select
+  ) {
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--control-border);
+}
+[data-theme="day"] .library-picker-search input {
+  color: var(--ink);
+}
+[data-theme="day"]
+  :is(
+    .library-picker-row small,
+    .library-picker-empty,
+    .library-picker-header p
+  ) {
+  color: var(--muted);
+}
+[data-theme="day"] .library-picker-error {
+  color: var(--control-error);
+}
+[data-theme="day"] .library-picker-filters button[aria-pressed="true"] {
+  color: white;
+  background: var(--green);
+}
+[data-theme="day"] .library-picker-row[aria-current="true"],
+[data-theme="day"] .explore-list button[aria-pressed="true"],
+[data-theme="day"]
+  .wordtide-study-page
+  :is(
+    .auth-tabs button.active,
+    .answer-celebration,
+    .catalog-switch button.selected,
+    .grade-tabs button.selected,
+    .unit-tabs button.selected
+  ) {
+  color: var(--green);
+  background: var(--control-selected);
+  border-color: var(--control-selected-border);
+}
+[data-theme="day"]
+  :is(.library-resume, .explore-list button svg, .explore-added) {
+  color: var(--green);
+}
+[data-theme="day"] .explore-sentence,
+[data-theme="day"] .wordtide-study-page .practice-card .feedback.helped {
+  background: #fff5e0;
+  border-color: #dfba78;
+  color: #764717;
+}
+[data-theme="day"]
+  .wordtide-study-page
+  .spelling-key-row
+  button:not(:active):not([aria-pressed="true"]) {
+  border-color: var(--control-border);
+  background: white;
+}
+[data-theme="day"]
+  .wordtide-study-page
+  .spelling-key-row
+  button:active:not(:disabled),
+[data-theme="day"]
+  .wordtide-study-page
+  .spelling-key-row
+  button[aria-pressed="true"],
+[data-theme="day"]
+  .wordtide-study-page
+  .letter-editor:focus-within:not(.is-readonly)
+  .is-active {
+  background: #d3ede4;
+  color: var(--green);
+  border-color: var(--green);
+}
+[data-theme="day"]
+  .wordtide-study-page
+  .letter-editor:focus-within:not(.is-readonly)
+  .is-active::after {
+  border-color: var(--green);
+}
+[data-theme="day"] .practice-today-goal progress {
+  background: var(--line);
+  accent-color: var(--green);
+}
+[data-theme="day"] .practice-today-goal progress::-webkit-progress-bar {
+  background: var(--line);
+}
+[data-theme="day"] .practice-today-goal progress::-webkit-progress-value {
+  background: var(--green);
+}
+[data-theme="day"] .wordtide-study-page .progress-track > span {
+  background: var(--green);
+}
+[data-theme="day"] :is(.review-segments, .celebration-seal),
+[data-theme="day"]
+  .practice-today
+  :is(.practice-today-scope, .practice-today-tools button):hover {
+  background: var(--mint);
+}

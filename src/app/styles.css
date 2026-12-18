@@ -1034,14 +1034,8 @@ small {
   animation: card-arrive 180ms ease-out;
 }
 @keyframes card-arrive {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0.55; }
+  to { opacity: 1; }
 }
 .practice-card > .eyebrow {
   text-align: center;
@@ -3649,6 +3643,13 @@ small {
   outline: 2px solid var(--green);
   outline-offset: -3px;
 }
+/* A tapped key must not look permanently selected on touch devices. */
+@media (pointer: coarse) {
+  .spelling-key-row button:focus:not(:focus-visible) {
+    background: var(--paper);
+    border-color: #d4ddce;
+  }
+}
 .spelling-key-actions {
   justify-content: flex-end;
 }
@@ -3905,4 +3906,38 @@ img.brand-mark { object-fit: cover; flex: none; }
 .first-run {
   display: grid;
   gap: 14px;
+}
+
+.spelling-choices {
+  gap: 6px;
+  align-items: center;
+  min-height: 58px;
+  font-size: 14px;
+}
+.spelling-choices button {
+  max-width: 64px;
+  min-height: 56px;
+  font-size: 26px;
+  font-weight: 600;
+  border-radius: 12px;
+}
+.spelling-choices .spelling-key-space {
+  font-size: 14px;
+}
+.spelling-mode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.spelling-mode button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  font-size: 14px;
+  min-height: 44px;
+  padding: 0 10px;
+  touch-action: manipulation;
 }

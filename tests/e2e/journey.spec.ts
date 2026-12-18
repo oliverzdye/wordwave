@@ -581,7 +581,7 @@ test("刷词外观保留当前词，插画按单元轮换，背景固定", async
     return artwork.width === stage.width && artwork.height === stage.height;
   });
   expect(fillsFeed).toBe(true);
-  const atlasImage = page.locator(".feed-illustration-art[data-atlas='true'] img");
+  const atlasImage = page.locator(".feed-illustration-art[data-atlas='true'] .feed-illustration-word");
   await expect(atlasImage).toHaveCSS("object-fit", "contain");
   const atlasFitsWidth = await atlasImage.evaluate((image) => {
     const frame = image.getBoundingClientRect();

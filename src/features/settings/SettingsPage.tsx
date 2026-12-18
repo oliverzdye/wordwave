@@ -1,3 +1,4 @@
+import { clearBookProgress } from "../../storage/book-progress";
 import { useState } from "react";
 import {
   ArrowLeft,
@@ -392,6 +393,7 @@ export function SettingsPage() {
                 void task(async () => {
                   await repo.clear();
                   clearSelectionDraft();
+                  clearBookProgress(authUser?.id ?? null);
                   clearKnownWords(authUser?.id ?? null);
                   setClear(false);
                   setError("");

@@ -1,4 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { enableAudio, playSuccessSound } from "../../learning/success-sound";
+import { canPlayWord, playWord, stopWordAudio } from "../../learning/word-audio";
+import { useEffectEvent, useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -19,7 +21,7 @@ import { SpellingInput } from "./SpellingInput";
 import { computeCombo } from "../../learning/rewards";
 import { ComboBadge } from "../rewards/ComboBadge";
 import { canRevealAnswer } from "../../learning/encouragement";
-import { canSpeakEnglish, speakEnglish } from "../../learning/speech";
+import { preloadWord } from "../../learning/recordings";
 import { partOfSpeechFor } from "../../content/part-of-speech";
 import { usePartOfSpeechIndex } from "../../app/usePartOfSpeech";
 
@@ -66,6 +68,9 @@ function PracticeCard({
   const [retryMessage, setRetryMessage] = useState("");
   const [retryCorrect, setRetryCorrect] = useState(false);
   const [revealed, setRevealed] = useState(() => readAnswerReveal(session));
+  const [success, setSuccess] = useState(false);
+  const edited = useRef(false);
+  const [composing, setComposing] = useState(false);
   const [busy, setBusy] = useState(false);
   const lock = useRef(false);
   const pendingDraft = useRef<NonNullable<Session["draft"]> | undefined>(
@@ -116,6 +121,47 @@ function PracticeCard({
     else if (attempt?.outcome === "independent") next.current?.focus();
     else retryInput.current?.focus();
   }, [session.phase, attempt?.outcome, busy]);
+  // Auto-check only a fresh edit of the complete target. Restoring a draft,
+  // looking at the answer, or typing the start of a longer word never submits.
+  const autoCheck = useEffectEvent(() => {
+    if (session.phase === "answering") void submit();
+    else void checkRetry();
+  });
+  useEffect(() => {
+    if (!entry || !edited.current || composing || busy || success || revealed) return;
+    const value = session.phase === "answering" ? answer : retry;
+    if (!evaluateAnswer(entry, value).targetMatched) return;
+    if (value.trim().length < entry.english.trim().length) return;
+    const timer = setTimeout(autoCheck, 380);
+    return () => clearTimeout(timer);
+  }, [answer, retry, entry, busy, session.phase, revealed, success, composing]);
+
+  useEffect(() => {
+    preloadWord(entry?.english);
+  }, [entry?.english]);
+
+  const goNext = useEffectEvent(() => advance());
+  useEffect(() => {
+    let cancelled = false;
+    let nextTimer: ReturnType<typeof setTimeout>;
+    if (success && entry && session.phase === "feedback") {
+      playSuccessSound();
+      const started = Date.now();
+      const speechTimer = setTimeout(async () => {
+        await playWord(entry.english, true);
+        if (!cancelled)
+          nextTimer = setTimeout(goNext, Math.max(300, 1550 - (Date.now() - started)));
+      }, 220);
+      return () => {
+        cancelled = true;
+        clearTimeout(speechTimer);
+        clearTimeout(nextTimer);
+        stopWordAudio();
+      };
+    }
+    return () => stopWordAudio();
+  }, [success, entry?.english, session.phase]);
+
   if (!entry)
     return (
       <div className="empty-state">
@@ -141,6 +187,7 @@ function PracticeCard({
   }
   async function submit(reveal = false) {
     if (!entry || session.phase !== "answering") return;
+    edited.current = false;
     const raw = reveal ? entry.english : answer;
     const { grade, targetMatched } = evaluateAnswer(entry, raw);
     if (grade === "empty") {
@@ -176,6 +223,7 @@ function PracticeCard({
       };
       const updated = reduceSession(base, { type: "submit", attempt: a });
       await onSave(updated, updated.answers.at(-1));
+      if (!reveal && grade === "correct" && targetMatched) setSuccess(true);
       setRevealed(true);
       writeAnswerReveal(session, true);
       if (!reveal && grade === "incorrect") {
@@ -185,6 +233,8 @@ function PracticeCard({
     });
   }
   function advance() {
+    if (lock.current || session.phase !== "feedback") return;
+    setSuccess(false);
     void save(async () => {
       await onSave(reduceSession(session, { type: "next" }));
       pendingDraft.current = undefined;
@@ -193,11 +243,13 @@ function PracticeCard({
   }
   async function checkRetry() {
     if (!entry || busy || revealed) return;
+    edited.current = false;
     const { grade, targetMatched } = evaluateAnswer(entry, retry);
     if (grade === "correct" && targetMatched) {
       await save(async () => {
         await onReinforce?.(entry.id);
         setRetryCorrect(true);
+        setSuccess(true);
         setRetryMessage("漂亮！把这个词救回来了！");
       });
       next.current?.focus();
@@ -228,7 +280,14 @@ function PracticeCard({
 
   const combo = computeCombo(session);
   return (
-    <div className="practice-shell">
+    <div
+      className="practice-shell"
+      onPointerDownCapture={enableAudio}
+      onTouchEndCapture={enableAudio}
+      onKeyDownCapture={enableAudio}
+      onCompositionStart={() => setComposing(true)}
+      onCompositionEnd={() => setComposing(false)}
+    >
       <div className="practice-top">
         <button className="back-link" onClick={onExit}>
           <ArrowLeft size={16} /> 稍后继续
@@ -284,6 +343,7 @@ function PracticeCard({
               readOnly={busy || session.phase === "feedback"}
               showKeyboard={session.phase === "answering"}
               onChange={(value) => {
+                edited.current = true;
                 setAnswer(value);
                 remember(value, retry);
                 setMessage("");
@@ -303,7 +363,7 @@ function PracticeCard({
                     ? `首字母提示：${entry.english[0]} · 试着把它拼完整。`
                     : /[^a-zA-Z]/.test(entry.english)
                       ? "一个格子一个字母，空格和标点也要输入哦。"
-                      : "用下方键盘拼出单词。"}
+                      : "拼对后会自动进入下一题。"}
                 </p>
                 <button
                   className="primary check-button"
@@ -331,7 +391,7 @@ function PracticeCard({
               combo={combo.current}
               partOfSpeech={partOfSpeech}
               retryCorrect={retryCorrect}
-              onSpeak={() => speakEnglish(entry.english)}
+              onSpeak={() => void playWord(entry.english)}
             />
             {attempt.outcome !== "independent" && !revealed && !retryCorrect && (
               <form
@@ -349,6 +409,7 @@ function PracticeCard({
                   value={retry}
                   readOnly={busy}
                   onChange={(value) => {
+                    edited.current = true;
                     setRetry(value);
                     remember(answer, value);
                     setRetryMessage("");
@@ -376,7 +437,7 @@ function PracticeCard({
                 onClick={() =>
                   void save(async () => {
                     await onSave(reduceSession(session, { type: "hint" }));
-                    speakEnglish(entry.english);
+                    void playWord(entry.english);
                   })
                 }
               >
@@ -386,17 +447,17 @@ function PracticeCard({
             )}
             {session.phase === "answering" &&
               session.assisted &&
-              canSpeakEnglish() && (
+              canPlayWord(entry.english) && (
                 <button
                   type="button"
                   aria-label="朗读单词"
-                  onClick={() => speakEnglish(entry.english)}
+                  onClick={() => void playWord(entry.english)}
                 >
                   <Volume2 size={16} />
                   朗读单词
                 </button>
               )}
-            {canRevealAnswer(attempt) && !retryCorrect && (
+            {canRevealAnswer(attempt) && !retryCorrect && !success && (
               <button type="button" disabled={busy} onClick={toggleAnswer}>
                 {revealed ? <EyeOff size={16} /> : <Eye size={16} />}
                 {revealed ? "收起答案，再拼一次" : "查看答案"}

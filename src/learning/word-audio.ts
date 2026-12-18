@@ -1,17 +1,23 @@
-import { canSpeakEnglish } from "./speech";
+import { canSpeakEnglish, englishUtterance } from "./speech";
+import { playRecording, recordingUrl, stopRecording } from "./recordings";
 
 let generation = 0;
 let cancelPending: (() => void) | undefined;
 export function stopWordAudio() {
   generation++;
+  stopRecording();
   cancelPending?.();
   cancelPending = undefined;
   globalThis.speechSynthesis?.cancel();
 }
-export function canPlayWord(_word: string) {
-  return canSpeakEnglish();
+export function canPlayWord(word: string) {
+  return !!recordingUrl(word) || canSpeakEnglish();
 }
-function playDeviceVoice(word: string, request: number): Promise<boolean> {
+function playDeviceVoice(
+  word: string,
+  request: number,
+  waitForEnd: boolean,
+): Promise<boolean> {
   if (!canSpeakEnglish() || request !== generation)
     return Promise.resolve(false);
   return new Promise((resolve) => {
@@ -24,13 +30,17 @@ function playDeviceVoice(word: string, request: number): Promise<boolean> {
       resolve(started && request === generation);
     };
     const cancel = () => finish(false);
-    const timer = setTimeout(cancel, 4000);
+    let timer = setTimeout(cancel, waitForEnd ? 2000 : 4000);
     cancelPending = cancel;
     try {
-      const utterance = new SpeechSynthesisUtterance(word);
-      utterance.lang = "en-GB";
-      utterance.rate = 0.9;
-      utterance.onstart = () => finish(true);
+      const utterance = englishUtterance(word, "en-GB");
+      utterance.onstart = () => {
+        if (settled) return;
+        if (!waitForEnd) return finish(true);
+        clearTimeout(timer);
+        timer = setTimeout(cancel, Math.max(3500, word.length * 160));
+      };
+      if (waitForEnd) utterance.onend = () => finish(true);
       utterance.onerror = () => finish(false);
       speechSynthesis.speak(utterance);
     } catch {
@@ -38,7 +48,15 @@ function playDeviceVoice(word: string, request: number): Promise<boolean> {
     }
   });
 }
-export function playWord(word: string): Promise<boolean> {
+export async function playWord(word: string, waitForEnd = false): Promise<boolean> {
   stopWordAudio();
-  return playDeviceVoice(word, generation);
+  const request = generation;
+  const src = recordingUrl(word);
+  if (src) {
+    const result = await playRecording(src, waitForEnd);
+    if (request !== generation) return false;
+    if (result !== "failed") return result === "played";
+  }
+  // Custom words, sentences and uncached clips when offline.
+  return playDeviceVoice(word, request, waitForEnd);
 }
