@@ -51,6 +51,7 @@ export function sessionVisible(data: Snapshot, session: Session) {
 }
 export function resumeTarget(
   data: Snapshot,
+  matches: (session: Session) => boolean = () => true,
 ): { plan?: LearningPlan; session: Session } | undefined {
   const available = (s: Session) =>
     s.phase !== "finished" && sessionVisible(data, s);
@@ -62,7 +63,7 @@ export function resumeTarget(
     if (!p || visited.has(p.id)) return;
     visited.add(p.id);
     const session = planSessions(data, p).find(available);
-    return session
+    return session && matches(session)
       ? { plan: p, session }
       : search(data.plans.find((x) => x.id === p.parentPlanId));
   }
@@ -76,7 +77,7 @@ export function resumeTarget(
     data.preferences.activeSessionId,
     ...data.preferences.pendingRoundIds,
   ]) {
-    const session = data.sessions.find((s) => s.id === id && available(s));
+    const session = data.sessions.find((s) => s.id === id && available(s) && matches(s));
     if (session) return { session };
   }
 }
@@ -93,11 +94,17 @@ export function resumeTargetForBook(
   const selected = lexicons.find(
     (l) => l.id === selectedBookId || l.book?.id === selectedBookId,
   );
-  const target = resumeTarget(data);
-  if (!target) return undefined;
-  // 已明确选了教材，但词表还没加载出来时，不要回退成“任意教材”的旧进度。
   if (!selected) return undefined;
-  return target.session.lexiconId === selected.id ? target : undefined;
+  const unitId = data.preferences.selectedUnitId;
+  const unitEntries = unitId && selected.units.some((unit) => unit.id === unitId)
+    ? new Set(selected.entries.filter((entry) => entry.unitId === unitId).map((entry) => entry.id))
+    : null;
+  // Search all plans, not just the most recently opened book. A mixed review
+  // stays intact when it contains words from the selected unit.
+  return resumeTarget(data, (session) =>
+    session.lexiconId === selected.id &&
+    (!unitEntries || session.queue.some((id) => unitEntries.has(id))),
+  );
 }
 /** Resume learned editions locally only when they match the current catalogue. */
 export function resolveLearningLexicons(

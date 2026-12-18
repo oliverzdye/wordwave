@@ -28,6 +28,8 @@ it("提示后自动朗读，作答反馈可以重复朗读", async () => {
   vi.stubGlobal("speechSynthesis", { speak, cancel });
 
   const { user } = await begin();
+  // Count only hint and feedback speech, not any card read during setup.
+  speak.mockClear();
   await user.click(screen.getByRole("button", { name: "给我一点提示" }));
   await screen.findByText(/首字母提示：a/);
   expect(speak).toHaveBeenCalledTimes(1);
@@ -59,6 +61,8 @@ it("提示保存失败时不会自动朗读", async () => {
   repo.saveSession = async () => {
     throw new Error("save blocked");
   };
+  // Count only hint and feedback speech, not any card read during setup.
+  speak.mockClear();
   await user.click(screen.getByRole("button", { name: "给我一点提示" }));
   await screen.findByText("这次作答还没保存成功，请再试一次。");
   expect(speak).not.toHaveBeenCalled();

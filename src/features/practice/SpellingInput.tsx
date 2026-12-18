@@ -1,4 +1,4 @@
-import { useRef, useState, type RefObject } from "react";
+import { useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { SpellingKeyboard } from "./SpellingKeyboard";
 
 /** The text field preserves hardware typing, paste and caret selection. */
@@ -30,7 +30,11 @@ export function SpellingInput({
   const ownRef = useRef<HTMLInputElement>(null);
   const input = inputRef ?? ownRef;
   const composing = useRef(false);
-  const [selection, setSelection] = useState({ start: 0, end: 0 });
+  const initialCaret = useRef(value.length);
+  const [selection, setSelection] = useState({ start: value.length, end: value.length });
+  useLayoutEffect(() => {
+    input.current?.setSelectionRange(initialCaret.current, initialCaret.current);
+  }, [input]);
   const length = Math.max(template.length, value.length);
   // Keep phrase words together on narrow screens; very long words may wrap.
   const groups: number[][] = [];
@@ -149,6 +153,8 @@ export function SpellingInput({
       </div>
       {showKeyboard && (
         <SpellingKeyboard
+          template={template}
+          position={selection.start}
           inputRef={input}
           value={value}
           onChange={onChange}

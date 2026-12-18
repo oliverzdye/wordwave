@@ -26,6 +26,7 @@ import { ExplorePage } from "../features/feed/ExplorePage";
 import { BackgroundPage } from "../features/feed/BackgroundPage";
 import "../features/feed/feed.css";
 import "./styles.css";
+import "./day.css";
 
 const navTabs = [
   { route: routes.feed, label: "刷词", Icon: Layers },

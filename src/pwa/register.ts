@@ -2,16 +2,20 @@ import {
   isFullscreen,
   isProfileDataRoute,
   normalizeRoute,
+  routes,
 } from "../app/routes";
 
 /**
- * 自动更新只在「可以安全刷新」的页面生效：全屏练习、刷词、探索，
+ * 自动更新只在「可以安全刷新」的页面生效：全屏练习、探索，
  * 以及带表单的词表与备份页面都不刷新，避免丢掉正在输入的内容。
  */
 export function canApplyUpdate(route: string, durable = true) {
   if (!durable) return false;
   const target = normalizeRoute(route);
-  return !isFullscreen(target) && !isProfileDataRoute(target);
+  return (
+    target === routes.feed ||
+    (!isFullscreen(target) && !isProfileDataRoute(target))
+  );
 }
 export function reloadPage() {
   location.reload();
@@ -52,9 +56,33 @@ export async function registerPwa(
     worker.addEventListener("statechange", stateChanged);
     stateChanged();
   };
+  // A suspended home-screen window can miss controllerchange. Ask the active
+  // worker which bundle it serves before deciding to refresh this window.
+  const bundle = document.querySelector<HTMLScriptElement>(
+    'script[type="module"][src]',
+  )?.src;
+  const version = (event: MessageEvent) => {
+    if (
+      !disposed &&
+      bundle &&
+      event.source === container.controller &&
+      event.data?.type === "WORDWAVE_BUNDLE" &&
+      typeof event.data.src === "string" &&
+      event.data.src !== bundle
+    ) {
+      onUpdateReady();
+    }
+  };
   const check = () => {
-    if (!disposed && navigator.onLine && document.visibilityState !== "hidden")
+    if (
+      !disposed &&
+      navigator.onLine &&
+      document.visibilityState !== "hidden"
+    ) {
+      if (bundle)
+        container.controller?.postMessage({ type: "WORDWAVE_VERSION" });
       void registration?.update().catch(() => {});
+    }
   };
   const dispose = () => {
     disposed = true;
@@ -62,6 +90,8 @@ export async function registerPwa(
     registration?.removeEventListener("updatefound", watch);
     for (const [worker, listener] of workers)
       worker.removeEventListener("statechange", listener);
+    container.removeEventListener("message", version);
+    removeEventListener("pageshow", check);
     removeEventListener("focus", check);
     removeEventListener("online", check);
     document.removeEventListener("visibilitychange", check);
@@ -76,6 +106,8 @@ export async function registerPwa(
     watch();
     activateWaiting();
     changed();
+    container.addEventListener("message", version);
+    addEventListener("pageshow", check);
     addEventListener("focus", check);
     addEventListener("online", check);
     document.addEventListener("visibilitychange", check);

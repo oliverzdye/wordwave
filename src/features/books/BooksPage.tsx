@@ -9,7 +9,9 @@ import {
 import { useEffect, useRef, useState } from "react";
 import { useWords } from "../../app/AppProvider";
 import type { Book, Lexicon } from "../../content/types";
-import { visibleLexicons } from "../../learning/plans";
+import { lastUnits } from "../../storage/book-progress";
+import { useKnownWords } from "../feed/useKnownWords";
+import { currentAttempts, visibleLexicons } from "../../learning/plans";
 
 const categories = [
   ["all", "全部"],
@@ -28,6 +30,7 @@ function categoryLabel(book: Book | null) {
 
 export function BookPicker() {
   const {
+    authUser,
     books,
     lexicons,
     snapshot,
@@ -48,6 +51,27 @@ export function BookPicker() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const available = visibleLexicons(snapshot, lexicons);
+  const userId = authUser?.id ?? null;
+  const { ids: known } = useKnownWords(userId);
+  const [recent] = useState(() => {
+    const units = lastUnits(userId);
+    if (currentLexicon && currentUnitId) units[currentLexicon.id] = currentUnitId;
+    return units;
+  });
+  const practiced = new Set(
+    currentAttempts(snapshot, available).map((a) => a.entryId),
+  );
+  function progress(entries: Lexicon["entries"]) {
+    const learned = entries.filter((e) => known.has(e.id)).length;
+    const spelled = entries.filter((e) => practiced.has(e.id)).length;
+    return [
+      entries.length + " 个词",
+      learned && "会了 " + learned,
+      spelled && "已练 " + spelled,
+    ]
+      .filter(Boolean)
+      .join(" · ");
+  }
   const selected = available.find((lexicon) => lexicon.id === selectedId);
   const loaded = new Map(
     available.flatMap((item) =>
@@ -195,35 +219,46 @@ export function BookPicker() {
               <ArrowLeft size={17} /> 返回词库列表
             </button>
             <div className="library-picker-list" key={selected.id}>
-              {selected.units.map((unit) => {
-                const active =
-                  selected.id === currentLexicon?.id &&
-                  currentUnitId === unit.id;
-                return (
-                  <button
-                    type="button"
-                    className="library-picker-row"
-                    key={unit.id}
-                    aria-label={unit.title}
-                    aria-current={active || undefined}
-                    disabled={busy}
-                    onClick={() => void choose(selected, unit.id)}
-                  >
-                    <span>
-                      <strong>{unit.title}</strong>
-                      <small>
-                        {
-                          selected.entries.filter(
-                            (entry) => entry.unitId === unit.id,
-                          ).length
-                        }{" "}
-                        个词
-                      </small>
-                    </span>
-                    {active ? <Check size={18} /> : <ChevronRight size={18} />}
-                  </button>
-                );
-              })}
+              {[...selected.units]
+                .sort(
+                  (a, b) =>
+                    Number(b.id === recent[selected.id]) -
+                    Number(a.id === recent[selected.id]),
+                )
+                .map((unit) => {
+                  const active =
+                    selected.id === currentLexicon?.id &&
+                    currentUnitId === unit.id;
+                  return (
+                    <button
+                      type="button"
+                      className="library-picker-row"
+                      key={unit.id}
+                      aria-label={unit.title}
+                      aria-current={active || undefined}
+                      disabled={busy}
+                      onClick={() => void choose(selected, unit.id)}
+                    >
+                      <span>
+                        <strong>{unit.title}</strong>
+                        <small>
+                          {unit.id === recent[selected.id] &&
+                            (active ? "当前单元 · " : "上次学习 · ")}
+                          {progress(
+                            selected.entries.filter(
+                              (entry) => entry.unitId === unit.id,
+                            ),
+                          )}
+                        </small>
+                      </span>
+                      {active ? (
+                        <Check size={18} />
+                      ) : (
+                        <ChevronRight size={18} />
+                      )}
+                    </button>
+                  );
+                })}
             </div>
           </>
         ) : (
@@ -257,44 +292,65 @@ export function BookPicker() {
             <div className="library-picker-list" key="catalog">
               {matches.map(({ id, book, lexicon, title }) => {
                 const active = !!lexicon && lexicon.id === currentLexicon?.id;
+                const previous =
+                  lexicon && !active && lexicon.units.length > 1
+                    ? lexicon.units.find(
+                        (unit) => unit.id === recent[lexicon.id],
+                      )
+                    : undefined;
                 const pending = !!book && loadingBooks[book.id];
                 const unavailable = !lexicon && book?.readiness !== "verified";
                 const label = lexicon
-                  ? `${categoryLabel(book)} · ${lexicon.entries.length} 个词${active ? " · 当前词库" : ""}`
+                  ? `${categoryLabel(book)} · ${progress(lexicon.entries)}${active ? " · 当前词库" : ""}`
                   : pending
                     ? "正在加载…"
                     : unavailable
                       ? "暂未开放"
                       : "点按重新加载";
                 return (
-                  <button
-                    type="button"
-                    className="library-picker-row"
-                    key={id}
-                    aria-label={title}
-                    disabled={busy || pending || unavailable}
-                    aria-current={active || undefined}
-                    onClick={() => {
-                      if (!lexicon) {
-                        if (book) void retryBook(book);
-                      } else if (lexicon.units.length === 1) {
-                        void choose(lexicon, lexicon.units[0].id);
-                      } else {
-                        setError("");
-                        setSelectedId(lexicon.id);
-                      }
-                    }}
-                  >
-                    <BookOpen size={19} />
-                    <span>
-                      <strong>{title}</strong>
-                      <small>{label}</small>
-                      {book && bookIssues[book.id] && (
-                        <small>{bookIssues[book.id]}</small>
+                  <div className="library-book" key={id}>
+                    <button
+                      type="button"
+                      className="library-picker-row"
+                      aria-label={title}
+                      disabled={busy || pending || unavailable}
+                      aria-current={active || undefined}
+                      onClick={() => {
+                        if (!lexicon) {
+                          if (book) void retryBook(book);
+                        } else if (lexicon.units.length === 1) {
+                          void choose(lexicon, lexicon.units[0].id);
+                        } else {
+                          setError("");
+                          setSelectedId(lexicon.id);
+                        }
+                      }}
+                    >
+                      <BookOpen size={19} />
+                      <span>
+                        <strong>{title}</strong>
+                        <small>{label}</small>
+                        {book && bookIssues[book.id] && (
+                          <small>{bookIssues[book.id]}</small>
+                        )}
+                      </span>
+                      {active ? (
+                        <Check size={18} />
+                      ) : (
+                        <ChevronRight size={18} />
                       )}
-                    </span>
-                    {active ? <Check size={18} /> : <ChevronRight size={18} />}
-                  </button>
+                    </button>
+                    {lexicon && previous && (
+                      <button
+                        type="button"
+                        className="library-resume"
+                        disabled={busy}
+                        onClick={() => void choose(lexicon, previous.id)}
+                      >
+                        继续上次 · {previous.title} <ChevronRight size={15} />
+                      </button>
+                    )}
+                  </div>
                 );
               })}
               {!matches.length && (

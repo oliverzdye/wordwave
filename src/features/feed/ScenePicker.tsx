@@ -1,6 +1,12 @@
-import { Check } from "lucide-react";
-import { useState } from "react";
-import { AmbientArt, ambientScenes, type FeedAppearance } from "./AmbientArt";
+import { Check, Moon, Sun } from "lucide-react";
+import { useLayoutEffect, useState } from "react";
+import {
+  AmbientArt,
+  ambientScenes,
+  applyTheme,
+  readFeedAppearance,
+  type FeedAppearance,
+} from "./AmbientArt";
 import { IllustrationArt, previewIllustration } from "./IllustrationArt";
 
 const modes = [
@@ -19,6 +25,13 @@ export function ScenePicker({
 }) {
   const [selected, setSelected] = useState(current);
 
+  const theme = selected.theme ?? "night";
+  useLayoutEffect(() => {
+    applyTheme(theme);
+    // Back, cancel and save all restore the last committed choice.
+    return () => applyTheme(readFeedAppearance().theme);
+  }, [theme]);
+
   return (
     <section className="scene-picker" aria-labelledby="scene-picker-title">
       <div className="scene-picker-scroll">
@@ -27,6 +40,27 @@ export function ScenePicker({
             刷词外观
           </h1>
         </header>
+        <h2 className="appearance-heading">显示模式</h2>
+        <div className="theme-switch" role="group" aria-label="显示模式">
+          <button
+            type="button"
+            aria-pressed={theme === "day"}
+            onClick={() => setSelected({ ...selected, theme: "day" })}
+          >
+            <Sun size={18} aria-hidden="true" />
+            日间
+          </button>
+          <button
+            type="button"
+            aria-pressed={theme === "night"}
+            onClick={() => setSelected({ ...selected, theme: "night" })}
+          >
+            <Moon size={17} aria-hidden="true" />
+            夜间
+          </button>
+        </div>
+        <p className="theme-note">应用后，刷词、探索、练习和我的都会切换。</p>
+        <h2 className="appearance-heading">刷词背景</h2>
         <div className="appearance-options" role="group" aria-label="刷词外观">
           {modes.map(({ id, title, detail }) => (
             <button

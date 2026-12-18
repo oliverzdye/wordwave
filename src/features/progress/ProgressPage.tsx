@@ -62,7 +62,7 @@ export function ProgressPage() {
         <a href={`#${routes.profileBackground}`}>
           <Image size={18} aria-hidden="true" />
           <span>刷词外观</span>
-          <small>{appearanceLabel}</small>
+          <small>{appearance.theme === "day" ? "日间" : "夜间"} · {appearanceLabel}</small>
           <ChevronRight size={16} aria-hidden="true" />
         </a>
         <a href={`#${routes.profileData}`}>

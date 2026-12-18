@@ -51,3 +51,23 @@ describe("browser English speech", () => {
     expect(speakEnglish("apple")).toBe(false);
   });
 });
+
+it("prefers an installed English female voice and uses her own locale", () => {
+  const samantha = { name: "Samantha", lang: "en_US", localService: true };
+  const speak = vi.fn();
+  vi.stubGlobal("SpeechSynthesisUtterance", class {});
+  vi.stubGlobal("speechSynthesis", {
+    cancel() {},
+    speak,
+    getVoices: () => [
+      { name: "Siri (Male)", lang: "en-US", localService: true },
+      { name: "Ava", lang: "fr-FR", localService: true },
+      { name: "Google UK English Female", lang: "en-GB", localService: false },
+      samantha,
+    ],
+  });
+  expect(speakEnglish("hello")).toBe(true);
+  expect(speak.mock.calls[0][0]).toMatchObject({
+    voice: samantha, lang: "en-US", rate: 0.9, pitch: 1.08,
+  });
+});

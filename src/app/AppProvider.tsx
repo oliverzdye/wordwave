@@ -1,3 +1,4 @@
+import { rememberUnit } from "../storage/book-progress";
 import {
   createContext,
   useContext,
@@ -437,6 +438,10 @@ export function AppProvider({
       ...(grade ? { selectedGrade: grade } : {}),
       selectionUpdatedAt: new Date().toISOString(),
     });
+    const userId = authUser?.id ?? null;
+    if (currentLexicon && currentUnitId && currentLexicon.id !== lexicon.id)
+      rememberUnit(userId, currentLexicon.id, currentUnitId);
+    if (nextUnit) rememberUnit(userId, lexicon.id, nextUnit);
   }
   async function toggleFavorite(entryId: string) {
     if (!repo) return;

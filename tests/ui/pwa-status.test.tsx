@@ -142,3 +142,49 @@ it("保存长时间未完成时后台延后，重试不堆积写入且没有阻�
     vi.useRealTimers();
   }
 });
+
+it("刷词页等手势结束和进度保存后更新，不必先离开刷词页", async () => {
+  vi.useFakeTimers();
+  try {
+    const { repo } = setup("mode/feed");
+    const { unmount } = render(<PwaStatus />);
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(1200);
+      dispatchEvent(new Event("touchend"));
+      await vi.advanceTimersByTimeAsync(400);
+    });
+    expect(repo.read).not.toHaveBeenCalled();
+    await act(async () => vi.advanceTimersByTimeAsync(1500).then(() => {}));
+    expect(repo.saveDraft).toHaveBeenCalledOnce();
+    expect(reloadMock).toHaveBeenCalledOnce();
+    unmount();
+  } finally {
+    vi.useRealTimers();
+  }
+});
+
+it("词卡详情打开或正在选词库时不打断用户", async () => {
+  vi.useFakeTimers();
+  try {
+    const { value, repo } = setup("mode/feed");
+    const { rerender, unmount } = render(
+      <>
+        <PwaStatus />
+        <dialog open />
+      </>,
+    );
+    await act(async () => vi.advanceTimersByTimeAsync(3000).then(() => {}));
+    useWordsMock.mockReturnValue({ ...value, libraryOpen: true });
+    rerender(
+      <>
+        <PwaStatus />
+      </>,
+    );
+    await act(async () => vi.advanceTimersByTimeAsync(3000).then(() => {}));
+    expect(repo.read).not.toHaveBeenCalled();
+    expect(reloadMock).not.toHaveBeenCalled();
+    unmount();
+  } finally {
+    vi.useRealTimers();
+  }
+});

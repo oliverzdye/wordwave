@@ -92,7 +92,7 @@ export function tabForRoute(route: string): NavTab | null {
   return null;
 }
 
-/** 全屏模式使用独立的学习界面，并延后 PWA 更新提示。 */
+/** 全屏模式使用独立的学习界面，刷词页空闲时可应用更新。 */
 export function isFullscreen(route: string) {
   return (
     route === routes.feed ||

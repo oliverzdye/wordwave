@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Entry } from "../../content/types";
 import atlasImages from "./atlas-images.json";
 import localAtlasImages from "./local-atlas-images.json";
@@ -58,27 +58,43 @@ export function IllustrationArt({
   image,
   fallback,
 }: ReturnType<typeof feedIllustration>) {
+  // Keep the previous visual layer visible while the next card's artwork loads.
+  // Rapid swipes otherwise replace the image immediately and expose a black gap.
+  const [failed, setFailed] = useState<string>();
   const [loaded, setLoaded] = useState(false);
-
+  const src = image && image !== failed ? image : fallback;
+  useEffect(() => setLoaded(src === fallback), [src, fallback]);
   return (
     <div
       className="feed-illustration-art"
-      data-atlas={
-        loaded && image?.startsWith("/feed/atlas/") ? "true" : undefined
-      }
+      data-atlas={src.startsWith("/feed/atlas/") || undefined}
       aria-hidden="true"
     >
-      {!loaded && <img src={fallback} alt="" />}
-      {image && (
+      {image && image !== failed && (
         <img
-          className="feed-illustration-word"
-          src={image}
+          className="feed-illustration-fallback"
+          src={fallback}
           alt=""
-          data-loaded={loaded}
-          onLoad={() => setLoaded(true)}
-          onError={() => setLoaded(false)}
         />
       )}
+      <img
+        key={src}
+        className="feed-illustration-word"
+        src={src}
+        alt=""
+        style={{ opacity: loaded ? 1 : 0 }}
+        onLoad={() => setLoaded(true)}
+        onError={() => setFailed(image)}
+      />
     </div>
   );
+}
+
+export function usePreloadArt(src?: string) {
+  useEffect(() => {
+    if (!src) return;
+    const image = new Image();
+    image.src = src;
+    void image.decode?.().catch(() => {});
+  }, [src]);
 }
