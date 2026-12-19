@@ -4,14 +4,14 @@ const cacheName = "wordtide-verified-lexicons-v1";
 export async function readCachedLexicon(
   book: Book,
 ): Promise<Response | undefined> {
-  if (!("caches" in globalThis) || !book.lexiconUrl) return;
+  if (import.meta.env.MODE === "ios" || !("caches" in globalThis) || !book.lexiconUrl) return;
   return (await caches.open(cacheName)).match(book.lexiconUrl);
 }
 export async function storeVerifiedLexicon(
   book: Book,
   data: Lexicon,
 ): Promise<void> {
-  if (!("caches" in globalThis) || !book.lexiconUrl) return;
+  if (import.meta.env.MODE === "ios" || !("caches" in globalThis) || !book.lexiconUrl) return;
   await (
     await caches.open(cacheName)
   ).put(

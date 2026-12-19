@@ -1,8 +1,8 @@
 import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
-import { handlePolly } from "./server/polly";
-import { handleFeedArt } from "./server/feed-art";
+import { handlePolly } from "./server/polly.ts";
+import { handleFeedArt } from "./server/feed-art.ts";
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "POLLY_");
@@ -40,12 +40,41 @@ export default defineConfig(({ mode }) => {
   return {
     // 发布平台通过反向代理访问 preview 服务，必须允许代理域名，
     // 否则 Vite 会以 “Blocked request. This host is not allowed” 返回 403。
-    server: { allowedHosts: true },
+    server: {
+      // Keep local backups and native outputs out of the development server.
+      watch: {
+        ignored: [
+          "**/.cache/**", "**/dist-ios/**", "**/android/build/**",
+          "**/ios/App/output/**", "**/ios/App/App/public/**",
+          "**/playwright-report/**", "**/test-results/**",
+        ],
+      },
+      fs: {
+        deny: [
+          ".env", ".env.*", "*.{crt,pem,key}", "**/.git/**",
+          "**/.cache/**", "**/android/build/**", "**/ios/App/output/**",
+        ],
+      },
+    },
     preview: { allowedHosts: true },
+    build: {
+      ...(mode === "ios" ? { outDir: "dist-ios", target: "safari17" } : {}),
+      // Keep stable libraries cacheable across changes to lessons and screens.
+      rolldownOptions: {
+        output: {
+          codeSplitting: {
+            groups: [
+              { name: "react", test: /node_modules\/(react|react-dom|scheduler)\// },
+              { name: "sync", test: /node_modules\/@supabase\// },
+            ],
+          },
+        },
+      },
+    },
     plugins: [
       react(),
       pollyApi,
-      VitePWA({
+      mode !== "android" && mode !== "ios" && VitePWA({
         registerType: "autoUpdate",
         injectRegister: false,
         includeAssets: [
@@ -69,22 +98,16 @@ export default defineConfig(({ mode }) => {
           theme_color: "#101010",
           icons: [
             {
-              src: "/icons/icon-192.png",
+              src: "/icons/home-192.png",
               sizes: "192x192",
               type: "image/png",
               purpose: "any",
             },
             {
-              src: "/icons/icon-512.png",
+              src: "/icons/home-512.png",
               sizes: "512x512",
               type: "image/png",
-              purpose: "any",
-            },
-            {
-              src: "/icons/maskable-512.png",
-              sizes: "512x512",
-              type: "image/png",
-              purpose: "maskable",
+              purpose: "any maskable",
             },
           ],
         },

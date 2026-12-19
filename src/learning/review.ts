@@ -1,5 +1,10 @@
 import type { Attempt, ReviewState } from "./types";
 export const reviewIntervals = [1, 3, 7, 14, 30] as const;
+// Parent imports describe prior study, without the time of each spelling.
+// They inform review scheduling but cannot count as a new practice session.
+export function isPracticeAnswer(attempt: Attempt) {
+  return !attempt.id.startsWith("parent-import:");
+}
 export function localDate(date = new Date()) {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
 }

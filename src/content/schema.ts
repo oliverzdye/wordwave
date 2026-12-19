@@ -45,8 +45,12 @@ export const entrySchema = z
     phonetic: text.optional(),
     partOfSpeech: text.optional(),
     context: text.optional(),
+    contextTranslation: text.optional(),
     acceptedAnswers: z.array(text).max(20),
     casePolicy: z.enum(["insensitive", "exact"]),
+    /** 远端词库附带的图片/音频，旧词表没有这两个字段。 */
+    imageUrl: z.url().optional(),
+    audioUrl: z.url().optional(),
     kind: z.enum(["word", "phrase", "properNoun", "play"]),
     source: z.object({ url: text, page: text.nullable() }).strict(),
     audit: z.enum(["draft", "verified"]),

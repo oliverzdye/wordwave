@@ -115,7 +115,7 @@ export function SpellingKeyboard({
           if (/^[A-Z]$/.test(character)) setUppercase(false);
           // On iPhone Safari the tapped key can keep focus after the tap.
           // That focus was painted like a selected answer on the next frame.
-          event.currentTarget.blur();
+          if (event.detail > 0) event.currentTarget.blur();
         }}
       >
         {label}

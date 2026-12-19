@@ -24,6 +24,8 @@ import { canRevealAnswer } from "../../learning/encouragement";
 import { preloadWord } from "../../learning/recordings";
 import { partOfSpeechFor } from "../../content/part-of-speech";
 import { usePartOfSpeechIndex } from "../../app/usePartOfSpeech";
+import { resetPracticeScroll } from "./resetPracticeScroll";
+import "./practice.css";
 
 type PracticeProps = {
   session: Session;
@@ -66,7 +68,9 @@ function PracticeCard({
         : ""),
   );
   const [retryMessage, setRetryMessage] = useState("");
-  const [retryCorrect, setRetryCorrect] = useState(false);
+  const [retryCorrect, setRetryCorrect] = useState(
+    () => session.reinforced?.includes(session.queue[session.index]) ?? false,
+  );
   const [revealed, setRevealed] = useState(() => readAnswerReveal(session));
   const [success, setSuccess] = useState(false);
   const edited = useRef(false);
@@ -118,8 +122,8 @@ function PracticeCard({
     // Keep the touch viewport steady when a question or feedback appears.
     if (window.matchMedia?.("(pointer: coarse)").matches) return;
     if (session.phase === "answering") input.current?.focus();
-    else if (attempt?.outcome === "independent") next.current?.focus();
-    else retryInput.current?.focus();
+    else if (retryInput.current) retryInput.current.focus();
+    else next.current?.focus();
   }, [session.phase, attempt?.outcome, busy]);
   // Auto-check only a fresh edit of the complete target. Restoring a draft,
   // looking at the answer, or typing the start of a longer word never submits.
@@ -137,8 +141,8 @@ function PracticeCard({
   }, [answer, retry, entry, busy, session.phase, revealed, success, composing]);
 
   useEffect(() => {
-    preloadWord(entry?.english);
-  }, [entry?.english]);
+    if (!entry?.audioUrl) preloadWord(entry?.english);
+  }, [entry?.english, entry?.audioUrl]);
 
   const goNext = useEffectEvent(() => advance());
   useEffect(() => {
@@ -148,7 +152,11 @@ function PracticeCard({
       playSuccessSound();
       const started = Date.now();
       const speechTimer = setTimeout(async () => {
-        await playWord(entry.english, true);
+        try {
+          await playWord(entry.english, entry.audioUrl, true);
+        } catch {
+          // Audio is optional. A failed player must not block a saved answer.
+        }
         if (!cancelled)
           nextTimer = setTimeout(goNext, Math.max(300, 1550 - (Date.now() - started)));
       }, 220);
@@ -160,14 +168,14 @@ function PracticeCard({
       };
     }
     return () => stopWordAudio();
-  }, [success, entry?.english, session.phase]);
+  }, [success, entry?.english, entry?.audioUrl, session.phase]);
 
   if (!entry)
     return (
       <div className="empty-state">
         <h2>当前词条暂时无法加载</h2>
-        <p>请回到词库，联网重新打开这本词表。</p>
-        <button onClick={onExit}>返回词库</button>
+        <p>回到练习页，联网重新选择词库或单元。</p>
+        <button className="primary" onClick={onExit}>返回练习</button>
       </div>
     );
 
@@ -250,7 +258,6 @@ function PracticeCard({
         await onReinforce?.(entry.id);
         setRetryCorrect(true);
         setSuccess(true);
-        setRetryMessage("漂亮！把这个词救回来了！");
       });
       next.current?.focus();
     } else
@@ -279,9 +286,11 @@ function PracticeCard({
   }
 
   const combo = computeCombo(session);
+  const answered = session.answers.length;
   return (
     <div
       className="practice-shell"
+      ref={resetPracticeScroll}
       onPointerDownCapture={enableAudio}
       onTouchEndCapture={enableAudio}
       onKeyDownCapture={enableAudio}
@@ -305,10 +314,11 @@ function PracticeCard({
         aria-label="本轮进度"
         aria-valuemin={0}
         aria-valuemax={session.queue.length}
-        aria-valuenow={session.index}
+        aria-valuenow={answered}
+        aria-valuetext={`已作答 ${answered} 题，共 ${session.queue.length} 题`}
       >
         <span
-          style={{ width: (session.index / session.queue.length) * 100 + "%" }}
+          style={{ width: (answered / session.queue.length) * 100 + "%" }}
         />
       </div>
       <section className="practice-card">
@@ -353,7 +363,9 @@ function PracticeCard({
                 else void submit();
               }}
               describedBy={
-                session.phase === "answering" ? "answer-help" : undefined
+                session.phase === "answering"
+                  ? message ? "answer-help practice-error" : "answer-help"
+                  : undefined
               }
             />
             {session.phase === "answering" && (
@@ -378,7 +390,7 @@ function PracticeCard({
           </form>
         )}
         {message && (
-          <p role="alert" className="form-error">
+          <p id="practice-error" role="alert" className="form-error">
             {message}
           </p>
         )}
@@ -391,7 +403,7 @@ function PracticeCard({
               combo={combo.current}
               partOfSpeech={partOfSpeech}
               retryCorrect={retryCorrect}
-              onSpeak={() => void playWord(entry.english)}
+              onSpeak={() => void playWord(entry.english, entry.audioUrl)}
             />
             {attempt.outcome !== "independent" && !revealed && !retryCorrect && (
               <form
@@ -408,6 +420,7 @@ function PracticeCard({
                   inputRef={retryInput}
                   value={retry}
                   readOnly={busy}
+                  describedBy={message ? "retry-help practice-error" : "retry-help"}
                   onChange={(value) => {
                     edited.current = true;
                     setRetry(value);
@@ -423,7 +436,7 @@ function PracticeCard({
                 >
                   再检查
                 </button>
-                <span role="status">{retryMessage}</span>
+                <span id="retry-help" role="status">{retryMessage}</span>
               </form>
             )}
           </>
@@ -437,7 +450,7 @@ function PracticeCard({
                 onClick={() =>
                   void save(async () => {
                     await onSave(reduceSession(session, { type: "hint" }));
-                    void playWord(entry.english);
+                    void playWord(entry.english, entry.audioUrl);
                   })
                 }
               >
@@ -447,11 +460,11 @@ function PracticeCard({
             )}
             {session.phase === "answering" &&
               session.assisted &&
-              canPlayWord(entry.english) && (
+              canPlayWord(entry.english, entry.audioUrl) && (
                 <button
                   type="button"
                   aria-label="朗读单词"
-                  onClick={() => void playWord(entry.english)}
+                  onClick={() => void playWord(entry.english, entry.audioUrl)}
                 >
                   <Volume2 size={16} />
                   朗读单词

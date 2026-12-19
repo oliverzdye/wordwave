@@ -9,3 +9,7 @@ playwright-report/
 .env.local
 .env.*.local
 .vercel
+
+.cache/
+dist-ios/
+/android/build/

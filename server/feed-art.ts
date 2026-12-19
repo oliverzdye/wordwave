@@ -3,8 +3,8 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import atlasImages from "../src/features/feed/atlas-images.json";
-import generatedImages from "../src/features/feed/generated-images.json";
+import atlasImages from "../src/features/feed/atlas-images.json" with { type: "json" };
+import generatedImages from "../src/features/feed/generated-images.json" with { type: "json" };
 import { atlasStyle } from "./atlas-style.mjs";
 
 type Word = { id: string; english: string; chinese: string };
@@ -82,7 +82,10 @@ async function generate(word: Word, env: Env): Promise<Buffer> {
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(timeout),
     });
-    if (!response.ok) throw new Error("Gateway error");
+    if (!response.ok) {
+      void response.body?.cancel().catch(() => {});
+      throw new Error("Upstream response rejected");
+    }
     return response.json();
   };
 
@@ -161,7 +164,7 @@ export async function handleFeedArt(
   if (req.method !== "POST") return respond(res, 405);
   if (
     req.headers["sec-fetch-site"] === "cross-site" ||
-    !req.headers["content-type"]?.startsWith("application/json")
+    req.headers["content-type"]?.split(";")[0].trim().toLowerCase() !== "application/json"
   )
     return respond(res, 403);
   if (
@@ -180,7 +183,12 @@ export async function handleFeedArt(
       if (size > 1024) return respond(res, 400);
       data.push(bytes);
     }
-    const body: unknown = JSON.parse(Buffer.concat(data).toString("utf8"));
+    let body: unknown;
+    try {
+      body = JSON.parse(Buffer.concat(data).toString("utf8"));
+    } catch {
+      return respond(res, 400);
+    }
     if (
       typeof body !== "object" ||
       body === null ||
@@ -237,7 +245,8 @@ export async function handleFeedArt(
           "Cache-Control": "private, max-age=86400",
         })
         .end(image);
-  } catch {
+  } catch (error) {
+    console.error("feed-art failed", error instanceof Error ? error.name : "Error");
     if (!res.destroyed) respond(res, 502);
   }
 }

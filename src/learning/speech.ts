@@ -1,3 +1,26 @@
+export const deviceSpeech = (globalThis as typeof globalThis & {
+  WordWaveSpeech?: { speak(text: string, accent: string): boolean; stop(): void };
+}).WordWaveSpeech;
+
+export type Accent = "US" | "UK";
+const accentKey = "wordtide:accent";
+
+export function getAccent(): Accent {
+  try {
+    return localStorage.getItem(accentKey) === "UK" ? "UK" : "US";
+  } catch {
+    return "US";
+  }
+}
+
+export function setAccent(value: Accent): void {
+  try {
+    localStorage.setItem(accentKey, value);
+  } catch {
+    /* 隐私模式下仅保留本次会话的默认值。 */
+  }
+}
+
 function speechApi() {
   const synthesis = globalThis.speechSynthesis;
   const Utterance = globalThis.SpeechSynthesisUtterance;
@@ -12,7 +35,7 @@ function speechApi() {
 }
 
 export function canSpeakEnglish() {
-  return speechApi() !== undefined;
+  return !!deviceSpeech || speechApi() !== undefined;
 }
 
 // Voice names vary across iOS, Android and desktop. Prefer installed voices
@@ -24,7 +47,7 @@ export function englishUtterance(text: string, fallbackLang: string) {
   const voices = speechSynthesis.getVoices?.() ?? [];
   const matches = voices.filter(
     (voice) =>
-      /^en[-_]/i.test(voice.lang) &&
+      voice.lang.replace("_", "-").toLowerCase() === fallbackLang.toLowerCase() &&
       femaleEnglish.test(voice.name + " " + voice.voiceURI),
   );
   const voice =
@@ -39,11 +62,12 @@ export function englishUtterance(text: string, fallbackLang: string) {
 }
 
 export function speakEnglish(text: string) {
+  if (deviceSpeech) return deviceSpeech.speak(text, getAccent());
   const api = speechApi();
   if (!api) return false;
   try {
     api.synthesis.cancel();
-    api.synthesis.speak(englishUtterance(text, "en-US"));
+    api.synthesis.speak(englishUtterance(text, getAccent() === "UK" ? "en-GB" : "en-US"));
     return true;
   } catch {
     return false;

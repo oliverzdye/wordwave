@@ -6,3 +6,12 @@ docs
 .superpowers
 *.log
 .DS_Store
+codex-desktop-retry-main
+.env*
+.codebuddy
+.trae
+.cache
+dist-ios
+android/build
+ios/App/output
+.tmp-ff

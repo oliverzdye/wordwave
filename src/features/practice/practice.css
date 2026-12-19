@@ -1,0 +1,140 @@
+/* The same phone layout is used on a narrow screen and in desktop preview. */
+.wordtide-study-page .practice-shell .practice-top {
+  gap: 8px;
+  flex-wrap: nowrap;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.practice-shell .practice-top > :is(.back-link, strong, .combo-badge) {
+  flex: none;
+  white-space: nowrap;
+}
+.practice-shell .practice-top .back-link,
+.practice-shell .practice-card .hint-actions button,
+.practice-shell .practice-card .feedback-title {
+  font-size: 13px;
+}
+.practice-shell .practice-top > span:not(.combo-badge) {
+  flex: 1;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.practice-shell
+  .practice-card
+  :is(.eyebrow, .input-label, .input-help, .feedback small),
+.wordtide-study-page .result-card .result-stats span {
+  font-size: 12px;
+}
+.practice-shell .practice-card .answer-word {
+  font-size: 24px;
+  line-height: 1.3;
+}
+.practice-shell .practice-card :is(.typed-answer, .context, .word-meta) {
+  overflow-wrap: anywhere;
+}
+.practice-shell .spelling-mode {
+  justify-content: flex-end;
+  gap: 8px;
+}
+.practice-shell .spelling-mode button {
+  border-radius: var(--control-radius, 10px);
+}
+.practice-shell .spelling-mode button:active:not(:disabled) {
+  background: var(--control-selected);
+}
+.wordtide-study-page .result-card .result-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 14px;
+}
+.wordtide-study-page .result-card .result-stats strong {
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+}
+.wordtide-study-page .result-card .result-stats span {
+  margin-top: 3px;
+}
+.wordtide-study-page .result-card .result-actions {
+  flex-direction: column;
+}
+.result-card .result-actions button {
+  width: 100%;
+}
+
+/* Reserve a row so celebrations never cover the next question or its controls. */
+.feed-frame:has(.practice-shell, .result-card) > .celebration-toast,
+.feed-frame .result-card > .celebration-toast {
+  position: relative;
+  inset: auto;
+  width: auto;
+  transform: none;
+  margin: 6px 12px max(10px, env(safe-area-inset-bottom));
+}
+.feed-frame .result-card > .celebration-toast {
+  margin: 12px 0 0;
+}
+.feed-frame .celebration-toast .celebration-card {
+  gap: 9px;
+  padding: 8px 10px;
+  box-shadow: none;
+}
+.feed-frame .celebration-toast .celebration-close {
+  min-width: 40px;
+  height: 40px;
+  color: var(--ink);
+  background: var(--mint);
+}
+.feed-frame .celebration-toast .celebration-body h2 {
+  font-size: 14px;
+}
+
+.practice-today .practice-goal-controls {
+  justify-content: center;
+}
+.practice-today .practice-goal-controls small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.practice-today .practice-goal-controls .grade-tabs {
+  flex-basis: 100%;
+  justify-content: center;
+}
+.practice-today .practice-goal-controls .grade-tabs button {
+  flex: 1 1 0;
+  padding-inline: 4px;
+  min-height: 44px;
+}
+.practice-history-days {
+  display: grid;
+  gap: 10px;
+  margin-top: 6px;
+}
+.practice-history-days h2 {
+  margin: 0;
+  font-size: 16px;
+}
+.practice-history-days table {
+  width: 100%;
+  border-spacing: 0;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.practice-history-days :is(th, td) {
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 500;
+  text-align: inherit;
+}
+.practice-history-days thead {
+  font-size: 12px;
+  color: var(--muted);
+}
+.practice-history-days th:first-child {
+  text-align: left;
+}
+.practice-history-days .text-button {
+  justify-self: end;
+}

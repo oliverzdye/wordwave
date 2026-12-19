@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { ConfettiBurst } from "./ConfettiBurst";
 
@@ -14,7 +14,7 @@ type CelebrationProps = {
 };
 
 /**
- * 达成每日目标时的非阻塞庆祝提示：顶部浮层 + 纯 CSS 彩带。
+ * 达成每日目标时的非阻塞庆祝提示和 CSS 彩带。
  * 自动收起，不遮挡输入区和主要按钮，用户可以立即继续练习。
  */
 export function Celebration({
@@ -23,6 +23,7 @@ export function Celebration({
   subtitle = "今天的练习量已达标，还可以继续练。",
   onClose,
 }: CelebrationProps) {
+  const titleId = useId();
   const [confettiVisible, setConfettiVisible] = useState(open);
   useEffect(() => {
     setConfettiVisible(open);
@@ -44,8 +45,13 @@ export function Celebration({
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onCloseRef.current();
     };
+    const dismiss = () => onCloseRef.current();
     addEventListener("keydown", onKey);
-    return () => removeEventListener("keydown", onKey);
+    addEventListener("hashchange", dismiss);
+    return () => {
+      removeEventListener("keydown", onKey);
+      removeEventListener("hashchange", dismiss);
+    };
   }, [open]);
   return (
     <>
@@ -53,7 +59,7 @@ export function Celebration({
         <div
           className="celebration-toast"
           role="status"
-          aria-labelledby="celebration-title"
+          aria-labelledby={titleId}
         >
           {confettiVisible && <ConfettiBurst variant="goal" />}
           <div className="celebration-card">
@@ -61,7 +67,7 @@ export function Celebration({
               ✓
             </span>
             <div className="celebration-body">
-              <h2 id="celebration-title">{title}</h2>
+              <h2 id={titleId}>{title}</h2>
               <p className="muted">{subtitle}</p>
             </div>
             <button

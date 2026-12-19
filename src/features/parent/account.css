@@ -1,0 +1,103 @@
+/* Keep account controls legible in both palettes, including autofill and focus. */
+.account-auth .account-auth-tabs {
+  background: var(--mint);
+}
+.account-auth .account-auth-tabs button,
+.account-subpage .subpage-back,
+.account-home .account-login-toggle {
+  min-height: var(--control-height);
+  font-size: 14px;
+}
+.account-subpage .subpage-back {
+  width: var(--control-height);
+}
+.account-auth .account-auth-tabs button.active {
+  background: var(--control-selected);
+  color: var(--ink);
+  font-weight: 650;
+}
+.account-auth .account-auth-field input {
+  min-width: 0;
+  background: var(--control-surface);
+  font-size: 16px;
+}
+.account-auth .account-auth-field input::placeholder {
+  color: var(--control-muted);
+}
+.account-auth .account-auth-field input[aria-invalid="true"] {
+  border-color: var(--control-error);
+}
+.account-auth .account-message,
+.account-availability p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.account-auth .account-message[role="alert"] {
+  color: var(--control-error);
+}
+.account-availability {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding-block: 14px;
+}
+.account-subpage .student-avatar {
+  background: var(--control-surface);
+}
+.account-subpage .student-detail,
+.account-subpage .account-enter {
+  overflow-wrap: anywhere;
+}
+.account-subpage .student-card:hover:not(:disabled),
+.account-home :is(.account-login-toggle, .account-row):hover:not(:disabled),
+.account-auth .account-auth-tabs button:not(.active):hover:not(:disabled) {
+  background: var(--control-hover);
+}
+.account-subpage .student-card.selected,
+.account-subpage .student-card.selected:hover:not(:disabled) {
+  background: var(--control-selected);
+  border-color: var(--control-selected-border);
+}
+.account-home .account-row:focus-visible {
+  outline-offset: -3px;
+}
+.account-home .account-row-danger {
+  justify-content: center;
+}
+@media (max-width: 355px) {
+  .account-home .account-identity {
+    gap: 8px;
+    padding-inline: 11px;
+  }
+  .account-home .account-identity .account-avatar {
+    width: 40px;
+    height: 40px;
+  }
+  .account-home .account-login-toggle {
+    padding-inline: 9px;
+  }
+}
+.account-retry {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.account-retry .secondary {
+  flex: none;
+}
+[data-theme="day"] .account-auth .account-auth-tabs button.active {
+  background: var(--paper);
+  color: var(--green);
+  box-shadow: 0 1px 3px #18332b16;
+}
+.feed-frame
+  .account-auth
+  .account-auth-field
+  input[aria-invalid="true"]:focus-visible {
+  outline-color: var(--control-error);
+  outline-offset: 1px;
+}

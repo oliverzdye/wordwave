@@ -14,7 +14,7 @@ export function PwaStatus() {
   const flushing = useRef<Promise<boolean> | undefined>(undefined);
   const reloading = useRef(false);
   useEffect(() => {
-    if (!import.meta.env.PROD) return;
+    if (!import.meta.env.PROD || import.meta.env.MODE === "ios") return;
     let live = true;
     let dispose: (() => void) | undefined;
     void cleanupLegacyAudioCaches();
@@ -34,7 +34,7 @@ export function PwaStatus() {
     };
   }, []);
   useEffect(() => {
-    if (!pending || libraryOpen || !canApplyUpdate(route, durable)) return;
+    if (!pending || libraryOpen || !canApplyUpdate(route, durable, true)) return;
     let cancelled = false;
     let retry: ReturnType<typeof setTimeout> | undefined;
     let timeout: ReturnType<typeof setTimeout> | undefined;
@@ -56,7 +56,7 @@ export function PwaStatus() {
         (focused.matches("input, textarea, select") ||
           focused.isContentEditable);
       return (
-        canApplyUpdate(current.route, current.durable) &&
+        canApplyUpdate(current.route, current.durable, feed) &&
         current.repo.durable !== false &&
         navigator.onLine &&
         document.visibilityState !== "hidden" &&

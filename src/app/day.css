@@ -111,28 +111,13 @@
   border-color: var(--line);
 }
 
-/* Fade into a pale reading area without recolouring the artwork. */
+/* Full-screen illustrations use the shared overlay in feed.css. */
 [data-theme="day"] .feed-illustration-art,
 [data-theme="day"]
   .feed-stage-illustrated
   .feed-illustration-art[data-atlas="true"],
 [data-theme="day"] .feed-ambient {
   background: #fcfbf6;
-}
-[data-theme="day"] .feed-illustration-art::after,
-[data-theme="day"]
-  .feed-stage-illustrated
-  .feed-illustration-art[data-atlas="true"]::after,
-[data-theme="day"] .feed-ambient::after {
-  background: linear-gradient(
-    180deg,
-    #fff3,
-    transparent 19%,
-    transparent 39%,
-    #fcfbf64d 54%,
-    #fcfbf6ef 69%,
-    #fcfbf6 90%
-  );
 }
 [data-theme="day"] .feed-stage .feed-ambient::after {
   background: linear-gradient(
@@ -166,6 +151,13 @@
     .feed-detail-section h3
   ) {
   color: var(--muted);
+}
+[data-theme="day"] .feed-frame:has(.feed-stage-illustrated .feed-illustration-art:not([data-atlas])) :is(.feed-words, .feed-swipe-guide) {
+  color: #f7f7f7;
+  text-shadow: 0 2px 12px #0009;
+}
+[data-theme="day"] .feed-stage-illustrated:has(.feed-illustration-art:not([data-atlas])) .feed-words :is(p, .feed-pos) {
+  color: inherit;
 }
 [data-theme="day"]
   .feed-frame

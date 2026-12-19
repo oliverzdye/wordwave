@@ -1,46 +1,55 @@
-import { useEffect, useState } from "react";
+import { useMemo, useSyncExternalStore } from "react";
 
 function knownWordsKey(userId: string | null) {
   return "wordtide:known-words:" + (userId ?? "guest");
 }
 
+// Browser storage events reach other tabs only. Notify the library panel in
+// this tab as well, and let React re-read the current student's own snapshot.
+const changed = "wordtide:known-words-changed";
+function subscribe(notify: () => void) {
+  window.addEventListener("storage", notify);
+  window.addEventListener(changed, notify);
+  return () => {
+    window.removeEventListener("storage", notify);
+    window.removeEventListener(changed, notify);
+  };
+}
+
 export function clearKnownWords(userId: string | null) {
   localStorage.removeItem(knownWordsKey(userId));
+  window.dispatchEvent(new Event(changed));
 }
 
-function readWords(key: string): Set<string> {
-  const data: unknown = JSON.parse(localStorage.getItem(key) ?? "[]");
+function readWords(value: string | null): Set<string> {
+  const data: unknown = JSON.parse(value ?? "[]");
   return new Set(Array.isArray(data) ? data.filter((id): id is string => typeof id === "string") : []);
-}
-
-function restoreWords(key: string) {
-  try {
-    return readWords(key);
-  } catch {
-    return new Set<string>();
-  }
 }
 
 export function useKnownWords(userId: string | null) {
   const key = knownWordsKey(userId);
-  const [ids, setIds] = useState(() => restoreWords(key));
-  useEffect(() => {
-    function sync(event: StorageEvent) {
-      if (event.storageArea === localStorage && (event.key === key || event.key === null)) {
-        setIds(restoreWords(key));
-      }
+  const value = useSyncExternalStore(subscribe, () => {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
     }
-    window.addEventListener("storage", sync);
-    return () => window.removeEventListener("storage", sync);
-  }, [key]);
+  });
+  const ids = useMemo(() => {
+    try {
+      return readWords(value);
+    } catch {
+      return new Set<string>();
+    }
+  }, [value]);
 
   function setKnown(id: string, known: boolean) {
     try {
-      const next = readWords(key);
+      const next = readWords(localStorage.getItem(key));
       if (known) next.add(id);
       else next.delete(id);
       localStorage.setItem(key, JSON.stringify([...next]));
-      setIds(next);
+      window.dispatchEvent(new Event(changed));
       return true;
     } catch {
       return false;

@@ -120,7 +120,7 @@ export function feedbackCopy(attempt: Attempt, combo: number): FeedbackCopy {
 
   if (attempt.correctness === "correct" || attempt.outcome === "assisted")
     return {
-      title: "用提示拼对了！",
+      title: attempt.targetMatched === false ? "这个表达也对！" : "用提示拼对了！",
       subtitle:
         attempt.targetMatched === false
           ? "意思相同，再看一下教材用的是哪种写法。"
@@ -145,8 +145,11 @@ export function feedbackCopy(attempt: Attempt, combo: number): FeedbackCopy {
   };
 }
 
-/** 答对后不再给“查看答案”，避免把已完成的动作变成多余分支。 */
+/** 同义表达也算对，但仍可收起答案，重拼教材的目标词。 */
 export function canRevealAnswer(attempt?: Attempt): boolean {
   if (!attempt) return true;
-  return attempt.correctness !== "correct" && attempt.outcome !== "independent";
+  return (
+    attempt.outcome !== "independent" &&
+    (attempt.correctness !== "correct" || attempt.targetMatched === false)
+  );
 }

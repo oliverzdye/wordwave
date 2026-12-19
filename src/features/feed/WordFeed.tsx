@@ -1,3 +1,5 @@
+import { feedEndpoint, feedSignal } from "./endpoint";
+import { requestTimeout } from "../../app/request-timeout";
 import { cursorStorageKey, readCursors } from "../../storage/book-progress";
 import { Bookmark, BookOpen, Check, NotebookText, Palette, Volume2, X } from "lucide-react";
 import {
@@ -21,6 +23,7 @@ import { AmbientArt, readFeedAppearance } from "./AmbientArt";
 import { feedIllustration, IllustrationArt, usePreloadArt } from "./IllustrationArt";
 import { useKnownWords } from "./useKnownWords";
 import phonetics from "./phonetics.json";
+import { isStudentLibrary } from "../parent/student-library";
 
 const atlas = atlasImages as Record<string, string>;
 const phoneticIndex = phonetics as Record<string, string>;
@@ -70,9 +73,9 @@ function WordDetails({
       try {
         const id = atlasId(entry);
         let matched: AtlasDetail | undefined;
-        if (id) {
+        if (id && !entry.context) {
           atlasRequest ??= fetch("/feed/atlas-details.json", {
-            signal: AbortSignal.timeout(6000),
+            signal: requestTimeout(6000),
           })
             .then((response) => {
               if (!response.ok) throw new Error("atlas");
@@ -91,27 +94,29 @@ function WordDetails({
           matched?.senses?.[0]?.includes(sense),
         );
         const local = entry.context
-          ? [{ en: entry.context }]
+          ? [{ en: entry.context, zh: entry.contextTranslation }]
           : related
             ? matched?.examples
             : undefined;
-        const cached = local?.length ? local : exampleCache.get(entry.id);
+        // A course may reuse the same entry id after changing its translation.
+        const cacheKey = JSON.stringify([entry.english, entry.chinese]);
+        const cached = local?.length ? local : exampleCache.get(cacheKey);
         if (cached) {
           setExamples(cached);
           return;
         }
 
-        const response = await fetch("/api/word-example", {
+        const response = await fetch(feedEndpoint("/api/word-example"), {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ word: entry.english, meaning: entry.chinese }),
-          signal,
+          signal: feedSignal(signal),
         });
         const result = await response.json();
-        if (!response.ok || !Array.isArray(result.examples))
+        if (!response.ok || !Array.isArray(result.examples) || !result.examples.length)
           throw new Error("example");
         if (!signal.aborted) {
-          exampleCache.set(entry.id, result.examples);
+          exampleCache.set(cacheKey, result.examples);
           setExamples(result.examples);
         }
       } catch {
@@ -141,8 +146,9 @@ function WordDetails({
         {entry.english}
       </h2>
       <button
+        aria-label="播放单词发音"
         className="secondary"
-        onClick={() => void playWord(entry.english)}
+        onClick={() => void playWord(entry.english, entry.audioUrl)}
       >
         <Volume2 size={17} />
         {wordPhonetic(entry) || detail?.ipa || "播放发音"}
@@ -216,23 +222,32 @@ export function WordFeed({
     libraryOpen,
     currentLexicon,
     currentUnitId,
+    snapshot,
+    studentLibraries,
     favorites,
     toggleFavorite,
-    authUser,
+    learningUserId,
     books,
     retryBook,
     openLibrary,
     go,
   } = useWords();
+  const selectedId = snapshot.preferences.selectedBookId;
+  const studentError = selectedId && isStudentLibrary(selectedId)
+    ? studentLibraries.courseStates[selectedId]?.error ?? studentLibraries.error
+    : undefined;
+  const studentPending = !!selectedId && isStudentLibrary(selectedId) && !studentError &&
+    (studentLibraries.status === "loading" || !!studentLibraries.courseStates[selectedId]?.loading);
   const posIndex = usePartOfSpeechIndex();
   const unitEntries =
     currentLexicon?.entries.filter(
       (item) => !currentUnitId || item.unitId === currentUnitId,
     ) ?? [];
-  const { ids: knownIds, setKnown } = useKnownWords(authUser?.id ?? null);
+  const { ids: knownIds, setKnown } = useKnownWords(learningUserId);
   const entries = unitEntries.filter((item) => !knownIds.has(item.id));
-  const storageKey = cursorStorageKey(authUser?.id ?? null);
+  const storageKey = cursorStorageKey(learningUserId);
   const [cursors, setCursors] = useState(() => readCursors(storageKey));
+  const persisted = useRef(cursors);
   const [appearance] = useState(readFeedAppearance);
   const [message, setMessage] = useState("");
   const savingFavorite = useRef(false);
@@ -287,6 +302,10 @@ export function WordFeed({
     const bounds = frame.current;
     const sheet = dialog.current;
     if (!detailOpen || !bounds || !sheet) return;
+    if (!entry) {
+      setDetailOpen(false);
+      return;
+    }
     const fit = () => {
       const { top, left, width, height } = bounds.getBoundingClientRect();
       sheet.style.setProperty("--frame-top", `${top}px`);
@@ -306,7 +325,7 @@ export function WordFeed({
       window.removeEventListener("scroll", fit, true);
       if (sheet.open) sheet.close();
     };
-  }, [detailOpen]);
+  }, [detailOpen, !!entry]);
 
   const [tapToHear, setTapToHear] = useState(false);
   const lastCard = useRef<string | undefined>(undefined);
@@ -315,14 +334,14 @@ export function WordFeed({
   useEffect(() => {
     if (!entry || libraryOpen || detailOpen) return;
     const warm = () => {
-      preloadWord(entry.english);
+      if (!entry.audioUrl) preloadWord(entry.english);
       preloadWord(nextWord);
       preloadWord(previousWord);
     };
     warm();
     navigator.serviceWorker?.addEventListener("controllerchange", warm);
     return () => navigator.serviceWorker?.removeEventListener("controllerchange", warm);
-  }, [entry?.english, nextWord, previousWord, libraryOpen, detailOpen]);
+  }, [entry?.english, entry?.audioUrl, nextWord, previousWord, libraryOpen, detailOpen]);
 
   useLayoutEffect(() => {
     return () => {
@@ -365,8 +384,15 @@ export function WordFeed({
   }, [unitCursorKey]);
 
   useEffect(() => {
+    if (persisted.current === cursors) return;
     try {
-      localStorage.setItem(storageKey, JSON.stringify(cursors));
+      // Another tab may have moved forward in a different unit.
+      const latest = readCursors(storageKey);
+      for (const [unit, id] of Object.entries(cursors)) {
+        if (id !== persisted.current[unit]) latest[unit] = id;
+      }
+      localStorage.setItem(storageKey, JSON.stringify(latest));
+      persisted.current = cursors;
     } catch {
       /* Browsing still works when local storage is unavailable. */
     }
@@ -463,7 +489,7 @@ export function WordFeed({
     if (!automatic) enableAudio();
     if (!automatic && !undo) setMessage("");
     setTapToHear(false);
-    const played = await playWord(entry.english);
+    const played = await playWord(entry.english, entry.audioUrl);
     if (request !== speechRequest.current) return;
     setTapToHear(!played);
     if (!automatic && !played) setMessage("暂时无法播放发音，请重试。");
@@ -483,6 +509,7 @@ export function WordFeed({
         aria-label="WordWave 单词"
         onKeyDown={(event) => {
           if (
+            libraryOpen ||
             dialog.current?.open ||
             event.altKey ||
             event.ctrlKey ||
@@ -555,6 +582,7 @@ export function WordFeed({
           }}
           onWheel={(event) => {
             if (
+              event.ctrlKey ||
               Math.abs(event.deltaY) < 18 ||
               Date.now() - lastWheel.current < 550
             )
@@ -668,7 +696,9 @@ export function WordFeed({
                   ? "这个单元的词都会了。"
                   : currentLexicon
                     ? "这个词表暂时没有词。"
-                    : "还没选词库，选一个就能开始刷词。"}
+                    : studentPending
+                      ? "正在加载学生端词库…"
+                      : studentError ?? "还没选词库，选一个就能开始刷词。"}
               </p>
               {unitEntries.length ? (
                 <button className="primary" onClick={openLibrary}>

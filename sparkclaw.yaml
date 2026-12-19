@@ -5,3 +5,9 @@ port: 8080
 build:
   language: node
   dockerfile: Dockerfile
+data: true
+dataPath: /data
+dependencies:
+  - type: data.uploads
+    path: /data/feed-art
+    backup: true

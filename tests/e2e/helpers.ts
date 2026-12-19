@@ -16,12 +16,61 @@ export async function createWords(
 ) {
   await page.goto("/#today");
   await expect(page.getByRole("heading", { name: "今天的练习" })).toBeVisible();
-  await page.getByRole("link", { name: "我的", exact: true }).click();
-  await page.getByRole("link", { name: "词表与备份" }).click();
-  await page.getByLabel("词表名称", { exact: true }).fill("浏览器验收词表");
-  await page.getByLabel("单词与中文").fill(words);
-  await page.getByRole("button", { name: "保存词表", exact: true }).click();
-  await expect(page.getByText("词表已保存，可以开始练习了。")).toBeVisible();
+  await page.evaluate(
+    async ({ title, text }) => {
+      const id = "custom:e2e-" + crypto.randomUUID();
+      const entries = text
+        .trim()
+        .split(/\n/)
+        .filter((line) => line.trim())
+        .map((line, index) => {
+          const [english, chinese] = line
+            .split(/\s*[=|\t]\s*/)
+            .map((part) => part.trim());
+          return {
+            id: id + ":" + crypto.randomUUID(),
+            bookId: null,
+            unitId: "unit-1",
+            order: index + 1,
+            english,
+            chinese,
+            acceptedAnswers: [],
+            casePolicy: /^[A-Z]/.test(english) ? "exact" : "insensitive",
+            kind: english.includes(" ") ? "phrase" : "word",
+            source: { url: "用户自建词表", page: null },
+            audit: "draft",
+          };
+        });
+      const lexicon = {
+        schemaVersion: 1,
+        id,
+        origin: "custom",
+        contentVersion: "1",
+        title,
+        book: null,
+        units: [{ id: "unit-1", title: "我的单词", order: 1 }],
+        entries,
+      };
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        const request = indexedDB.open("wordtide-v1");
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+      try {
+        await new Promise<void>((resolve, reject) => {
+          const tx = db.transaction("lexicons", "readwrite");
+          tx.objectStore("lexicons").put(lexicon, lexicon.id);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      } finally {
+        db.close();
+      }
+    },
+    { title: "浏览器验收词表", text: words },
+  );
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "今天的练习" })).toBeVisible();
   await openBooks(page);
   await page
     .getByRole("button", {

@@ -1,4 +1,9 @@
-import { canSpeakEnglish, englishUtterance } from "./speech";
+import {
+  deviceSpeech,
+  getAccent,
+  canSpeakEnglish,
+  englishUtterance,
+} from "./speech";
 import { playRecording, recordingUrl, stopRecording } from "./recordings";
 
 let generation = 0;
@@ -8,10 +13,15 @@ export function stopWordAudio() {
   stopRecording();
   cancelPending?.();
   cancelPending = undefined;
+  deviceSpeech?.stop();
   globalThis.speechSynthesis?.cancel();
 }
-export function canPlayWord(word: string) {
-  return !!recordingUrl(word) || canSpeakEnglish();
+export function canPlayWord(word: string, audioUrl?: string) {
+  return (
+    (!!audioUrl && typeof Audio === "function") ||
+    (getAccent() === "US" && !!recordingUrl(word)) ||
+    canSpeakEnglish()
+  );
 }
 function playDeviceVoice(
   word: string,
@@ -20,6 +30,8 @@ function playDeviceVoice(
 ): Promise<boolean> {
   if (!canSpeakEnglish() || request !== generation)
     return Promise.resolve(false);
+  if (deviceSpeech)
+    return Promise.resolve(deviceSpeech.speak(word, getAccent()));
   return new Promise((resolve) => {
     let settled = false;
     const finish = (started: boolean) => {
@@ -33,7 +45,10 @@ function playDeviceVoice(
     let timer = setTimeout(cancel, waitForEnd ? 2000 : 4000);
     cancelPending = cancel;
     try {
-      const utterance = englishUtterance(word, "en-GB");
+      const utterance = englishUtterance(
+        word,
+        getAccent() === "UK" ? "en-GB" : "en-US",
+      );
       utterance.onstart = () => {
         if (settled) return;
         if (!waitForEnd) return finish(true);
@@ -48,10 +63,21 @@ function playDeviceVoice(
     }
   });
 }
-export async function playWord(word: string, waitForEnd = false): Promise<boolean> {
+export async function playWord(
+  word: string,
+  option?: string | boolean,
+  waitForEnd = option === true,
+): Promise<boolean> {
+  const audioUrl = typeof option === "string" ? option : undefined;
   stopWordAudio();
   const request = generation;
-  const src = recordingUrl(word);
+  if (audioUrl && typeof Audio === "function") {
+    // Course clips share the player and its cancellation and completion rules.
+    const result = await playRecording(audioUrl, waitForEnd);
+    if (request !== generation) return false;
+    if (result !== "failed") return result === "played";
+  }
+  const src = getAccent() === "US" && recordingUrl(word);
   if (src) {
     const result = await playRecording(src, waitForEnd);
     if (request !== generation) return false;

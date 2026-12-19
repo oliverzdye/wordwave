@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -12,6 +13,7 @@ import {
 } from "lucide-react";
 import { useWords, act } from "../../app/AppProvider";
 import { useStudyDate } from "../../learning/useStudyDate";
+import { isPracticeAnswer } from "../../learning/review";
 import {
   dailySelection,
   extraPracticeGroups,
@@ -24,11 +26,36 @@ const goalPresets = [5, 10, 15, 20];
 function DailyGoal() {
   const { snapshot, preferences } = useWords();
   const goal = snapshot.preferences.dailyGoal;
+  const [draft, setDraft] = useState(String(goal));
+  const goalInput = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    // A previous keystroke may finish saving while a longer value is being typed.
+    if (document.activeElement !== goalInput.current) setDraft(String(goal));
+  }, [goal]);
 
   function setGoal(next: number) {
     if (next !== goal && next >= 1 && next <= 100) {
       act(preferences({ dailyGoal: next, selectionUpdatedAt: new Date().toISOString() }));
     }
+  }
+
+  function changeDraft(value: string) {
+    const digits = value.replace(/[^\d]/g, "").slice(0, 3);
+    setDraft(digits);
+    const next = Number(digits);
+    if (digits && next >= 1 && next <= 100) setGoal(next);
+  }
+
+  function commitDraft() {
+    const next = Number(draft);
+    if (!draft || !Number.isFinite(next)) {
+      setDraft(String(goal));
+      return;
+    }
+    const clamped = Math.min(100, Math.max(1, Math.round(next)));
+    setGoal(clamped);
+    setDraft(String(clamped));
   }
 
   return (
@@ -42,11 +69,27 @@ function DailyGoal() {
           <button type="button" aria-label="减少每日练习量" disabled={goal <= 1} onClick={() => setGoal(goal - 1)}>
             <Minus size={16} aria-hidden="true" />
           </button>
-          <output aria-live="polite">{goal}</output>
+          <input
+            ref={goalInput}
+            className="goal-input"
+            aria-label="自定义每日练习量"
+            aria-describedby="daily-goal-range"
+            type="text"
+            inputMode="numeric"
+            pattern="[0-9]*"
+            maxLength={3}
+            value={draft}
+            onChange={(event) => changeDraft(event.target.value)}
+            onBlur={commitDraft}
+            onKeyDown={(event) => {
+              if (event.key === "Enter") event.currentTarget.blur();
+            }}
+          />
           <button type="button" aria-label="增加每日练习量" disabled={goal >= 100} onClick={() => setGoal(goal + 1)}>
             <Plus size={16} aria-hidden="true" />
           </button>
         </div>
+        <small id="daily-goal-range">每天 1–100 个词</small>
         <div className="grade-tabs" role="group" aria-label="每日练习量">
           {goalPresets.map((preset) => (
             <button
@@ -158,10 +201,11 @@ export function TodayPage() {
           <button
             className="practice-today-scope"
             aria-label="更换练习词库或单元"
+            aria-describedby="current-practice-scope"
             onClick={openLibrary}
           >
             <BookOpen size={17} aria-hidden="true" />
-            <span>
+            <span id="current-practice-scope">
               <strong>{selected?.title ?? "查看当前词库"}</strong>
               {unit && <small>{unit.title}</small>}
             </span>
@@ -225,11 +269,22 @@ export function TodayPage() {
 
 export function PracticeHistoryPage() {
   const { snapshot } = useWords();
-  const attemptCount = snapshot.attempts.length;
-  const practicedCount = new Set(snapshot.attempts.map(({ entryId }) => entryId)).size;
+  const [visibleDays, setVisibleDays] = useState(7);
+  const attempts = snapshot.attempts.filter(isPracticeAnswer);
+  const attemptCount = attempts.length;
+  const practicedCount = new Set(attempts.map(({ entryId }) => entryId)).size;
   const reinforcedCount = snapshot.sessions.reduce(
     (count, session) => count + (session.reinforced?.length ?? 0), 0,
   );
+  // Group by the study date captured at answer time, even after travel.
+  const byDate = new Map<string, { attempts: number; independent: number }>();
+  for (const attempt of attempts) {
+    const day = byDate.get(attempt.localDate) ?? { attempts: 0, independent: 0 };
+    day.attempts++;
+    if (attempt.outcome === "independent") day.independent++;
+    byDate.set(attempt.localDate, day);
+  }
+  const days = [...byDate.keys()].sort().reverse();
 
   return (
     <div className="practice-history">
@@ -248,6 +303,37 @@ export function PracticeHistoryPage() {
         </dl>
       ) : (
         <p className="practice-history-empty">完成第一道拼写题后，记录就会出现在这里。</p>
+      )}
+      {days.length > 0 && (
+        <section className="practice-history-days" aria-labelledby="practice-days-title">
+          <h2 id="practice-days-title">每日记录</h2>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">日期</th>
+                <th scope="col">作答</th>
+                <th scope="col">自己拼对</th>
+              </tr>
+            </thead>
+            <tbody>
+              {days.slice(0, visibleDays).map((date) => {
+                const day = byDate.get(date)!;
+                return (
+                  <tr key={date}>
+                    <th scope="row"><time dateTime={date}>{date}</time></th>
+                    <td>{day.attempts} 次</td>
+                    <td>{day.independent} 次</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+          {visibleDays < days.length && (
+            <button className="text-button" onClick={() => setVisibleDays((count) => count + 7)}>
+              查看更早记录 <ChevronDown size={16} aria-hidden="true" />
+            </button>
+          )}
+        </section>
       )}
     </div>
   );

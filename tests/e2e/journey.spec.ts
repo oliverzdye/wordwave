@@ -62,7 +62,10 @@ test("刷词和练习共用词库面板，选词库或单元时地址保持不�
     const sheet = page.getByRole("dialog", { name: "选择词库" });
     await expect(sheet).toBeVisible();
     await expect(page).toHaveURL(new RegExp("#" + hash + "$"));
-    await sheet.getByRole("button", { name: "校内同步" }).click();
+    const school = sheet.getByRole("button", { name: "校内同步" });
+    await school.click();
+    await expect(school).toHaveAttribute("aria-pressed", "true");
+    await expect(school).toHaveCSS("color", "rgb(245, 245, 245)");
     await sheet.getByRole("searchbox").fill("三年级上");
     await sheet.getByRole("button", { name: "三年级上册", exact: true }).click();
     await expect(page.getByRole("dialog", { name: "选择单元" })).toBeVisible();
@@ -293,60 +296,6 @@ test("草稿刷新、答案收起重拼与继续练习可以连续使用", async
   await expect(page.getByText("累计练习词数", { exact: true })).toBeVisible();
   await expect(page.getByText("作答次数").locator("..")).toContainText("1 次");
 });
-test("词表修订和归档保留历史，原练习继续使用原题", async ({ page }) => {
-  await createWords(page);
-  await page.getByLabel("输入英文").fill("apple");
-  await page.getByRole("button", { name: "检查拼写" }).click();
-  await expect(page.locator(".feedback-perfect, .feedback-combo, .feedback-combo-max")).toBeVisible();
-  await page.getByRole("button", { name: "稍后继续" }).click();
-  await page.getByRole("link", { name: "我的", exact: true }).click();
-  await page.getByRole("link", { name: "词表与备份" }).click();
-  await page.getByRole("button", { name: "编辑 浏览器验收词表" }).click();
-  await page.getByLabel("第 2 个中文", { exact: true }).fill("好友");
-  const kind = page.locator('summary[aria-label="第 2 个词类"]');
-  await kind.focus();
-  await page.keyboard.press("Enter");
-  await expect(page.getByRole("button", { name: "短语", exact: true })).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(kind).toBeFocused();
-  await kind.click();
-  await page.getByRole("button", { name: "短语", exact: true }).click();
-  await expect(kind).toHaveText("短语");
-  await page.getByRole("group", { name: "第 2 个大小写要求" })
-    .getByRole("button", { name: "按原文大小写", exact: true }).click();
-  await page.getByRole("button", { name: "保存修改", exact: true }).click();
-  await expect(
-    page.getByText("词表已更新，已有学习记录已保留。"),
-  ).toBeVisible();
-  await page.getByRole("link", { name: "练习", exact: true }).click();
-  await page.getByRole("button", { name: "继续练习", exact: true }).click();
-  await page.getByRole("button", { name: "下一词", exact: true }).click();
-  await expect(
-    page.getByRole("heading", { name: "朋友", exact: true }),
-  ).toBeVisible();
-  await page.getByRole("button", { name: "稍后继续" }).click();
-  await page.getByRole("link", { name: "我的", exact: true }).click();
-  await page.getByRole("link", { name: "词表与备份" }).click();
-  await page.getByRole("button", { name: "归档 浏览器验收词表" }).click();
-  await expect(
-    page.getByRole("button", { name: "恢复 浏览器验收词表" }),
-  ).toBeVisible();
-  await page.getByRole("link", { name: "练习", exact: true }).click();
-  await expect(
-    page.getByRole("button", { name: "继续练习", exact: true }),
-  ).toHaveCount(0);
-  await page.getByRole("link", { name: "我的", exact: true }).click();
-  await page.getByRole("link", { name: "词表与备份" }).click();
-  await page.getByRole("button", { name: "恢复 浏览器验收词表" }).click();
-  await page.getByRole("button", { name: "删除 浏览器验收词表" }).click();
-  await page.getByRole("button", { name: "确认删除词表", exact: true }).click();
-  await expect(
-    page.getByText("词表已删除，历史学习记录已保留。"),
-  ).toBeVisible();
-  await page.getByRole("link", { name: "练习", exact: true }).click();
-  await page.getByRole("button", { name: "练习记录", exact: true }).click();
-  await expect(page.getByText("作答次数").locator("..")).toContainText("1 次");
-});
 test("年级和所选单元刷新后保留，歧义同义表达不判错", async ({ page }) => {
   await page.goto("/#progress");
   await openBooks(page, "六年级上册", "Unit 1");
@@ -522,6 +471,10 @@ test("首次进入 App 默认打开刷词并选中漫画", async ({ page }) => {
     return root.scrollHeight - root.clientHeight;
   })).toBe(0);
   const stage = page.getByLabel("刷词内容，按方向键切换");
+  await page.keyboard.press("Tab");
+  await stage.focus();
+  await expect(stage).toHaveCSS("outline-style", "none");
+  await expect(stage.locator(".feed-progress")).toHaveCSS("outline-style", "solid");
   const progress = page.getByLabel("单元浏览进度");
   const initial = await progress.getAttribute("value");
   if (await page.evaluate(() => matchMedia("(pointer: coarse)").matches)) {
@@ -611,8 +564,11 @@ test("刷词外观保留当前词，插画按单元轮换，背景固定", async
 });
 
 test("已选过的旧版刷词背景继续生效", async ({ page }) => {
-  await page.goto("/");
-  await page.evaluate(() => localStorage.setItem("wordtide:ambient-scene", "snow-cabin"));
+  // Seed the previous installation before React reads the preference. Going
+  // to the current hash again is a same-document navigation in Firefox.
+  await page.addInitScript(() =>
+    localStorage.setItem("wordtide:ambient-scene", "snow-cabin"),
+  );
   await page.goto("/#mode/feed");
   await expect(page.locator(".feed-ambient")).toHaveAttribute("data-scene", "snow-cabin");
 });

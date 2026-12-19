@@ -1,3 +1,4 @@
+import { UserMessageError } from "../app/messages";
 import type { IDBPDatabase } from "idb";
 import type { Attempt, Session, LearningPlan } from "../learning/types";
 import type { Lexicon } from "../content/types";
@@ -45,6 +46,7 @@ export interface Repository {
   ): Promise<{ durable: boolean }>;
   /** 覆盖收藏列表（收藏随快照一起备份与云同步）。 */
   saveFavorites(ids: string[]): Promise<{ durable: boolean }>;
+  setFavorite(id: string, selected: boolean): Promise<{ durable: boolean }>;
   importLexicon(lexicon: Lexicon): Promise<{ durable: boolean }>;
   mergeBackup(backup: Backup): Promise<{ durable: boolean }>;
   savePlan(
@@ -222,7 +224,8 @@ function applyBackupMerge(data: Snapshot, backup: Backup): Snapshot {
     !data.coachSessions.length &&
     !data.attempts.length &&
     !data.sessions.length &&
-    !data.customLexicons.length;
+    !data.customLexicons.length &&
+    equal(data.preferences, emptySnapshot().preferences);
   return {
     ...data,
     coachSessions: mergeCoachSessions(data.coachSessions, backup.data.coachSessions),
@@ -324,6 +327,7 @@ export async function openRepository(
           await tx.done.catch(() => {});
           if (
             error instanceof IntegrityError ||
+            error instanceof UserMessageError ||
             (error instanceof Error && error.name === "ZodError")
           )
             throw error;
@@ -451,6 +455,17 @@ export async function openRepository(
     },
     savePreferences(preferences) {
       return mutate((data) => ({ ...data, preferences }));
+    },
+    setFavorite(id, selected) {
+      // Merge one intent into the latest IndexedDB revision. Replacing the
+      // whole list from a stale tab would silently discard newer bookmarks.
+      return mutate((data) => {
+        const favorites = new Set(data.favorites);
+        if (selected) favorites.add(id);
+        else favorites.delete(id);
+        if (favorites.size > 5000) throw new UserMessageError("收藏已满，请先取消部分收藏。");
+        return { ...data, favorites: [...favorites] };
+      });
     },
     saveFavorites(ids) {
       return mutate((data) => ({

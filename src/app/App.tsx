@@ -1,4 +1,11 @@
-import { Camera, GraduationCap, Layers, UserRound } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Camera,
+  GraduationCap,
+  Layers,
+  UserRound,
+} from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Repository } from "../storage/repository";
 import type { Book } from "../content/types";
@@ -6,18 +13,26 @@ import { AppProvider, useWords } from "./AppProvider";
 import {
   bookIdFromRoute,
   bookUnitsFromExplore,
+  isAccountSubpage,
   isFullscreen,
   routes,
   tabForRoute,
 } from "./routes";
 import { PracticeHistoryPage, TodayPage } from "../features/today/TodayPage";
-import { FavoritesPage, KnownWordsPage, ProgressPage } from "../features/progress/ProgressPage";
+import {
+  FavoritesPage,
+  KnownWordsPage,
+  ProgressPage,
+} from "../features/progress/ProgressPage";
 import { BookPicker } from "../features/books/BooksPage";
 import { BookUnitsPage } from "../features/books/BookUnitsPage";
 import { PracticePage } from "../features/practice/PracticePage";
 import { ResultPage } from "../features/practice/ResultPage";
 import { ReviewPage } from "../features/review/ReviewPage";
-import { SettingsPage } from "../features/settings/SettingsPage";
+import {
+  AccountStudentsPage,
+  AuthPage,
+} from "../features/parent/ParentAuthPanel";
 import { Celebration } from "../features/rewards/Celebration";
 import { localDate } from "../learning/review";
 import { PwaStatus } from "../pwa/PwaStatus";
@@ -27,6 +42,7 @@ import { BackgroundPage } from "../features/feed/BackgroundPage";
 import "../features/feed/feed.css";
 import "./styles.css";
 import "./day.css";
+import "./navigation.css";
 
 const navTabs = [
   { route: routes.feed, label: "刷词", Icon: Layers },
@@ -34,6 +50,33 @@ const navTabs = [
   { route: routes.today, label: "练习", Icon: GraduationCap },
   { route: routes.progress, label: "我的", Icon: UserRound },
 ];
+
+function UnavailablePage({
+  title,
+  detail,
+  fromExplore,
+}: {
+  title: string;
+  detail: string;
+  fromExplore?: boolean;
+}) {
+  return (
+    <section className="route-recovery">
+      <h1>{title}</h1>
+      <p>{detail}</p>
+      <div>
+        {fromExplore && (
+          <a href={`#${routes.explore}`}>
+            <ArrowLeft size={16} /> 返回探索
+          </a>
+        )}
+        <a className="primary" href={`#${routes.today}`}>
+          返回练习 <ArrowRight size={16} />
+        </a>
+      </div>
+    </section>
+  );
+}
 
 function Shell() {
   const {
@@ -47,9 +90,10 @@ function Shell() {
     go,
     repo,
     refresh,
-    authUser,
+    learningUserId,
     libraryOpen,
-    openLibrary,
+    loadingBooks,
+    studentLibraries,
   } = useWords();
   const goalMetToday = snapshot.rewards.goalMetDates.includes(localDate());
   const prevGoalMet = useRef(goalMetToday);
@@ -61,7 +105,8 @@ function Shell() {
   const overlay = (
     <Celebration open={celebrate} onClose={() => setCelebrate(false)} />
   );
-  const activeTab = tabForRoute(route);
+  const activeTab =
+    route === routes.practice ? routes.today : tabForRoute(route);
   const navigation = (
     <nav className="feed-nav" aria-label="主导航">
       {navTabs.map(({ route: target, label, Icon }) => (
@@ -70,7 +115,7 @@ function Shell() {
           href={`#${target}`}
           aria-current={activeTab === target ? "page" : undefined}
         >
-          <Icon size={17} strokeWidth={1.65} />
+          <Icon size={18} strokeWidth={1.7} aria-hidden="true" />
           <span>{label}</span>
         </a>
       ))}
@@ -81,7 +126,7 @@ function Shell() {
     <>
       {!durable && (
         <div className="warning" role="alert">
-          本地保存不可用。当前记录只在本次打开期间保留，离开前请到「我的 → 词表与备份」下载备份。
+          本地保存不可用。当前记录只在本次打开期间保留。
         </div>
       )}
       {error && (
@@ -101,7 +146,7 @@ function Shell() {
         <PwaStatus />
         {libraryOpen && <BookPicker />}
         <WordFeed
-          key={authUser?.id ?? "guest"}
+          key={learningUserId ?? "guest"}
           navigation={navigation}
           overlay={overlay}
           notices={notices}
@@ -143,13 +188,14 @@ function Shell() {
           />
         )
       ) : (
-        <div className="empty-state">
-          <h1>还没有可以继续的练习</h1>
-          <p>选一个词库，开始今天的练习。</p>
-          <button className="primary" onClick={openLibrary}>
-            选择词库
-          </button>
-        </div>
+        <UnavailablePage
+          title={session ? "暂时打不开这次练习" : "还没有进行中的练习"}
+          detail={
+            session
+              ? "练习进度已保留，请回到练习页重新加载词库。"
+              : "回到练习页，选择词库并开始今天的练习。"
+          }
+        />
       );
   } else if (route === routes.review) {
     page = <ReviewPage />;
@@ -160,9 +206,11 @@ function Shell() {
   } else if (route === routes.favorites) {
     page = <FavoritesPage />;
   } else if (route === routes.known) {
-    page = <KnownWordsPage key={authUser?.id ?? "guest"} />;
-  } else if (route === routes.profileData) {
-    page = <SettingsPage />;
+    page = <KnownWordsPage key={learningUserId ?? "guest"} />;
+  } else if (route === routes.parentAccount) {
+    page = <AuthPage />;
+  } else if (route === routes.accountStudents) {
+    page = <AccountStudentsPage />;
   } else if (bookId) {
     page = bookLexicon ? (
       <BookUnitsPage
@@ -170,14 +218,24 @@ function Shell() {
         lexicon={bookLexicon}
         fromExplore={bookUnitsFromExplore(route)}
       />
+    ) : Object.values(loadingBooks).some(Boolean) ||
+      studentLibraries.status === "loading" ? (
+      <p role="status">正在打开词库…</p>
     ) : (
-      <TodayPage />
+      <UnavailablePage
+        title="暂时打不开这个词库"
+        detail="请检查网络，或回到练习页选择其他词库。"
+        fromExplore={bookUnitsFromExplore(route)}
+      />
     );
   } else {
     page = <TodayPage />;
   }
 
-  const fullscreen = isFullscreen(route);
+  const fullscreen =
+    isFullscreen(route) &&
+    (route !== routes.practice || !!(session && activeLexicon));
+  const subpage = isAccountSubpage(route);
   const backgroundReturn = {
     [routes.feedBackground]: routes.feed,
     [routes.profileBackground]: routes.progress,
@@ -185,13 +243,16 @@ function Shell() {
 
   const body = backgroundReturn ? (
     <BackgroundPage returnTo={backgroundReturn} />
-  ) : route === routes.explore ? (
-    <div className="polly-page">
+  ) : subpage ? (
+    <div key={route} className="polly-page account-subpage">
       {notices}
-      <ExplorePage />
+      {page}
     </div>
   ) : (
-    <div className="polly-page polly-existing wordtide-study-page">
+    <div
+      key={route}
+      className={route === routes.explore ? "polly-page explore-page" : "polly-page polly-existing wordtide-study-page"}
+    >
       <header className="wordtide-study-heading">
         <div className="wordtide-study-brand" lang="en">
           <img src="/icons/icon-192.png" alt="" />
@@ -199,7 +260,7 @@ function Shell() {
         </div>
       </header>
       {notices}
-      {page}
+      {route === routes.explore ? <ExplorePage /> : page}
     </div>
   );
 
@@ -213,7 +274,7 @@ function Shell() {
           {backgroundReturn && notices && (
             <div className="feed-notices">{notices}</div>
           )}
-          {(!fullscreen || route === routes.explore) && navigation}
+          {(!fullscreen || route === routes.explore) && !subpage && navigation}
           {overlay}
         </section>
       </main>

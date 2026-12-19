@@ -65,7 +65,7 @@ export function AnswerFeedback({
           {correct ? <CheckCircle2 size={20} /> : <Lightbulb size={20} />}
           <strong>{copy.title}</strong>
         </div>
-        {!revealed && canPlayWord(entry.english) && (
+        {!revealed && canPlayWord(entry.english, entry.audioUrl) && (
           <button
             className="icon-button"
             aria-label="朗读正确答案"
@@ -85,7 +85,7 @@ export function AnswerFeedback({
           )}
         </p>
       )}
-      {revealed && <SyllableCard word={entry.english} />}
+      {revealed && <SyllableCard word={entry.english} audioUrl={entry.audioUrl} />}
       {attempt.outcome === "incorrect" && !retryCorrect && (
         <p>
           你的拼写：

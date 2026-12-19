@@ -12,6 +12,11 @@ test("调色盘预览、取消、应用和重开都保留正确主题与刷词�
   await page.locator(".feed-stage").press("ArrowDown");
   const current = page.locator(".feed-card h1");
   await expect(current).toHaveText("brother");
+  const overlay = () =>
+    page.locator(".feed-illustration-art").evaluate(
+      (art) => getComputedStyle(art, "::after").backgroundImage,
+    );
+  const nightOverlay = await overlay();
   await button("刷词外观").click();
   await button("日间").click();
   await expect(root).toHaveAttribute("data-theme", "day");
@@ -26,6 +31,7 @@ test("调色盘预览、取消、应用和重开都保留正确主题与刷词�
   await expect(root).toHaveAttribute("data-theme", "day");
   await expect(current).toHaveText("brother");
   await expect(page.locator(".feed-frame")).toHaveCSS("color-scheme", "light");
+  expect(await overlay()).toBe(nightOverlay);
   await button("更换词库或单元").click();
   await expect(page.locator(".library-picker")).toHaveCSS(
     "color-scheme",

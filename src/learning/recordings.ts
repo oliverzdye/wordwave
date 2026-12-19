@@ -33,7 +33,7 @@ export function stopRecording() {
 type Result = "played" | "blocked" | "failed" | "cancelled";
 
 export function playRecording(src: string, waitForEnd: boolean): Promise<Result> {
-  const audio = player!;
+  const audio = (player ??= new Audio());
   return new Promise((resolve) => {
     let settled = false;
     let timer: ReturnType<typeof setTimeout>;

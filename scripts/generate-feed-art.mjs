@@ -11,6 +11,7 @@ const json = async (name) => JSON.parse(await readFile(path(name), "utf8"));
 const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: {
+    all: { type: "boolean" },
     word: { type: "string" },
     book: { type: "string" },
     concurrency: { type: "string", default: "1" },
@@ -22,6 +23,11 @@ const localAtlas = new Set(
 );
 const manifestPath = "src/features/feed/generated-images.json";
 const manifest = await json(manifestPath);
+// Published WebP assets live on the Site volume after local cleanup.
+const published = await json("server/feed-art-hashes.json").catch((error) => {
+  if (error.code !== "ENOENT") throw error;
+  return {};
+});
 const catalog = await json("public/lexicons/catalog.json");
 const books = await Promise.all(
   catalog
@@ -30,7 +36,8 @@ const books = await Promise.all(
         book.readiness === "verified" &&
         (values.book
           ? book.id === values.book
-          : book.seriesId === "polly-foreign" ||
+          : (values.all && book.seriesId === "polly") ||
+            book.seriesId === "polly-foreign" ||
             book.id.startsWith("fltrp-provided-")),
     )
     .sort(
@@ -45,10 +52,11 @@ const groups = new Map();
 for (const book of books) {
   for (const entry of book.entries) {
     const word = entry.english.trim().toLowerCase();
-    const hasAtlasImage = values.book
-      ? localAtlas.has(atlas[word])
-      : Object.hasOwn(atlas, word);
-    if (hasAtlasImage) continue;
+    const hasAtlasImage =
+      values.book || values.all
+        ? localAtlas.has(atlas[word])
+        : Object.hasOwn(atlas, word);
+    if (hasAtlasImage || entry.imageUrl) continue;
     const key = JSON.stringify([word, entry.chinese]);
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(entry);
@@ -97,7 +105,7 @@ class GatewayError extends Error {
     this.status = status;
   }
 }
-async function call(endpoint, body) {
+async function call(endpoint, body, retry = 0) {
   const isForm = body instanceof FormData;
   const response = await fetch(new URL(endpoint, v1), {
     method: "POST",
@@ -109,6 +117,17 @@ async function call(endpoint, body) {
     body: isForm ? body : JSON.stringify(body),
     signal: AbortSignal.timeout(160000),
   });
+  if (response.status === 429 && retry < 6) {
+    await response.body?.cancel();
+    const delay = Math.max(
+      Number(response.headers.get("retry-after")) || 0,
+      Math.min(240, 20 * 2 ** retry),
+    );
+    await new Promise((resolve) =>
+      setTimeout(resolve, delay * 1000 + Math.random() * 3000),
+    );
+    return call(endpoint, body, retry + 1);
+  }
   if (!response.ok) throw new GatewayError(endpoint, response.status);
   return response.json();
 }
@@ -116,7 +135,7 @@ async function call(endpoint, body) {
 const output = "public/feed/generated";
 await mkdir(path(output), { recursive: true });
 let created = 0;
-let canUseReferences = true;
+let canUseReferences = !values.all;
 const pending = [];
 
 function saveManifest(entries, asset) {
@@ -137,7 +156,8 @@ function saveManifest(entries, asset) {
 }
 
 for (const [key, entries] of selected) {
-  const hash = createHash("sha256").update(key).digest("hex").slice(0, 20);
+  const digest = createHash("sha256").update(key).digest("hex");
+  const hash = digest.slice(0, 20);
   const asset = `/feed/generated/${hash}.png`;
   const file = path("public" + asset);
   const webp = asset.replace(/\.png$/, ".webp");
@@ -153,6 +173,17 @@ for (const [key, entries] of selected) {
     if (info?.isFile() && info.size > 0) {
       reused = candidate;
       break;
+    }
+  }
+  if (!reused && published[webp]) reused = webp;
+  if (!reused && values.all) {
+    const cached = await readFile(
+      path(".cache/feed-art-v1/" + digest + ".png"),
+    ).catch(() => null);
+    if (cached?.subarray(0, 8).toString("hex") === "89504e470d0a1a0a") {
+      await writeFile(file + ".tmp", cached);
+      await rename(file + ".tmp", file);
+      reused = asset;
     }
   }
   if (reused) saveManifest(entries, reused);
@@ -180,7 +211,21 @@ async function generateOne({ entries, asset, file }) {
   });
   const prompt = completion.choices?.[0]?.message?.content?.trim();
   if (!prompt) throw new Error("GPT 未返回插画提示词。");
-  const instructions = `Illustrate this vocabulary scene: ${prompt} Visual direction: ${atlasStyle}`;
+  const objectScenes = new Map([
+    ["bath", "An empty white bathtub filled with bubbles, a floating yellow rubber duck, soap and folded towels. No people."],
+    [
+      "have a shower",
+      "Water pouring from a shower head in an empty tiled shower with soap and a hanging dry towel. No people.",
+    ],
+    [
+      "string",
+      "A ball of bright red cotton string with a loose end on a wooden tabletop.",
+    ],
+    ["cream", "A swirl of freshly whipped dairy cream on a strawberry tart."],
+    ["rope", "A thick coiled sailing rope with a simple knot on a boat deck."],
+  ]);
+  const scene = objectScenes.get(first.english.toLowerCase()) ?? prompt;
+  const instructions = `Illustrate this vocabulary scene: ${scene} Visual direction: ${atlasStyle}`;
   let response;
   if (canUseReferences) {
     const form = new FormData();
@@ -232,20 +277,37 @@ async function generateOne({ entries, asset, file }) {
 }
 
 let failed = 0;
-for (let start = 0; start < pending.length; start += concurrency) {
-  const batch = pending.slice(start, start + concurrency);
-  const outcomes = await Promise.allSettled(batch.map(generateOne));
-  let rejected = 0;
-  for (const [index, result] of outcomes.entries()) {
-    if (result.status === "fulfilled") continue;
-    rejected++;
-    console.error(
-      `未生成 ${batch[index].entries[0].english}：${result.reason?.message ?? "请求失败"}`,
-    );
+let cursor = 0;
+let consecutiveFailures = 0;
+async function work() {
+  while (cursor < pending.length && consecutiveFailures < concurrency * 2) {
+    const item = pending[cursor++];
+    for (let attempt = 0; ; attempt++) {
+      try {
+        await generateOne(item);
+        consecutiveFailures = 0;
+        break;
+      } catch (error) {
+        const transient =
+          ["fetch failed", "terminated"].includes(error.message) ||
+          error.name === "TimeoutError" ||
+          error.status >= 500;
+        if (transient && attempt < 3) {
+          await new Promise((resolve) =>
+            setTimeout(resolve, 30000 * 2 ** attempt + Math.random() * 5000),
+          );
+          continue;
+        }
+        failed++;
+        consecutiveFailures++;
+        console.error(`未生成 ${item.entries[0].english}：${error.message}`);
+        if ([401, 402, 403, 429].includes(error.status)) return;
+        break;
+      }
+    }
   }
-  failed += rejected;
-  if (rejected === batch.length) break;
 }
+await Promise.all(Array.from({ length: concurrency }, work));
 console.log(
   `本次生成 ${created} 张，${failed} 张请求失败；本次指定范围覆盖 ${selected.filter(([, entries]) => entries.every(({ id }) => manifest[id])).length}/${selected.length} 张。`,
 );

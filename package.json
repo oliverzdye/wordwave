@@ -13,12 +13,19 @@
     "content:check": "node --import tsx scripts/validate-content.ts",
     "content:import-provided": "node --import tsx scripts/import-provided-content.ts",
     "content:export": "node --import tsx scripts/export-content.ts",
-    "format": "prettier --write src tests scripts *.ts *.json index.html"
+    "format": "prettier --write src tests scripts *.ts *.json index.html",
+    "android:build": "bash android/build.sh",
+    "ios:sync": "tsc --noEmit && vite build --mode ios && cap sync ios",
+    "ios:open": "npm run ios:sync && cap open ios",
+    "ios:test": "npm run ios:sync && node scripts/ios-smoke.mjs"
   },
   "engines": {
-    "node": ">=22.12"
+    "node": "^20.19.0 || >=22.12.0"
   },
   "dependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/ios": "^8.7.1",
     "@supabase/supabase-js": "^2.118.0",
     "idb": "8.0.4",
     "lucide-react": "1.61.0",
@@ -40,8 +47,13 @@
     "prettier": "3.9.10",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
-    "vite": "8.3.5",
+    "vite": "8.4.4",
     "vite-plugin-pwa": "2.0.0",
     "vitest": "5.0.5"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "15.0.8"
+    }
   }
 }

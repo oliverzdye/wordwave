@@ -3,9 +3,10 @@ import { readCachedLexicon, storeVerifiedLexicon } from "../pwa/cache";
 import { bookSchema, parseLexicon } from "./schema";
 import type { Book, Lexicon } from "./types";
 import { UserMessageError } from "../app/messages";
+import { requestTimeout } from "../app/request-timeout";
 export async function loadCatalog(): Promise<Book[]> {
   const response = await fetch("/lexicons/catalog.json", {
-    signal: AbortSignal.timeout(10000),
+    signal: requestTimeout(10000),
   });
   if (!response.ok)
     throw new UserMessageError("教材暂时打不开，请联网后重试。");
@@ -37,7 +38,7 @@ export async function loadLexicon(
   let response: Response | undefined;
   try {
     response = await fetch(book.lexiconUrl, {
-      signal: AbortSignal.timeout(10000),
+      signal: requestTimeout(10000),
     });
     if (!response.ok) response = undefined;
   } catch {

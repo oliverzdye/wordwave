@@ -20,18 +20,22 @@ create unique index if not exists sync_documents_user_unique
 -- 行级安全：用户只能读写自己的快照
 alter table public.sync_documents enable row level security;
 
+-- 仅登录用户可访问；撤销默认的匿名访问及不需要的表级权限。
+revoke all on table public.sync_documents from public, anon, authenticated;
+grant select, insert, update, delete on table public.sync_documents to authenticated;
+
 drop policy if exists "select own sync document" on public.sync_documents;
 create policy "select own sync document" on public.sync_documents
-  for select using (auth.uid() = user_id);
+  for select to authenticated using (auth.uid() = user_id);
 
 drop policy if exists "upsert own sync document" on public.sync_documents;
 create policy "upsert own sync document" on public.sync_documents
-  for insert with check (auth.uid() = user_id);
+  for insert to authenticated with check (auth.uid() = user_id);
 
 drop policy if exists "update own sync document" on public.sync_documents;
 create policy "update own sync document" on public.sync_documents
-  for update using (auth.uid() = user_id) with check (auth.uid() = user_id);
+  for update to authenticated using (auth.uid() = user_id) with check (auth.uid() = user_id);
 
 drop policy if exists "delete own sync document" on public.sync_documents;
 create policy "delete own sync document" on public.sync_documents
-  for delete using (auth.uid() = user_id);
+  for delete to authenticated using (auth.uid() = user_id);

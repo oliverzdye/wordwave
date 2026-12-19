@@ -1,6 +1,6 @@
 import type { Attempt, RewardState, Session } from "./types";
 import type { Snapshot } from "../storage/types";
-import { addDays, localDate, projectReview } from "./review";
+import { addDays, isPracticeAnswer, localDate, projectReview } from "./review";
 
 /**
  * XP rules (Duolingo-inspired, tuned for a 10-card round):
@@ -352,7 +352,7 @@ export function updateRewardsAfterAttempt(
 ): Snapshot {
   if (data.rewards.goalMetDates.includes(today)) return data;
   const todayDistinct = new Set(
-    data.attempts.filter((a) => a.localDate === today).map((a) => a.entryId),
+    data.attempts.filter((a) => a.localDate === today && isPracticeAnswer(a)).map((a) => a.entryId),
   ).size;
   if (todayDistinct < data.preferences.dailyGoal) return data;
   const next: RewardState = {

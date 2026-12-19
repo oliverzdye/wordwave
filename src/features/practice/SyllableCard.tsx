@@ -9,18 +9,20 @@ import {
 
 export function WordAudioButtons({
   word,
+  audioUrl,
   onPlayed,
 }: {
   word: string;
+  audioUrl?: string;
   onPlayed?: () => void | Promise<void>;
 }) {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  useEffect(() => () => stopWordAudio(), [word]);
+  useEffect(() => () => stopWordAudio(), [word, audioUrl]);
   async function play() {
     setBusy(true);
     try {
-      if (await playWord(word)) {
+      if (await playWord(word, audioUrl)) {
         setError("");
         await onPlayed?.();
       } else
@@ -33,7 +35,7 @@ export function WordAudioButtons({
   }
   return (
     <div className="word-audio">
-      {canPlayWord(word) ? (
+      {canPlayWord(word, audioUrl) ? (
         <div className="audio-actions">
           <button
             type="button"
@@ -60,9 +62,11 @@ export function WordAudioButtons({
 
 export function SyllableCard({
   word,
+  audioUrl,
   audio = true,
 }: {
   word: string;
+  audioUrl?: string;
   audio?: boolean;
 }) {
   const pronunciation = getPronunciation(word);
@@ -118,7 +122,7 @@ export function SyllableCard({
       {pronunciation?.tip && (
         <p className="syllable-tip">{pronunciation.tip}</p>
       )}
-      {audio && <WordAudioButtons word={word} />}
+      {audio && <WordAudioButtons word={word} audioUrl={audioUrl} />}
     </section>
   );
 }

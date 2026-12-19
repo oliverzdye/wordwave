@@ -10,3 +10,9 @@ test-results
 playwright-report
 .superpowers
 .vercel
+.cache
+dist-ios
+android/build
+ios/App/output
+.tmp-ff
+.codebuddy

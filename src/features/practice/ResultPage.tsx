@@ -12,6 +12,7 @@ import {
   computeSessionXp,
 } from "../../learning/rewards";
 import { Celebration } from "../rewards/Celebration";
+import { resetPracticeScroll } from "./resetPracticeScroll";
 export function ResultPage({ session }: { session: Session }) {
   const { lexicons, snapshot, start, go, nextRound } = useWords();
   const plan = snapshot.plans.find(
@@ -35,11 +36,12 @@ export function ResultPage({ session }: { session: Session }) {
     attempts: snapshot.attempts.filter((a) => !attemptIds.has(a.id)),
     sessions: snapshot.sessions.filter((s) => s.id !== session.id),
   };
+  const previousBadges = new Set(
+    computeBadges(prevSnapshot).filter((badge) => badge.unlocked).map((badge) => badge.id),
+  );
   const newlyUnlocked = computeBadges(snapshot)
     .filter(
-      (b) =>
-        b.unlocked &&
-        !computeBadges(prevSnapshot).find((p) => p.id === b.id)?.unlocked,
+      (b) => b.unlocked && !previousBadges.has(b.id),
     )
     .map((b) => b.name);
   const [showBadge, setShowBadge] = useState(true);
@@ -83,7 +85,7 @@ export function ResultPage({ session }: { session: Session }) {
       );
   }
   return (
-    <section className="result-card">
+    <section className="result-card" ref={resetPracticeScroll}>
       <span className="result-seal">
         <Check size={40} />
       </span>
@@ -128,7 +130,7 @@ export function ResultPage({ session }: { session: Session }) {
             className={count > 0 ? "secondary" : "primary"}
             onClick={() => act(nextRound())}
           >
-            {parentRemaining ? "回到原来的练习" : "继续下一轮"}
+            {remaining ? "继续下一轮" : "回到原来的练习"}
             <ArrowRight size={18} />
           </button>
         )}
@@ -142,8 +144,8 @@ export function ResultPage({ session }: { session: Session }) {
       {newlyUnlocked.length > 0 && (
         <Celebration
           open={showBadge}
-          title="解锁了一个新徽章"
-          subtitle={`恭喜解锁：${newlyUnlocked.join("、")}。坚持的小小回报。`}
+          title="解锁了新徽章"
+          subtitle={newlyUnlocked.join("、")}
           onClose={() => setShowBadge(false)}
         />
       )}

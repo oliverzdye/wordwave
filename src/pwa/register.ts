@@ -1,21 +1,14 @@
-import {
-  isFullscreen,
-  isProfileDataRoute,
-  normalizeRoute,
-  routes,
-} from "../app/routes";
+import { isAccountSubpage, isFullscreen, normalizeRoute, routes } from "../app/routes";
 
 /**
- * 自动更新只在「可以安全刷新」的页面生效：全屏练习、探索，
- * 以及带表单的词表与备份页面都不刷新，避免丢掉正在输入的内容。
+ * 自动更新只在「可以安全刷新」的页面生效：
+ * 练习、探索和账号操作不刷新。刷词只允许在更新组件检查空闲和保存状态后刷新。
  */
-export function canApplyUpdate(route: string, durable = true) {
+export function canApplyUpdate(route: string, durable = true, managedFeed = false) {
   if (!durable) return false;
   const target = normalizeRoute(route);
-  return (
-    target === routes.feed ||
-    (!isFullscreen(target) && !isProfileDataRoute(target))
-  );
+  if (target === routes.feed) return managedFeed;
+  return !isFullscreen(target) && !isAccountSubpage(target);
 }
 export function reloadPage() {
   location.reload();
@@ -25,6 +18,7 @@ export function reloadPage() {
 export async function registerPwa(
   onUpdateReady: () => void,
 ): Promise<{ dispose: () => void }> {
+  if (import.meta.env.MODE === "android") return { dispose() {} };
   if (!("serviceWorker" in navigator))
     throw new Error("此浏览器暂不支持离线缓存，联网时仍可使用。");
   const container = navigator.serviceWorker;

@@ -1,6 +1,6 @@
 /**
  * 主导航入口为刷词、探索、练习和我的。
- * 设置、备份等入口统一归到「我的」，旧链接仍映射到现有页面。
+ * 旧版设置链接归到「我的」。
  * 练习首页沿用 #today，兼容已保存的链接。
  */
 export const routes = {
@@ -10,7 +10,8 @@ export const routes = {
   favorites: "progress/favorites",
   known: "progress/known",
   profileBackground: "progress/background",
-  profileData: "progress/data",
+  parentAccount: "parent/account",
+  accountStudents: "account/students",
   feedBackground: "mode/feed/background",
   feed: "mode/feed",
   explore: "mode/explore",
@@ -45,10 +46,11 @@ const legacy: Record<string, string> = {
   "feed/explore": routes.explore,
   "feed/profile": routes.progress,
   progress: routes.progress,
-  settings: routes.profileData,
-  "settings/data": routes.profileData,
+  "progress/data": routes.progress,
+  settings: routes.progress,
+  "settings/data": routes.progress,
   parent: routes.progress,
-  "parent/data": routes.profileData,
+  "parent/data": routes.progress,
   "parent/background": routes.profileBackground,
   "feed/background": routes.profileBackground,
   "feed/background/settings": routes.profileBackground,
@@ -57,7 +59,7 @@ const legacy: Record<string, string> = {
   "review?from=progress": routes.review,
 };
 
-/** 把任意 hash（可带 #）映射到当前路由表；未知路由原样返回。 */
+/** 把任意 hash（可带 #）映射到当前路由表；不识别的地址回到练习首页。 */
 export function normalizeRoute(raw: string): string {
   const route = raw.replace(/^#/, "");
   if (!route) return routes.feed;
@@ -68,8 +70,11 @@ export function normalizeRoute(raw: string): string {
     if (from === "feed" || from === "today" || from === "explore")
       return routes[from];
   }
-  if (route.startsWith("words/")) return "books/" + route.slice(6);
-  return legacy[route] ?? route;
+  if (route.startsWith("words/")) return normalizeRoute("books/" + route.slice(6));
+  if (path.startsWith("books/") && path.length > 6) return route;
+  if (Object.hasOwn(legacy, route)) return legacy[route];
+  if (Object.hasOwn(legacy, path)) return legacy[path];
+  return Object.values<string>(routes).includes(path) ? path : routes.today;
 }
 
 export function tabForRoute(route: string): NavTab | null {
@@ -86,7 +91,8 @@ export function tabForRoute(route: string): NavTab | null {
   if (
     route === routes.favorites ||
     route === routes.known ||
-    route === routes.profileData
+    route === routes.parentAccount ||
+    route === routes.accountStudents
   )
     return routes.progress;
   return null;
@@ -103,6 +109,7 @@ export function isFullscreen(route: string) {
   );
 }
 
-export function isProfileDataRoute(route: string) {
-  return route === routes.profileData;
+/** 登录与选择学员是「我的」的任务型子页，不显示底部导航。 */
+export function isAccountSubpage(route: string) {
+  return route === routes.parentAccount || route === routes.accountStudents;
 }

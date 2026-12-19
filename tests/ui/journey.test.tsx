@@ -1,6 +1,6 @@
 import { it, expect } from "vitest";
 import { render, screen, waitFor } from "@testing-library/react";
-import { setup, begin } from "./helpers";
+import { begin } from "./helpers";
 import App from "../../src/app/App";
 import { openRepository } from "../../src/storage/repository";
 import { parseLexicon } from "../../src/content/schema";
@@ -57,29 +57,6 @@ it("完成每日目标后仍可继续练习当前单元", async () => {
   expect(screen.getByRole("button", { name: "再练一轮" })).toBeVisible();
   expect(screen.getByText("今天已练", { exact: false })).toBeVisible();
 });
-it("家长可以编辑、归档和恢复单份词表，已有记录不被清空", async () => {
-  const { user, repo } = await setup();
-  await user.click(await screen.findByRole("link", { name: "词表与备份" }));
-  await user.click(screen.getByRole("button", { name: "编辑 我的生活词表" }));
-  const name = screen.getByLabelText("编辑词表名称");
-  await user.clear(name);
-  await user.type(name, "我的新词表");
-  await user.click(screen.getByRole("button", { name: "保存修改" }));
-  await screen.findByText("词表已更新，已有学习记录已保留。");
-  expect((await repo.read()).customLexicons[0].title).toBe("我的新词表");
-  await user.click(screen.getByRole("button", { name: "归档 我的新词表" }));
-  await waitFor(async () =>
-    expect((await repo.read()).preferences.archivedLexiconIds).toContain(
-      "custom:daily",
-    ),
-  );
-  await user.click(screen.getByRole("button", { name: "恢复 我的新词表" }));
-  await waitFor(async () =>
-    expect((await repo.read()).preferences.archivedLexiconIds).not.toContain(
-      "custom:daily",
-    ),
-  );
-});
 it("答后巩固重输不覆盖首次统计", async () => {
   const { user } = await begin();
   await user.type(screen.getByLabelText("输入英文"), "appel");
@@ -112,31 +89,4 @@ it("答后巩固重输不覆盖首次统计", async () => {
   await user.click(await screen.findByRole("button", { name: "练习记录" }));
   expect(await screen.findByText("再次拼对", { exact: true })).toBeVisible();
   expect(screen.queryByText("收起答案后重新拼对")).not.toBeInTheDocument();
-});
-it("旧编辑页保存冲突后显示重新打开提示，并能读到另一页的新内容", async () => {
-  const { user, repo } = await setup();
-  await user.click(await screen.findByRole("link", { name: "词表与备份" }));
-  await user.click(screen.getByRole("button", { name: "编辑 我的生活词表" }));
-  const old = (await repo.read()).customLexicons[0];
-  await repo.updateLexicon(
-    {
-      ...old,
-      contentVersion: "other-tab",
-      entries: old.entries.map((e, i) =>
-        i === 0 ? { ...e, chinese: "另一页面的新中文" } : e,
-      ),
-    },
-    old.contentVersion,
-  );
-  await user.click(screen.getByRole("button", { name: "保存修改" }));
-  expect(
-    (
-      await screen.findAllByText(
-        "词表已更新，请关闭编辑框后重新打开，核对最新内容。",
-      )
-    )[0],
-  ).toBeVisible();
-  await user.click(screen.getByRole("button", { name: "取消" }));
-  await user.click(screen.getByRole("button", { name: "编辑 我的生活词表" }));
-  expect(screen.getByLabelText("第 1 个中文")).toHaveValue("另一页面的新中文");
 });

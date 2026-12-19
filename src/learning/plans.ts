@@ -2,7 +2,7 @@ import type { Book, Entry, Lexicon } from "../content/types";
 import type { LearningPlan, Session } from "./types";
 import type { Snapshot } from "../storage/types";
 import { createSession } from "./session";
-import { localDate, projectReview, isDue } from "./review";
+import { isPracticeAnswer, localDate, projectReview, isDue } from "./review";
 export type WordGroup = { lexicon: Lexicon; entries: Entry[] };
 export type PlanOptions = {
   kind: LearningPlan["kind"];
@@ -177,7 +177,7 @@ export function dailySelection(
   const attempts = currentAttempts(data, visible);
   const states = projectReview(attempts);
   const done = new Set(
-    data.attempts.filter((a) => a.localDate === today).map((a) => a.entryId),
+    data.attempts.filter((a) => a.localDate === today && isPracticeAnswer(a)).map((a) => a.entryId),
   );
   const allStates = projectReview(data.attempts);
   const selected = visible.find(

@@ -17,6 +17,7 @@ const fallbackScenes = [
 ];
 
 function illustrationFor(entry: Entry) {
+  if (entry.imageUrl) return entry.imageUrl;
   const slug = atlas[entry.english.trim().toLowerCase()];
   if (localAtlas.has(slug)) return `/feed/atlas/${slug}.webp`;
   return Object.hasOwn(generated, entry.id) ? generated[entry.id] : undefined;
@@ -61,16 +62,16 @@ export function IllustrationArt({
   // Keep the previous visual layer visible while the next card's artwork loads.
   // Rapid swipes otherwise replace the image immediately and expose a black gap.
   const [failed, setFailed] = useState<string>();
-  const [loaded, setLoaded] = useState(false);
+  const [loadedImage, setLoadedImage] = useState<string>();
   const src = image && image !== failed ? image : fallback;
-  useEffect(() => setLoaded(src === fallback), [src, fallback]);
+  const loaded = src === fallback || src === loadedImage;
   return (
     <div
       className="feed-illustration-art"
-      data-atlas={src.startsWith("/feed/atlas/") || undefined}
+      data-atlas={(loaded && src.startsWith("/feed/atlas/")) || undefined}
       aria-hidden="true"
     >
-      {image && image !== failed && (
+      {!loaded && (
         <img
           className="feed-illustration-fallback"
           src={fallback}
@@ -79,11 +80,12 @@ export function IllustrationArt({
       )}
       <img
         key={src}
+        referrerPolicy="no-referrer"
         className="feed-illustration-word"
         src={src}
         alt=""
         style={{ opacity: loaded ? 1 : 0 }}
-        onLoad={() => setLoaded(true)}
+        onLoad={() => setLoadedImage(src)}
         onError={() => setFailed(image)}
       />
     </div>
@@ -94,6 +96,7 @@ export function usePreloadArt(src?: string) {
   useEffect(() => {
     if (!src) return;
     const image = new Image();
+    image.referrerPolicy = "no-referrer";
     image.src = src;
     void image.decode?.().catch(() => {});
   }, [src]);

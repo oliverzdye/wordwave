@@ -78,8 +78,8 @@ it("练习中只在后台更新，离开练习后自动刷新且不丢草稿", a
   await waitFor(() => expect(reloadMock).toHaveBeenCalledOnce());
   expect(container).toBeEmptyDOMElement();
 });
-it("词表编辑页和内存回退不自动刷新，无需用户处理更新", async () => {
-  const { value, repo } = setup("progress/data");
+it("内存回退时不自动刷新，无需用户处理更新", async () => {
+  const { value, repo } = setup("practice");
   const { rerender, container } = render(<PwaStatus />);
   await waitFor(() => expect(registerPwaMock).toHaveBeenCalledOnce());
   useWordsMock.mockReturnValue({ ...value, route: "today", durable: false });

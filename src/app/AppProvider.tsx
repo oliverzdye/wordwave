@@ -1,6 +1,8 @@
+import { learnerKey, rememberStudent, restoredStudent, seedLearner } from "../storage/learner";
 import { rememberUnit } from "../storage/book-progress";
 import {
   createContext,
+  useCallback,
   useContext,
   useEffect,
   useMemo,
@@ -35,6 +37,25 @@ import {
 } from "../storage/supabase";
 import { SyncEngine, type SyncStatus } from "../features/sync/sync-engine";
 import {
+  ParentApiError,
+  checkRegisterAllowed,
+  fetchParentUser,
+  fetchStudents,
+  readParentToken,
+  saveParentToken,
+  sendSignCode,
+  signInWithPhone,
+  signOutParent,
+  verifySignCode,
+  type ParentStudent,
+  type ParentUser,
+} from "../features/parent/parent-api";
+import {
+  loadParentWordBank,
+  syncParentLearning,
+  type ParentSyncResult,
+} from "../features/parent/parent-sync";
+import {
   createPlan,
   resumeTargetForBook,
   planSessions,
@@ -46,6 +67,8 @@ import {
   type PlanOptions,
 } from "../learning/plans";
 import { parseLexicon } from "../content/schema";
+import { isStudentLibrary, studentLibraryScope } from "../features/parent/student-library";
+import { useStudentLibraries } from "../features/parent/useStudentLibraries";
 import type { Attempt, Session } from "../learning/types";
 import { userMessage } from "./messages";
 import { createPreferenceQueue } from "../storage/preference-queue";
@@ -53,8 +76,22 @@ import { normalizeRoute, routes } from "./routes";
 
 const defaultLexiconId = "provided:polly-level-1";
 
-function withDefaultSelection(data: Snapshot, lexicons: Lexicon[]): Snapshot {
-  if (data.preferences.selectedBookId) return data;
+function withDefaultSelection(
+  data: Snapshot,
+  lexicons: Lexicon[],
+  studentScope?: string,
+): Snapshot {
+  const selected = data.preferences.selectedBookId;
+  if (selected && isStudentLibrary(selected) && (!studentScope || !selected.startsWith(studentScope))) {
+    data = { ...data, preferences: { ...data.preferences, selectedBookId: null, selectedUnitId: null } };
+  }
+  if (data.preferences.selectedBookId) {
+    const current = lexicons.find(l => l.id === selected || l.book?.id === selected);
+    if (!current || current.units.some(u => u.id === data.preferences.selectedUnitId)) return data;
+    // A revised course can drop a unit. Practice and the feed must fall back
+    // to the same available unit without overwriting the saved selection.
+    return { ...data, preferences: { ...data.preferences, selectedUnitId: current.units[0]?.id ?? null } };
+  }
   const lexicon = visibleLexicons(data, lexicons).find(({ id }) => id === defaultLexiconId);
   if (!lexicon) return data;
   // A default is a fallback for this session, not a choice to sync to other devices.
@@ -70,6 +107,7 @@ function withDefaultSelection(data: Snapshot, lexicons: Lexicon[]): Snapshot {
 
 interface State {
   repo: Repository;
+  learningUserId: string | null;
   snapshot: Snapshot;
   books: Book[];
   lexicons: Lexicon[];
@@ -78,6 +116,7 @@ interface State {
   durable: boolean;
   bookIssues: Record<string, string>;
   loadingBooks: Record<string, boolean>;
+  studentLibraries: ReturnType<typeof useStudentLibraries>;
   retryBook: (book: Book) => Promise<void>;
   go: (route: string) => void;
   libraryOpen: boolean;
@@ -122,6 +161,29 @@ interface State {
   updatePassword: (password: string) => Promise<void>;
   signOut: () => Promise<void>;
   syncNow: () => Promise<void>;
+  // 家长端账号（文档中的 /parent 接口）
+  parentUser: {
+    id: number;
+    nickName: string;
+    phone?: string | null;
+    token: string;
+  } | null;
+  parentStudents: ParentStudent[];
+  parentStudentId: number | null;
+  parentSelectStudent: (studentId: number) => Promise<void>;
+  parentSyncSummary: ParentSyncResult | null;
+  parentWordBank: { levels: string[]; words: number } | null;
+  parentCheckRegister: () => Promise<boolean>;
+  parentSendCode: (phone: string, countryCode?: number) => Promise<void>;
+  parentSignIn: (
+    phone: string,
+    code: string,
+    options?: { nickName?: string; countryCode?: number },
+  ) => Promise<void>;
+  parentSignOut: () => Promise<void>;
+  retryParentSync: () => Promise<void>;
+  parentSyncNow: () => Promise<void>;
+  parentRefreshWordBank: () => Promise<void>;
 }
 const exploreLexiconId = "custom:explore";
 function exploreEntry(
@@ -162,6 +224,16 @@ async function fetchBook(book: Book) {
     };
   }
 }
+async function parentProfile(token: string) {
+  const user = await fetchParentUser(token);
+  const students = await fetchStudents(token).catch((error) => {
+    if (error instanceof ParentApiError && error.code === 401) throw error;
+    if (user.studentInfos?.length) return user.studentInfos;
+    throw error;
+  });
+  return { user: { ...user, token }, students, selected: restoredStudent(user.id, students) };
+}
+
 const Context = createContext<State | null>(null);
 export function useWords() {
   const state = useContext(Context);
@@ -210,6 +282,20 @@ export function AppProvider({
     email: string;
   } | null>(null);
   const [lastSyncAt, setLastSyncAt] = useState<string | null>(null);
+  // 家长端账号状态
+  const [parentUser, setParentUser] = useState<ParentUser & { token: string } | null>(null);
+  const [parentStudents, setParentStudents] = useState<ParentStudent[]>([]);
+  const [parentStudentId, setParentStudentId] = useState<number | null>(null);
+  const [parentSyncSummary, setParentSyncSummary] = useState<ParentSyncResult | null>(null);
+  const [parentWordBank, setParentWordBank] = useState<{
+    levels: string[];
+    words: number;
+  } | null>(null);
+  const [parentInitialized, setParentInitialized] = useState(false);
+  const [openedIdentity, setOpenedIdentity] = useState<string | null>();
+  const parentFailures = useRef(new Set<"progress" | "books">());
+  const parentBankFor = useRef(new Set<string>());
+
   const [syncStatus, setSyncStatus] = useState<SyncStatus>("idle");
   const [syncError, setSyncError] = useState<string | null>(null);
   useEffect(() => {
@@ -246,8 +332,8 @@ export function AppProvider({
       if (event === "PASSWORD_RECOVERY") {
         setPasswordRecovery(true);
         setLibraryOpen(false);
-        history.replaceState(history.state, "", "#" + routes.profileData);
-        setRoute(routes.profileData);
+        history.replaceState(history.state, "", "#" + routes.progress);
+        setRoute(routes.progress);
       }
       if (event === "SIGNED_OUT") setPasswordRecovery(false);
       setAuthUser(user ? { id: user.id, email: user.email ?? "" } : null);
@@ -270,9 +356,44 @@ export function AppProvider({
       unsubscribe();
     };
   }, []);
+  // 恢复家长端登录状态；token 只存本机，有效性由 user/info 校验。
+  useEffect(() => {
+    const token = readParentToken();
+    if (!token) {
+      setParentInitialized(true);
+      return;
+    }
+    let live = true;
+    void parentProfile(token)
+      .then(({ user, students, selected }) => {
+        if (!live) return;
+        setParentUser(user);
+        setParentStudents(students);
+        setParentStudentId(selected);
+      })
+      .catch((error) => {
+        if (!live) return;
+        if (error instanceof ParentApiError && error.code === 401) {
+          saveParentToken(null);
+          setError("登录已过期，请到「我的」重新登录。");
+        } else {
+          setError("暂时无法恢复学员档案，请联网后重新打开。");
+        }
+      })
+      .finally(() => {
+        if (live) setParentInitialized(true);
+      });
+    return () => { live = false; };
+  }, []);
+  const identityKey = parentUser
+    ? learnerKey(parentUser.id, parentStudentId)
+    : (authUser?.id ?? null);
+  // Do not render the previous pupil or start sync with a stale repository,
+  // including the first render before the identity switch effect runs.
+  const activeIdentity = ready && openedIdentity === identityKey;
   // 身份切换作废旧同步任务，关闭旧连接后再展示目标身份的数据。
   useEffect(() => {
-    if (!authInitialized) return;
+    if (!authInitialized || !parentInitialized) return;
     let live = true;
     let opened: Repository | undefined;
     const sequence = ++identitySequence.current;
@@ -283,10 +404,14 @@ export function AppProvider({
     preferenceQueue.current = createPreferenceQueue();
     starting.current = false;
     setReady(false);
+    setLibraryOpen(false);
+    parentFailures.current.clear();
+    setParentSyncSummary(null);
+    setParentWordBank(null);
     setRepo(null);
     setSnapshot(emptySnapshot());
     setLastSyncAt(null);
-    setSyncStatus(authUser ? "initializing" : "idle");
+    setSyncStatus(identityKey ? "initializing" : "idle");
     setSyncError(null);
     (async () => {
       await repositoryClose.current;
@@ -294,20 +419,25 @@ export function AppProvider({
       const r =
         repository ??
         (await openRepository(
-          authUser ? accountDatabaseName(authUser.id) : guestDatabaseName(),
+          identityKey ? accountDatabaseName(identityKey) : guestDatabaseName(),
         ));
       opened = r;
       if (!live || sequence !== identitySequence.current) {
         if (!repository) await r.close();
         return;
       }
-      const pendingSelection = readSelectionDraft();
+      if (parentUser && !repository) {
+        await seedLearner(r, parentUser.id, parentStudentId);
+        if (!live) return;
+      }
+      const pendingSelection = readSelectionDraft(identityKey);
       if (pendingSelection) {
         await r.patchPreferences(pendingSelection.patch);
-        clearSelectionDraft(pendingSelection.token);
+        clearSelectionDraft(pendingSelection.token, identityKey);
       }
       const data = await r.read();
       if (!live || sequence !== identitySequence.current) return;
+      setOpenedIdentity(identityKey);
       setRepo(r);
       setSnapshot(data);
       setDurable(r.durable);
@@ -321,7 +451,7 @@ export function AppProvider({
       syncEngineRef.current?.dispose();
       if (opened && !repository) repositoryClose.current = opened.close();
     };
-  }, [repository, authInitialized, authUser?.id]);
+  }, [repository, authInitialized, parentInitialized, identityKey]);
   // 云端合并和本机写入都刷新同一份内存快照。
   useEffect(() => {
     if (!repo) return;
@@ -331,7 +461,7 @@ export function AppProvider({
   }, [repo]);
   useEffect(() => {
     const client = supabaseRef.current;
-    if (!repo || !authUser || !client) return;
+    if (!activeIdentity || !repo || !authUser || parentUser || !client) return;
     let live = true;
     const engine = new SyncEngine({
       client,
@@ -352,7 +482,7 @@ export function AppProvider({
       engine.dispose();
       if (syncEngineRef.current === engine) syncEngineRef.current = null;
     };
-  }, [repo, authUser?.id]);
+  }, [activeIdentity, repo, authUser?.id, parentUser?.id]);
   useEffect(() => {
     let live = true;
     (async () => {
@@ -384,19 +514,52 @@ export function AppProvider({
       live = false;
     };
   }, [catalog]);
+  const studentAccess = useMemo(() =>
+    parentUser && parentStudentId
+      ? { accountId: parentUser.id, studentId: parentStudentId, token: parentUser.token }
+      : null,
+  [parentUser?.id, parentUser?.token, parentStudentId]);
+  const studentScope = studentAccess ? studentLibraryScope(studentAccess) : undefined;
+  const studentLibraries = useStudentLibraries(studentAccess);
+  const { courses: studentCourses, openCourse, courseStates } = studentLibraries;
+  const selectedBookId = snapshot.preferences.selectedBookId;
+  const selectedCourse = studentCourses.find(({ id }) => id === selectedBookId);
+  useEffect(() => {
+    if (selectedCourse) void openCourse(selectedCourse).catch(() => {});
+  }, [selectedCourse, openCourse]);
+  useEffect(() => {
+    let live = true;
+    void (async () => {
+      for (const course of studentCourses) {
+        if (!live) break;
+        if (course !== selectedCourse && snapshot.favorites.some((id) => id.startsWith(course.id + ":")))
+          await openCourse(course).catch(() => {});
+      }
+    })();
+    return () => { live = false; };
+  }, [studentCourses, selectedCourse, snapshot.favorites, openCourse]);
   const lexicons = useMemo(
-    () =>
-      resolveLearningLexicons(
+    () => {
+      const studentLexicons = Object.values(courseStates).flatMap(({ lexicon }) => lexicon ? [lexicon] : []);
+      return resolveLearningLexicons(
         snapshot,
-        [...official, ...snapshot.customLexicons],
+        [...official, ...snapshot.customLexicons.filter(({ id }) => !isStudentLibrary(id)), ...studentLexicons],
         books,
-      ),
-    [official, snapshot.customLexicons, snapshot.lexiconHistory, books],
+      );
+    },
+    [official, snapshot.customLexicons, snapshot.lexiconHistory, books, courseStates],
   );
-  const learningSnapshot = useMemo(
-    () => withDefaultSelection(snapshot, lexicons),
-    [snapshot, lexicons],
-  );
+  const learningSnapshot = useMemo(() => {
+    const data = withDefaultSelection(snapshot, lexicons, studentScope);
+    const courseIds = new Set(studentCourses.map(({ id }) => id));
+    const visibleCourse = (id: string) => !isStudentLibrary(id) || courseIds.has(id);
+    return {
+      ...data,
+      lexiconHistory: data.lexiconHistory.filter(({ id }) => visibleCourse(id)),
+      attempts: data.attempts.filter(({ lexiconId }) => visibleCourse(lexiconId)),
+      favorites: data.favorites.filter((id) => visibleCourse(id.split(":").slice(0, 2).join(":"))),
+    };
+  }, [snapshot, lexicons, studentScope, studentCourses]);
   const currentLexicon = useMemo(() => {
     const selectedId = learningSnapshot.preferences.selectedBookId;
     if (!selectedId) return null;
@@ -414,7 +577,7 @@ export function AppProvider({
       ? wanted
       : (currentLexicon.units[0]?.id ?? null);
   }, [currentLexicon, learningSnapshot.preferences.selectedUnitId]);
-  const favorites = snapshot.favorites;
+  const favorites = learningSnapshot.favorites;
   /** 切换当前词库/单元：全应用唯一的选书写入口。 */
   async function selectBook(lexiconId: string, unitId?: string | null) {
     const lexicon = lexicons.find((l) => l.id === lexiconId);
@@ -438,19 +601,19 @@ export function AppProvider({
       ...(grade ? { selectedGrade: grade } : {}),
       selectionUpdatedAt: new Date().toISOString(),
     });
-    const userId = authUser?.id ?? null;
+    const userId = identityKey;
     if (currentLexicon && currentUnitId && currentLexicon.id !== lexicon.id)
       rememberUnit(userId, currentLexicon.id, currentUnitId);
     if (nextUnit) rememberUnit(userId, lexicon.id, nextUnit);
   }
   async function toggleFavorite(entryId: string) {
     if (!repo) return;
-    const next = favorites.includes(entryId)
-      ? favorites.filter((id) => id !== entryId)
-      : [...favorites, entryId];
+    const next = snapshot.favorites.includes(entryId)
+      ? snapshot.favorites.filter((id) => id !== entryId)
+      : [...snapshot.favorites, entryId];
     setSnapshot((data) => ({ ...data, favorites: next }));
     try {
-      await repo.saveFavorites(next);
+      await repo.setFavorite(entryId, next.includes(entryId));
     } catch (e) {
       setError(userMessage(e, "收藏未保存，请重试。"));
       throw e;
@@ -524,7 +687,7 @@ export function AppProvider({
   // 只有迁移成功才删除旧值；词表还没加载完时保留旧值，等下一轮再试。
   const migratedFor = useRef<Repository | null>(null);
   useEffect(() => {
-    if (!ready || !repo || migratedFor.current === repo) return;
+    if (!activeIdentity || identityKey || !repo || migratedFor.current === repo) return;
     void (async () => {
       try {
         const legacyBook = localStorage.getItem("wordtide:feed-book");
@@ -563,8 +726,9 @@ export function AppProvider({
         /* 迁移失败不影响继续使用；旧值保留在 localStorage 等待下次重试。 */
       }
     })();
-  }, [ready, repo, lexicons]);
+  }, [activeIdentity, identityKey, repo, lexicons]);
   function go(next: string) {
+    if (currentSequence !== identitySequence.current) return;
     setLibraryOpen(false);
     const target = normalizeRoute(next);
     location.hash = target;
@@ -584,11 +748,12 @@ export function AppProvider({
     bookRequests.current.delete(book.id);
     setLoadingBooks((prev) => ({ ...prev, [book.id]: false }));
   }
+  const currentSequence = identitySequence.current;
   async function refresh() {
-    if (!repo) return;
+    if (!repo || identitySequence.current !== currentSequence) return;
     const sequence = ++refreshSequence.current;
     const data = await repo.read();
-    if (sequence !== refreshSequence.current) return;
+    if (sequence !== refreshSequence.current || identitySequence.current !== currentSequence) return;
     for (const patch of pendingPreferences.current.values())
       Object.assign(data.preferences, patch);
     setSnapshot(data);
@@ -668,6 +833,102 @@ export function AppProvider({
     }
   }
 
+  const parentCheckRegister = useCallback(() => checkRegisterAllowed(), []);
+
+  async function parentSendCode(phone: string, countryCode = 86) {
+    await sendSignCode(phone, countryCode);
+  }
+
+  async function parentSignIn(
+    phone: string,
+    code: string,
+    options: { nickName?: string; countryCode?: number } = {},
+  ) {
+    const session = await signInWithPhone({ phone, code, ...options });
+    const { user, students, selected } = await parentProfile(session.token);
+    saveParentToken(session.token);
+    setParentUser(user);
+    setParentStudents(students);
+    setParentStudentId(selected);
+    setSyncStatus("initializing");
+  }
+
+  async function parentSelectStudent(studentId: number) {
+    if (!parentUser) throw new Error("请先登录用户账号。");
+    if (!parentStudents.some((student) => student.id === studentId))
+      throw new Error("该学员不属于当前账号。");
+    rememberStudent(parentUser.id, studentId);
+    setParentStudentId(studentId);
+  }
+
+  async function parentSignOut() {
+    if (parentUser) void signOutParent(parentUser.token);
+    saveParentToken(null);
+    setParentUser(null);
+    setParentStudents([]);
+    setParentStudentId(null);
+    setParentSyncSummary(null);
+    setParentWordBank(null);
+    setSyncStatus("idle");
+    parentFailures.current.clear();
+    parentBankFor.current.clear();
+  }
+
+  async function parentSyncNow() {
+    if (!parentUser || !repo) throw new Error("请先登录用户账号。");
+    const studentId = parentStudentId;
+    if (!studentId) throw new Error("该账号还没有关联学员。");
+    const result = await syncParentLearning(repo, parentUser.token, studentId);
+    if (identitySequence.current !== currentSequence) return;
+    setParentSyncSummary(result);
+    setSyncStatus("synced");
+    await refresh();
+  }
+
+  async function parentRefreshWordBank() {
+    if (!parentUser || !repo) throw new Error("请先登录用户账号。");
+    const result = await loadParentWordBank(repo, parentUser.token, official);
+    if (identitySequence.current !== currentSequence) return;
+    setParentWordBank(result);
+    await refresh();
+  }
+
+  async function syncParentPart(part: "progress" | "books") {
+    try {
+      await (part === "progress" ? parentSyncNow() : parentRefreshWordBank());
+      if (identitySequence.current !== currentSequence) return;
+      parentFailures.current.delete(part);
+      if (!parentFailures.current.size) setSyncError(null);
+    } catch (e) {
+      if (identitySequence.current !== currentSequence) return;
+      parentFailures.current.add(part);
+      setSyncStatus("error");
+      setSyncError(userMessage(e, part === "progress"
+        ? "学习数据同步失败，请联网后重试。"
+        : "词库更新失败，请联网后重试。"));
+    }
+  }
+  async function retryParentSync() {
+    await Promise.all([...parentFailures.current].map(syncParentPart));
+  }
+
+  // Switching students opens a new repository. Start each sync only when the
+  // matching repository is ready, never inside the selection handler as well.
+  useEffect(() => {
+    if (!activeIdentity || !repo || !parentUser || !parentStudentId) return;
+    void syncParentPart("progress");
+  }, [activeIdentity, repo, identityKey]);
+
+  const loadingCatalog = Object.values(loadingBooks).some(Boolean);
+  useEffect(() => {
+    if (!activeIdentity || !repo || !parentUser || !official.length || loadingCatalog) return;
+    const key = identityKey!;
+    if (parentBankFor.current.has(key)) return;
+    parentBankFor.current.add(key);
+    void syncParentPart("books");
+    return () => { parentBankFor.current.delete(key); };
+  }, [activeIdentity, repo, identityKey, loadingCatalog, official.length]);
+
   async function run(fn: () => Promise<unknown>) {
     try {
       await fn();
@@ -679,7 +940,7 @@ export function AppProvider({
   }
   async function preferences(value: Partial<Snapshot["preferences"]>) {
     if (!repo) return;
-    const journal = writeSelectionDraft(value);
+    const journal = writeSelectionDraft(value, identityKey);
     const token = crypto.randomUUID();
     pendingPreferences.current.set(token, value);
     setSnapshot((data) => ({
@@ -689,7 +950,7 @@ export function AppProvider({
     await preferenceQueue.current(async () => {
       try {
         await repo.patchPreferences(value);
-        if (journal) clearSelectionDraft(journal);
+        if (journal) clearSelectionDraft(journal, identityKey);
       } catch (e) {
         setError(userMessage(e, "设置未保存，请重试。"));
         throw e;
@@ -733,7 +994,7 @@ export function AppProvider({
   }
   async function startDaily(options: { resume?: boolean } = {}) {
     if (!repo) return;
-    const data = withDefaultSelection(await repo.read(), lexicons);
+    const data = withDefaultSelection(await repo.read(), lexicons, studentScope);
     if (options.resume !== false) {
       const target = resumeTargetForBook(
         data,
@@ -756,7 +1017,7 @@ export function AppProvider({
   }
   async function startSelectedUnit(title: string) {
     if (!repo) return;
-    const data = withDefaultSelection(await repo.read(), lexicons);
+    const data = withDefaultSelection(await repo.read(), lexicons, studentScope);
     const groups = extraPracticeGroups(data, lexicons);
     if (!groups.length) {
       setError("这个单元暂时没有可练的词，可以换一个单元试试。");
@@ -795,7 +1056,7 @@ export function AppProvider({
   }
   async function resume() {
     if (!repo) return;
-    const data = withDefaultSelection(await repo.read(), lexicons);
+    const data = withDefaultSelection(await repo.read(), lexicons, studentScope);
     const target = resumeTargetForBook(
       data,
       lexicons,
@@ -848,7 +1109,7 @@ export function AppProvider({
     }
     return resume();
   }
-  if (!ready || !repo)
+  if (!activeIdentity || !repo)
     return (
       <main className="loading">
         <span className="brand-mark">w/</span>
@@ -860,6 +1121,7 @@ export function AppProvider({
     <Context.Provider
       value={{
         repo,
+        learningUserId: identityKey,
         snapshot: learningSnapshot,
         books,
         lexicons,
@@ -868,6 +1130,7 @@ export function AppProvider({
         durable,
         bookIssues,
         loadingBooks,
+        studentLibraries,
         retryBook,
         go,
         libraryOpen,
@@ -903,6 +1166,19 @@ export function AppProvider({
         updatePassword: updatePasswordHandler,
         signOut,
         syncNow,
+        parentUser,
+        parentStudents,
+        parentStudentId,
+        parentSelectStudent,
+        parentSyncSummary,
+        parentWordBank,
+        parentCheckRegister,
+        parentSendCode,
+        parentSignIn,
+        parentSignOut,
+        retryParentSync,
+        parentSyncNow,
+        parentRefreshWordBank,
       }}
     >
       {children}
